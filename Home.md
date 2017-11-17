@@ -1,5 +1,7 @@
 # Digital Team
 
+We build digital experiences designed around the needs of our constituents. We work to make these tools beautiful, welcoming, and highly useful.
+
 ## Engineering Projects
 
 These pages document product and engineering information for projects the Digital team is developing or supporting. Each page captures relevant URLs, contacts, and links to those Google docs that always tend to get lost.
