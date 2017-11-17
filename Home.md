@@ -29,7 +29,7 @@ _Projects that will be worked on next. The two focus areas are to reimplement ci
 
 **Priorities current as of 11/17/17.**
 
-* cityofboston.gov content decommission
+* [cityofboston.gov](cityofboston.gov) content decommission
 * search.boston.gov decommission (Heroku)
 * [Maps](Maps) migration (Heroku)
 * OEM alerts migration (Heroku)
