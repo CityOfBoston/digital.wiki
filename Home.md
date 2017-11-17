@@ -4,6 +4,8 @@
 
 These pages document product and engineering information for projects the Digital team is developing or supporting. Each page captures relevant URLs, contacts, and links to those Google docs that always tend to get lost.
 
+Note that while this site’s pages are publicly available on the web, not all documentation links are visible outside of the boston.gov organization.
+
 ### Active Development
 _These projects are currently being worked on for either initial launch or continuous feature development._
 * [Boston.gov](Boston.gov)
