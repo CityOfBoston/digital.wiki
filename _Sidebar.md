@@ -17,5 +17,3 @@
   * [SuccessLink](SuccessLink)
 * Documentation
   * [Engineering guides](Engineering-guides)
-* Working agreements
-  * [Software engineering](Software-engineering-working-agreement)
