@@ -2,21 +2,29 @@
 
 ## Engineering Projects
 
+These pages document product and engineering information for projects the Digital team is developing or supporting. Each page captures relevant URLs, contacts, and links to those Google docs that always tend to get lost.
+
 ### Active Development
+_These projects are currently being worked on for either initial launch or continuous feature development._
 * [Boston.gov](Boston.gov)
 * [311 web portal](311-web-portal)
 * [Death certificates](Death-certificates)
 * Budget
 
 ### Supporting Development
+_These projects are being driven and developed by other departments, with guidance and productionization support from the Digital team._
 * SuccessLink
 * Retirement calculator
+* Code enforcement online payment
 
 ### Maintenance Mode
+_Projects that are currently live in production but are not being actively worked on._
 * Contact form
 
 ### Prioritized Backlog
-_priorities as of 11/17/17_
+_Projects that will be worked on next._
+
+**Priorities current as of 11/17/17.**
 
 * cityofboston.gov decommission
 * search.boston.gov decommission
