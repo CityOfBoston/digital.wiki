@@ -29,8 +29,8 @@ _Projects that will be worked on next._
 **Priorities current as of 11/17/17.**
 
 * cityofboston.gov decommission
-* search.boston.gov decommission
-* cob-maps migration
-* OEM alerts migration
-* Dog licenses
-* Assessing online
+* search.boston.gov decommission (Heroku)
+* cob-maps migration (Heroku)
+* OEM alerts migration (Heroku)
+* Dog licenses (cityofboston.gov)
+* Assessing online (cityofboston.gov)
