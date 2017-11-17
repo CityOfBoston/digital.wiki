@@ -17,7 +17,7 @@ _These projects are currently being worked on for either initial launch or conti
 _These projects are being driven and developed by other departments, with guidance and productionization support from the Digital team._
 * SuccessLink
 * Retirement calculator
-* Code enforcement online payment
+* (Code enforcement)[Code-enforcement]
 
 ### Maintenance Mode
 _Projects that are currently live in production but are not being actively worked on._
