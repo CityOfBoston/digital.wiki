@@ -21,14 +21,15 @@ _These projects are being driven and developed by other departments, with guidan
 
 ### Maintenance Mode
 _Projects that are currently live in production but are not being actively worked on._
+* Fleet pattern library
 * Contact form
 
 ### Prioritized Backlog
-_Projects that will be worked on next._
+_Projects that will be worked on next. The two focus areas are to reimplement cityofboston.gov’s legacy apps and to consolidate Heroku apps on AWS._
 
 **Priorities current as of 11/17/17.**
 
-* cityofboston.gov decommission
+* cityofboston.gov content decommission
 * search.boston.gov decommission (Heroku)
 * cob-maps migration (Heroku)
 * OEM alerts migration (Heroku)
