@@ -1,5 +1,5 @@
 * [Home](Home)
-* Engineering Projects
+* Engineering projects
   * [311 web portal](311-web-portal)
   * [Assessing online](Assessing-online)
   * [Boston.gov](Boston.gov)
@@ -15,4 +15,7 @@
   * [Retirement calculator](Retirement-calculator)
   * [search.boston.gov](search.boston.gov)
   * [SuccessLink](SuccessLink)
-* [Engineering guides](Engineering-guides)
+* Documentation
+  * [Engineering guides](Engineering-guides)
+* Working agreements
+  * [Software engineering](Software-engineering-working-agreement)
