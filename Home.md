@@ -31,7 +31,7 @@ _Projects that will be worked on next. The two focus areas are to reimplement ci
 
 * cityofboston.gov content decommission
 * search.boston.gov decommission (Heroku)
-* cob-maps migration (Heroku)
+* [cob-maps](cob-maps) migration (Heroku)
 * OEM alerts migration (Heroku)
 * Dog licenses (cityofboston.gov)
 * Assessing online (cityofboston.gov)
