@@ -7,7 +7,6 @@ The Digital team is helping make sure the user experience matches the Boston.gov
 
 ### Contacts
 * **Engineering:** Rich Oliver
-* **Digital Team:**
-  * **Design implementation help:** Fin Hopkins
-  * **Content help:** James Duffy
+* **Design implementation help:** Fin Hopkins
+* **Content help:** James Duffy
 
