@@ -1,5 +1,7 @@
 # Digital Team
 
+<img src="https://www.boston.gov/sites/default/files/department-icon-08-2016/icons_digital.svg" alt="Digital logo" width="100" align="right"/>
+
 We build digital experiences designed around the needs of our constituents. We work to make these tools beautiful, welcoming, and highly useful.
 
 ## Engineering Projects
