@@ -1,0 +1,118 @@
+## Conduct
+
+Engineers on the Digital team will treat each other with kindness and respect. We will support each other in learning new things, honing our craft, and building great software for the people of Boston. We do not look down on each other for any reason, including background, area of expertise, or identity.
+
+## Values
+
+We value iterative development and continuous deployment. We recognize that delivering changes in small batches means that we go faster with a lower risk of breaking something.
+
+We value communication and shared knowledge. While we may work on separate areas of Digital’s portfolio, we develop and document so that others can step into our shoes as needed. We visualize work to better communicate and hold ourselves accountable. We celebrate each other’s wins.
+
+We value transparency. We are part of a public institution working for the people of Boston, and we are accountable to that. We make our roadmap, work in progress, and results public for all.
+
+We value continuous improvement. We hold retrospectives and experiment with our process in order to learn and work together more effectively.
+
+We value consistency in user experience and in code.
+
+We value automation and defaults. Out-of-the-box solutions are easier maintain and teach than custom ones.
+
+We value security and privacy. We are stewards of the public’s data and take that responsibility seriously. We will not build software that can be used for abuse or harassment.
+
+We value maintainability. Because projects move in and out of active development, we need good test coverage to guard against accidental breakages and easy development setup so that others can work on the code.
+
+We value monitoring. We use services to report on exceptions and add alerts so that we know when our services are down. We record analytics for insight into how constituents use our products.
+
+We value diversity of background, experience, and identity. Bringing people with different perspectives together to solve a problem leads to a stronger, more inclusive solution.
+
+## Process
+
+We run fairly process-lite, not because we reject process in general, we just only want to adopt what’s useful for doing the best work.
+
+### Prioritization
+
+The overall prioritization of projects is the responsibility of the Chief Digital Officer, and should be the guide for deciding which new work to pull, though, absent deadlines, use good judgement to avoid switching cost when jumping between products.
+
+Prioritization of a project’s features is the responsibility of the product manager for that project. Work for a project should generally be pulled in priority order. Use good judgement to pull other work if available time or available collaborators suggests it.
+
+It is of course the responsibility of engineering to provide honest information and be a good collaborator in the prioritization process. “Responsibility” for the CDO and PM is not “sole responsibility.” Engineering is expected to be a participant in the prioritization process.
+
+See below about using a Kanban board to track prioritization within a project.
+
+### Meetings
+
+**Daily standups:**
+
+**Staff meeting:**
+
+**PM sync:**
+
+**#virtualdemo:** Every Friday, each member of the team should give a virtual “demo” of something that they shipped or is otherwise worth celebrating.
+
+## Tools
+
+### GitHub
+
+* All new software is checked in to GitHub.
+* Legacy software that needs maintenance gets moved to GitHub.
+* Absent a _very_ compelling reason, repos are public from day one and source code is released under the CC0-1.0 public domain license.
+* Changes are made on feature branches and merged through PRs, regardless of whether those PRs are reviewed.
+* PRs should be merged by the assignee, who is typically the person who made the PR.
+* Code reviews are required if more than one engineer has interest in the repo, regardless of the relative experience between the engineers.
+* Code reviews take priority over feature work, and must be responded to quickly.
+* If continuous deployment is possible for a repo, that repo’s default branch should be called `production`, and PRs should be merged to it and deployed presently. It must be made “protected” in GitHub.
+* Repos can also have a `staging` branch that can be force-pushed to for deployment to a staging environment.
+
+### ZenHub
+
+* All development work must be in service of an issue or ticket, usually one on GitHub.
+* We use ZenHub to layer a Kanban board over GitHub issues.
+* Our current Kanban columns are:
+  * Backlog: Priority-order ranking of work we’ve committed to doing. Do not let this grow indefinitely. Backlog tickets should not be assigned to anyone, on the basis that any engineer on the product could reasonably pick up the next-highest priority item.
+  * Next: Work we expect to do this week. These should be assigned.
+  * Current: In-progress work. Be mindful of a WIP limit, even if ZenHub doesn’t enforce one.
+  * Inventory: Work that is either out for code review or merged and not yet shipped. Can also include things that are out for approval or completed designs that are not implemented.
+  * Closed: Shipped stuff! Yay!
+* Repos should have a red “blocked” tag that is added to cards that cannot be worked on. There should be an issue comment that explains the blockage.
+
+### Travis
+
+* Unless a repo is static content or an app with a very limited lifespan (_e.g._ private Amazon bid site) it must have some tests, which must be easily runnable by Travis.
+* Test failures on the default branch must be addressed immediately.
+* In general, tests must pass before merging a PR, though if the change will not affect the tests (such as a documentation or script change) it’s okay to override that requirement so you can move on.
+* Travis should handle all packaging for deployment for maximum repeatability. For security reasons, it’s generally best to have a second process for actually executing the deploy, however.
+* Flaky tests are not tolerated.
+
+### Percy.io
+
+* All apps with UI should be set up to submit to Percy.io as part of every PR.
+* For React-based apps, this typically means using Storybook and is a good reason to make state-lite UI components that are fully exercised by Storybook.
+* The Percy.io configuration should be set for a mobile width, the smallest desktop width, and a large desktop width.
+* Percy.io changes must be approved before merge. Make sure there are no surprises.
+* Non-deterministic UI, such as Mapbox or a random icon, should be either made deterministic or removed when run by Percy. Flaky UI is not tolerated.
+
+### AWS
+
+* All AWS setup should be done through CloudFormation templates. No one-off changes allowed.
+* Generic CloudFormation templates are checked in to the [devops](https://github.com/CityOfBoston/devops) repo. Services will also typically have a setup.yml template for service-specific customizations.
+* We should never be surprised by an outage. CloudWatch should be monitoring our apps and the services they depend on.
+* If an alarm goes off regularly, either its root cause should be fixed or the alarm should be adjusted or removed.
+
+### Opbeat
+
+* We use Opbeat to track server-side and client-side exceptions.
+* Exceptions we cannot eliminate should be silenced on the Opbeat side or prevented from throwing in the first place. If necessary, they should be converted to logs that can be monitored.
+
+### Updown.io
+
+* We use Updown.io for blackbox monitoring of our sites’ availability.
+* Yes, parking tickets goes down every night and it’s annoying.
+
+### Heroku
+
+* Heroku is appropriate for very one-off apps (such as the 311 crowdsource app) where we don’t mind not being on a boston.gov URL or waiting for the dyno to spin up after inactivity.
+
+### Slack
+
+* We chat with each other in the `#swe-pals` channel to pass along interesting engineering things or to co-ordinate shared things.
+* The `#digital_builds` channel reports build and deployment status.
+* The `#digital_monitoring` channel reports alerts and exceptions.
