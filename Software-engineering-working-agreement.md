@@ -14,7 +14,7 @@ We value continuous improvement. We hold retrospectives and experiment with our 
 
 We value consistency in user experience and in code.
 
-We value automation and defaults. Out-of-the-box solutions are easier maintain and teach than custom ones.
+We value automation and defaults. Out-of-the-box solutions are easier to maintain and teach than custom ones.
 
 We value security and privacy. We are stewards of the public’s data and take that responsibility seriously. We will not build software that can be used for abuse or harassment.
 
