@@ -42,9 +42,25 @@ See below about using a Kanban board to track prioritization within a project.
 
 **Daily standups:**
 
+Participants: devs, PMs
+
+Optional: design, content, CDO - they can be pulled in anytime, join anytime they wish - full team will have these updates too
+
+* Accomplishments or discoveries from the previous day
+* Priorities for the day
+* Any roadblocks? Questions, or hang-ups?
+
 **Staff meeting:**
 
-**PM sync:**
+**Dev/PM sync:**
+
+Participants: devs, PMs, CDO
+
+Optional: design, content
+
+* ID pain points that PMs or CDO can alleviate
+* Prioritize tasks 
+* Groom backlog as time allows
 
 **#virtualdemo:** Every Friday, each member of the team should give a virtual “demo” of something that they shipped or is otherwise worth celebrating.
 
