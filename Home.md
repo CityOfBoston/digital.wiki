@@ -29,6 +29,8 @@ _Projects that are currently live in production but are not being actively worke
 * [Fleet pattern library](Fleet)
 * [Contact form](Contact-form)
 * [Amazon.boston.gov](https://Amazon.boston.gov)
+* [Climate Change Data](https://github.com/CityOfBoston/climatechangeisreal)
+* [Notice Signage](https://github.com/CityOfBoston/notice-signage)
 
 ### Prioritized Backlog
 _Projects that will be worked on next. The two focus areas are to reimplement cityofboston.gov’s legacy apps and to consolidate Heroku apps on AWS._
