@@ -44,13 +44,15 @@ See below about using a Kanban board to track prioritization within a project.
 
 Participants: devs, PMs
 
-Optional: design, content, CDO - they can be pulled in anytime, join anytime they wish - full team will have these updates too
+Optional: design, content, CDO - they can be pulled in anytime, join anytime they wish 
 
 * Accomplishments or discoveries from the previous day
 * Priorities for the day
-* Any roadblocks? Questions, or hang-ups?
+* Any roadblocks, questions, or hang-ups?
 
 **Staff meeting:**
+
+Participants: All digital team members plus invited guests as appropriate
 
 **Dev/PM sync:**
 
@@ -58,7 +60,7 @@ Participants: devs, PMs, CDO
 
 Optional: design, content
 
-* ID pain points that PMs or CDO can alleviate
+* Identify pain points that PMs or CDO can alleviate
 * Prioritize tasks 
 * Groom backlog as time allows
 
