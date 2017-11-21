@@ -14,6 +14,7 @@ Note that while this site’s pages are publicly available on the web, not all d
 _These projects are currently being worked on for either initial launch or continuous feature development._
 * [Boston.gov](Boston.gov)
 * [311 web portal](311-web-portal)
+* [311 crowdsourcing](https://github.com/CityOfBoston/311-description-crowdsource)
 * [Death certificates](Death-certificates)
 * Budget
 
@@ -27,7 +28,7 @@ _These projects are being driven and developed by other departments, with guidan
 _Projects that are currently live in production but are not being actively worked on._
 * [Fleet pattern library](Fleet)
 * [Contact form](Contact-form)
-* [Amazon.boston.gov](Amazon.boston.gov)
+* [Amazon.boston.gov](https://Amazon.boston.gov)
 
 ### Prioritized Backlog
 _Projects that will be worked on next. The two focus areas are to reimplement cityofboston.gov’s legacy apps and to consolidate Heroku apps on AWS._
