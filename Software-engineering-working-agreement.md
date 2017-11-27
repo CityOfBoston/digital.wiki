@@ -30,7 +30,7 @@ We run fairly process-lite, not because we reject process in general, we just on
 
 ### Prioritization
 
-The overall prioritization of projects is the responsibility of the Chief Digital Officer, and should be the guide for deciding which new work to pull, though, absent deadlines, use good judgement to avoid switching cost when jumping between products.
+The overall prioritization of projects is the responsibility of the Chief Digital Officer, and should be the overall guide for deciding which new work to pull. Engineers have some leeway in this area to try and minimize switching cost between projects.
 
 Prioritization of a project’s features is the responsibility of the product manager for that project. Work for a project should generally be pulled in priority order. Use good judgement to pull other work if available time or available collaborators suggests it.
 
