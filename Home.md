@@ -15,7 +15,8 @@ Note that while this site’s pages are publicly available on the web, not all d
 ### Active Development
 _These projects are currently being worked on for either initial launch or continuous feature development._
 * [Boston.gov / The Hub](Boston.gov)
-  * Maps module
+  * Bug backlog
+  * ESRI Leaflet Maps module
   * search.boston.gov decommission/convert to Drupal search module (Heroku turndown)
 * [311 web portal](311-web-portal) / [311 crowdsourcing](https://github.com/CityOfBoston/311-description-crowdsource)
 * Budget
