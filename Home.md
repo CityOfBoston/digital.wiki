@@ -36,6 +36,8 @@ _These projects are being driven and developed by other departments, with guidan
 _Projects that will be worked on next. The two focus areas are to reimplement cityofboston.gov’s legacy apps and to consolidate Heroku apps on AWS._
 
 * [Maps](Maps-app) migration to S3 (Heroku)
+* Procurement advertisement (cityofboston.gov)
+* Drupal 7 to Drupal 8 migration
 * OEM alerts migration (Heroku)
 * Dog licenses (cityofboston.gov)
 * Assessing online (cityofboston.gov)
