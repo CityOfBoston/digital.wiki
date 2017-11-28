@@ -31,6 +31,7 @@ _These projects are being driven and developed by other departments, with guidan
 * [SuccessLink](https://github.com/MAPC/youth-match-v2) 
 * Retirement calculator
 * [Code enforcement](Code-enforcement)
+* Legislative transparency
 
 ### Prioritized Backlog
 _Projects that will be worked on next. The two focus areas are to reimplement cityofboston.gov’s legacy apps and to consolidate Heroku apps on AWS._
