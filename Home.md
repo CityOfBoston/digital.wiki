@@ -15,17 +15,17 @@ Note that while this site’s pages are publicly available on the web, not all d
 ### Active Development
 _These projects are currently being worked on for either initial launch or continuous feature development._
 * [Boston.gov / The Hub](Boston.gov)
-  * Bug backlog _fixing_
-  * ESRI Leaflet Maps module _planning_
-  * search.boston.gov decommission/convert to Drupal search module (Heroku turndown) _implementing_
-* [311 web portal](311-web-portal) / [311 crowdsourcing](https://github.com/CityOfBoston/311-description-crowdsource) _implementing_
-* FY19 Budget Site _implementing_
-* [Death certificates](Death-certificates) _implementing_
-* [cityofboston.gov](cityofboston.gov) decommission _planning_
-* [Forms online](https://github.com/CityOfBoston/forms) _implementing_
-* Email newsletters _implementing_
-* No-Tow _fixing_
-* Drupal 7 to Drupal 8 migration _planning_
+  * Bug backlog — _fixing_
+  * ESRI Leaflet Maps module — _planning_
+  * search.boston.gov decommission/convert to Drupal search module (Heroku turndown) — _implementing_
+* [311 web portal](311-web-portal) / [311 crowdsourcing](https://github.com/CityOfBoston/311-description-crowdsource) — _implementing_
+* FY19 Budget Site — _implementing_
+* [Death certificates](Death-certificates) — _implementing_
+* [cityofboston.gov](cityofboston.gov) decommission — _planning_
+* [Forms online](https://github.com/CityOfBoston/forms) — _implementing_
+* Email newsletters — _implementing_
+* No-Tow — _fixing_
+* Drupal 7 to Drupal 8 migration — _planning_
 
 ### Supporting Development
 _These projects are being driven and developed by other departments, with guidance and productionization support from the Digital team._
