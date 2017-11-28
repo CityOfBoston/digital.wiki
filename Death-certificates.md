@@ -16,5 +16,4 @@ Online shopping cart for death certificates from the Registry department.
 * [Funeral home usability script](https://docs.google.com/a/boston.gov/document/d/1LqCO1s300tryn_LWHsFtoZQf41Vg1HLoVUnvoc8HhEI/edit?usp=sharing)
 
 ### Testing/Iteration
-* [UI Iterations] 
-(https://registry-certs.digital-staging.boston.gov/storybook/?selectedKind=Nav&selectedStory=normal%20page&full=0&down=1&left=1&panelRight=0&downPanel=storybook%2Factions%2Factions-panel)
+* [UI Iterations](https://registry-certs.digital-staging.boston.gov/storybook/?selectedKind=Nav&selectedStory=normal%20page&full=0&down=1&left=1&panelRight=0&downPanel=storybook%2Factions%2Factions-panel)
