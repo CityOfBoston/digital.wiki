@@ -15,16 +15,17 @@ Note that while this site’s pages are publicly available on the web, not all d
 ### Active Development
 _These projects are currently being worked on for either initial launch or continuous feature development._
 * [Boston.gov / The Hub](Boston.gov)
-  * Bug backlog
-  * ESRI Leaflet Maps module
-  * search.boston.gov decommission/convert to Drupal search module (Heroku turndown)
-* [311 web portal](311-web-portal) / [311 crowdsourcing](https://github.com/CityOfBoston/311-description-crowdsource)
-* FY19 Budget Site
-* [Death certificates](Death-certificates)
-* [cityofboston.gov](cityofboston.gov) decommission
-* [Forms online](https://github.com/CityOfBoston/forms)
-* Email newsletters
-* No-Tow
+  * Bug backlog _fixing_
+  * ESRI Leaflet Maps module _planning_
+  * search.boston.gov decommission/convert to Drupal search module (Heroku turndown) _implementing_
+* [311 web portal](311-web-portal) / [311 crowdsourcing](https://github.com/CityOfBoston/311-description-crowdsource) _implementing_
+* FY19 Budget Site _implementing_
+* [Death certificates](Death-certificates) _implementing_
+* [cityofboston.gov](cityofboston.gov) decommission _planning_
+* [Forms online](https://github.com/CityOfBoston/forms) _implementing_
+* Email newsletters _implementing_
+* No-Tow _fixing_
+* Drupal 7 to Drupal 8 migration _planning_
 
 ### Supporting Development
 _These projects are being driven and developed by other departments, with guidance and productionization support from the Digital team._
@@ -38,7 +39,6 @@ _Projects that will be worked on next. The two focus areas are to reimplement ci
 
 * [Maps](Maps-app) migration to S3 (Heroku)
 * Procurement advertisement (cityofboston.gov)
-* Drupal 7 to Drupal 8 migration
 * OEM alerts migration (Heroku)
 * Dog licenses (cityofboston.gov)
 * Assessing online (cityofboston.gov)
