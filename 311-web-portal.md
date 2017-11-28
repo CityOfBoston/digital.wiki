@@ -24,3 +24,4 @@ New frontend to replace 311.boston.gov when the new Salesforce-based backend rol
 * [Automate list of top requests on homepage](https://github.com/CityOfBoston/311/issues/303)
 * [Add icons to map view](https://github.com/CityOfBoston/311/issues/227)
 * [Prompt for MBTA for transit issues](https://github.com/CityOfBoston/311/issues/228)
+* [Allow ability to view private/blocked cases on unauthenticated version of site](https://github.com/CityOfBoston/311/issues/374)
