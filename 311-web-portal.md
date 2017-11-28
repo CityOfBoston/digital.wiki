@@ -16,7 +16,7 @@ New frontend to replace 311.boston.gov when the new Salesforce-based backend rol
 * **Engineering:** Fin Hopkins
 
 ### Documentation
-* [Locator Test Results]((https://docs.google.com/spreadsheets/d/1OSQiyMkbNYRpGAp73LKF-B0Su1IhlFgryq1q4NQo9vM/edit?ts=5a1c2401#gid=0)
+* [Locator Test Results](https://docs.google.com/spreadsheets/d/1OSQiyMkbNYRpGAp73LKF-B0Su1IhlFgryq1q4NQo9vM/edit?ts=5a1c2401#gid=0)
 
 ### Potential Future Enhancements [which will be cleared out quarterly based on public feedback/needs]
 * [Add accessibility toolbar on mobile](https://github.com/CityOfBoston/311/issues/397)
