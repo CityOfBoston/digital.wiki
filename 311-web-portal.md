@@ -19,9 +19,12 @@ New frontend to replace 311.boston.gov when the new Salesforce-based backend rol
 * [Locator Test Results](https://docs.google.com/spreadsheets/d/1OSQiyMkbNYRpGAp73LKF-B0Su1IhlFgryq1q4NQo9vM/edit?ts=5a1c2401#gid=0)
 
 ### Potential Future Enhancements [which will be cleared out quarterly based on public feedback/needs]
-* [Add accessibility toolbar on mobile](https://github.com/CityOfBoston/311/issues/397)
-* [Add top services requested to 'all service requests' page](https://github.com/CityOfBoston/311/issues/332)
+* [Allow ability to view private/blocked cases on unauthenticated version of site](https://github.com/CityOfBoston/311/issues/374)
 * [Automate list of top requests on homepage](https://github.com/CityOfBoston/311/issues/303)
+* [Add top services requested to 'all service requests' page](https://github.com/CityOfBoston/311/issues/332)
 * [Add icons to map view](https://github.com/CityOfBoston/311/issues/227)
 * [Prompt for MBTA for transit issues](https://github.com/CityOfBoston/311/issues/228)
-* [Allow ability to view private/blocked cases on unauthenticated version of site](https://github.com/CityOfBoston/311/issues/374)
+* ["Expand All" button on All Services page](https://github.com/CityOfBoston/311/issues/752)
+* [Add accessibility toolbar on mobile](https://github.com/CityOfBoston/311/issues/397)
+* [Run site through bing translate](https://github.com/CityOfBoston/311/issues/214)
+* [Move 'Unit' Down One Line on Location Picker](https://github.com/CityOfBoston/311/issues/772)
