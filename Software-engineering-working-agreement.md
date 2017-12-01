@@ -60,9 +60,11 @@ Participants: devs, PMs, CDO
 
 Optional: design, content
 
-* Identify pain points that PMs or CDO can alleviate
-* Prioritize tasks 
-* Groom backlog as time allows
+1) Look over the [project prioritization](Home) and adjust as necessary
+1) What is our focus for the week? 
+1) What value are we shipping to constituents this week?
+1) What's slowing us down / how can we go faster? [identify any pain points]
+1) Are there any experiments we want to run with our process?
 
 **#virtualdemo:** Every Friday, each member of the team should give a virtual “demo” of something that they shipped or is otherwise worth celebrating.
 
@@ -77,8 +79,25 @@ Optional: design, content
 * PRs should be merged by the assignee, who is typically the person who made the PR.
 * Code reviews are required if more than one engineer has interest in the repo, regardless of the relative experience between the engineers.
 * Code reviews take priority over feature work, and must be responded to quickly.
-* If continuous deployment is possible for a repo, that repo’s default branch should be called `production`, and PRs should be merged to it and deployed presently. It must be made “protected” in GitHub.
-* Repos can also have a `staging` branch that can be force-pushed to for deployment to a staging environment.
+
+#### Continuous deployment apps
+
+_For our S3 and Node-based apps, which can be pushed to production any time_
+
+* The repo’s default branch is `production`, and PRs should be merged to it and deployed presently. It must be made “protected” in GitHub.
+* Repos have a `staging` branch that can be force-pushed to for deployment to a staging environment, for changes that need production-like validation before being available publically.
+
+#### Fixed-schedule deployments
+
+_Boston.gov and the Hub are deployed on a fixed schedule rather than continuously, owing to the disruption of pushing new Drupal changes._
+
+* Changes are made against a `develop` branch rather than `production`
+* `develop` branch is pushed to a staging environment on a weekly schedule
+* Issue creator / feature owner validates fixes on staging
+* Code gets merged to `production` branch and pushed to production the following week
+* Issues move from “Inventory” to “Closed” after pushing to Production
+
+_Possible change:_ Adding a “Staging” lane to differentiate with “Inventory” (not yet pushed to staging).
 
 ### ZenHub
 
