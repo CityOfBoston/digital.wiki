@@ -93,9 +93,10 @@ _Boston.gov and the Hub are deployed on a fixed schedule rather than continuousl
 
 * Changes are made against a `develop` branch rather than `production`
 * `develop` branch is pushed to a staging environment on a weekly schedule
+* Issues in “Inventory” Kanban column get moved to “Staging” column
 * Issue creator / feature owner validates fixes on staging
 * Code gets merged to `production` branch and pushed to production the following week
-* Issues move from “Inventory” to “Closed” after pushing to Production
+* Issues move from “Staging” column to “Closed” after pushing to Production
 
 _Possible change:_ Adding a “Staging” lane to differentiate with “Inventory” (not yet pushed to staging).
 
