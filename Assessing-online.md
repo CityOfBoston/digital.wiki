@@ -1,4 +1,4 @@
 
 ### Contacts
 
-* *Legacy Engineering:* Satyen Shah
+* **Legacy Engineering:** Satyen Shah
