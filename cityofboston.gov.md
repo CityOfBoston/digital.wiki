@@ -18,5 +18,5 @@ cityofboston.gov is the city’s old IIS webserver, hosted in its datacenter and
 * **Content Migration:** James Duffy
 
 ### Documentation
-* [Digital Apps Review)(https://docs.google.com/a/boston.gov/spreadsheets/d/1P6aBfR0rlltQgrCupTcvCvO70HzViQe6HxI3IiJWLXA/edit?usp=drive_web)
+* [Digital Apps Review](https://docs.google.com/a/boston.gov/spreadsheets/d/1P6aBfR0rlltQgrCupTcvCvO70HzViQe6HxI3IiJWLXA/edit?usp=drive_web)
 * [Cityofboston.gov audit](https://docs.google.com/spreadsheets/d/1iCRiCTp3KmoAo85fm0WzXJPAFoPmyaZ2mkikNC5IqQs/edit#gid=2122183305) — November 2017 accounting of the directories and redirects
