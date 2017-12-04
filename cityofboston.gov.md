@@ -2,7 +2,7 @@ cityofboston.gov is the city’s old IIS webserver, hosted in its datacenter and
 
 **Decomission plans:** Delete files that are hidden by redirects, migrate any remaining useful content, reimplement the remaining webapps with the latest brand, re-deploy as a simple Apache server to handle `.htaccess`-based redirects.
 
-### Remaining Apps (possibly incomplete)
+### Remaining Apps (Incomplete. See documentation links.)
 * [Dog licenses](Dog-licenses)
 * [Assessing online](Assessing-online)
 * [No-Tow](No-Tow)
