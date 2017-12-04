@@ -10,7 +10,7 @@ These pages document product and engineering information for projects the Digita
 
 Note that while this site’s pages are publicly available on the web, not all documentation links are visible outside of the boston.gov organization.
 
-**Priorities current as of 11/27/17.**
+**Priorities current as of 12/4/17.**
 
 ### Active Development
 _These projects are currently being worked on for either initial launch or continuous feature development._
@@ -24,7 +24,6 @@ _These projects are currently being worked on for either initial launch or conti
 * [cityofboston.gov](cityofboston.gov) decommission — _planning_
 * [Forms online](https://github.com/CityOfBoston/forms) — _implementing_
 * Email newsletters — _implementing_
-* No-Tow — _fixing_
 * Drupal 7 to Drupal 8 migration — _planning_
 
 ### Supporting Development
@@ -32,7 +31,6 @@ _These projects are being driven and developed by other departments, with guidan
 * [SuccessLink](https://github.com/MAPC/youth-match-v2) 
 * Retirement calculator
 * [Code enforcement](Code-enforcement)
-* Legislative transparency
 
 ### Prioritized Backlog
 _Projects that will be worked on next. The two focus areas are to reimplement cityofboston.gov’s legacy apps and to consolidate Heroku apps on AWS._
@@ -54,3 +52,4 @@ _Projects that are currently live in production and owned by the Digital team bu
 * [Notice Signage](https://github.com/CityOfBoston/notice-signage)
 * CityScore API
 * CodeRED API connection
+* No-Tow
