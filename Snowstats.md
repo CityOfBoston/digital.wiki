@@ -3,7 +3,7 @@ Allows residents to monitor Boston’s snow operations including an overview of 
 Links
 
 App: http://snowstats.boston.gov/ [currently unresponsive]
-Github: https://github.com/CityOfBoston/snowstats 
+<br>Github: https://github.com/CityOfBoston/snowstats 
 
 Contacts
 
