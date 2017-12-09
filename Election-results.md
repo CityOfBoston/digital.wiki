@@ -6,7 +6,7 @@ Digital team maintains a service that shows unofficial election results on elect
 
 ### Documentation
 
-* **GitHub:** https://github.com/CityOfBoston/cob-election-results/README.md
+* **GitHub:** https://github.com/CityOfBoston/cob-election-results/blob/master/README.md
 
 ### Contacts
 * **Engineering:** Matt Crist
