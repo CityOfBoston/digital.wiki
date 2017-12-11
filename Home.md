@@ -50,7 +50,7 @@ _Projects that are currently live in production and owned by the Digital team bu
 * [Amazon.boston.gov](https://Amazon.boston.gov)
 * [Climate Change Data](https://github.com/CityOfBoston/climatechangeisreal)
 * [Notice Signage](https://github.com/CityOfBoston/notice-signage)
-* [CityScore API](CityScore-api)
+* [CityScore API](CityScore-API)
 * CodeRED API connection
 * No-Tow
 * [Snowstats](Snowstats) 
