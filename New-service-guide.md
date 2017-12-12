@@ -142,3 +142,14 @@ Monitor the deployment in the CloudFormation UI.
 You’ll need to get public DNS to point your new domain name to the ALB. Under EC2 > Load Balancing > Load Balancers find your ALB and copy its “DNS name”.
 
 Next, email Frank to ask for a CNAME from your service’s public DNS from above to this ALB address.
+
+
+### Configuration
+
+Likely, before your service can start working, you’ll need to add .env and TLS configuration for it. This is done through an S3 bucket, either “digital-apps-staging-config” or “digital-apps-prod-config”. The default Docker entrypoint.sh for our services automatically downloads the contents of the service’s sub-path in the bucket to the app’s directory before starting it.
+
+You’ll need to create a directory in the appropriate bucket named with your service’s kebab-case short name and add files to it. For most services that will be a .env file, and for web services a server.key and server.crt file as well.
+
+The directories in this bucket are protected so that each service can only read its own sub-path.
+
+For information on how to KMS-encrypt secrets, see [encrypting service configuration](Encrypting-service-configuration).
