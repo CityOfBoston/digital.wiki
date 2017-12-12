@@ -164,3 +164,11 @@ $ openssl rsa -passin pass:x -in server.pass.key -out server.key
 $ openssl req -new -key server.key -out server.csr
 $ openssl x509 -req -sha256 -in server.csr -signkey server.key -out server.crt
 ```
+
+### Running the service
+
+You can test that your service starts up and can serve traffic by going to Elastic Container Service > Clusters. Pick your cluster and “Update” your service’s “Number of tasks”.
+
+You should see things update and reach a “Steady state”. If you go to EC2 > Load Balancing > Target Groups, you should see a healthy target in the service’s target group.
+
+Monitor whether there are many task creations in the service’s events, which is a sign of flapping. If there is, or the service does not register as healthy, check the logs in CloudWatch.
