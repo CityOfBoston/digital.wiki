@@ -107,7 +107,7 @@ Set these environment variables under the “Settings” section of the Travis 
 
 **STAGING_CLUSTER_STACK** _public_ — “AppsStaging” or “AppsProd”
 
-**STAGING_DESIRED_COUNT** _public_ — Number of instances to actually run. You should start this at 0 to get the stack created without worrying about passing health checks with running service tasks.
+**STAGING_DESIRED_COUNT** _public_ — Number of instances to actually run. You should start this at 0 to get the stack created without worrying about configuration or passing health checks with running service tasks.
 
 **STAGING_REPOSITORY_NAME** — Look this up under Elastic Container Service > Repositories. The UI refers to it as the “Repository URI”. Kept private because it has our account ID.
 
