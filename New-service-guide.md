@@ -153,3 +153,14 @@ You’ll need to create a directory in the appropriate bucket named with your se
 The directories in this bucket are protected so that each service can only read its own sub-path.
 
 For information on how to KMS-encrypt secrets, see [encrypting service configuration](Encrypting-service-configuration).
+
+#### TLS Setup
+
+The ALB -> service communication must be over TLS, but it’s ok to use a self-signed certificate. Here’s the command line for creating a fresh server.key and server.crt, though you can also just copy from another service.
+
+```
+$ openssl genrsa -des3 -passout pass:x -out server.pass.key 2048
+$ openssl rsa -passin pass:x -in server.pass.key -out server.key
+$ openssl req -new -key server.key -out server.csr
+$ openssl x509 -req -sha256 -in server.csr -signkey server.key -out server.crt
+```
