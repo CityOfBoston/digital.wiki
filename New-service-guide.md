@@ -33,7 +33,9 @@ Run `docker build .` to test that the container can build.
 ### AWS
 
 #### Shared load balancer
-Look at the [shared resource list](Shared-resource-list) and find an unused listener priority for the ALB you’re connecting to.
+Look at the [shared resource list](Shared-resource-list) and add a new priority entry for your service in the ALB you’re going to use (or claim an “unused” number).
+
+(See below for picking the stack name and ALB you’ll put in here.)
 
 #### Deploy user
 Under IAM > Users click “Add user” to make a user for Travis deploys. (Don’t do this if you’re adding production to a service that’s already deployed to staging; they’ll share a user.) Give it the name travis-ci.org+<GitHub repo>. Enable “Programmatic access” and don’t give it any permissions.
@@ -56,5 +58,20 @@ _Worker services will not have all of these parameters._
 
 **DeployUserName:** Either the user you created just above, or the current staging Travis user, if you’re adding a production build.
 
+**Environment:** Either “staging” or “production”. Currently passed to the common / webapp resources templates but not used by anyone.
+
+**LoadBalancerListenerPriority:** The claimed priority from the [shared resource list](Shared-resource-list) document.
+
+**LoadBalancerStack:** If you’re on staging, “AppsStagingAlb”. If you’re in production but don’t need Incapsula in front of your service, “AppsPublicAlb”. If you want an ALB that only allows City / Incapsula traffic, “AppsProdAlb”.
+
+**PublicDnsName:** Fully-qualified domain name your app will be accessible at. Likely something like `short-name.digital-staging.boston.gov`
+
+**ServiceDesiredCount:** Number of instances you intend to run. **Used only for monitoring.** The deploy script is where the actual number of running services is set. (It’s up to you to keep these consistent.)
+
+**ShortName:** kebab-case name for your service. Used in making log streams, ECS registries, _&c._ Should be close to the GitHub repository name, and the kebab-case translation of the ShortName from the “Stack name” field. Shouldn’t be too long.
+
+Click **Next**. Under **Advanced** set the “Notification options” to the “Existing Amazon SNS topic” of “AppsSns-Deploy”. This will send deploy / rollback notices to Slack via the Shippy-Toe service.
+
+Click **Next** again, acknowledge that IAM resources will be created, and click **Create**.
 
 Make sure to set the Notification SNS to “Apps-Deploy”
