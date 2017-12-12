@@ -76,7 +76,7 @@ Click **Next** again, acknowledge that IAM resources will be created, and click 
 
 After a few minutes (many minutes if a CloudFront distribution is set up) you should have a CloudFormation stack for your service and either one or two substacks of common resources. Now on to Travis to set up your first deploy.
 
-#### Travis
+### Travis
 
 It is Travis’s job to run tests and, for changes on “staging” and “production” branches, build a Docker image, push it to the repository, and create a CloudFormation changeset that, when applied, will deploy the new code.
 
@@ -88,6 +88,8 @@ Copying a .travis.yml file from a working repository should mean that the follow
  * Running on all PRs but only staging, production, and [Greenkeeper](https://greenkeeper.io/) branches
  * Installing the `awscli` command-line tool in a `before_deploy` step
  * Running `deploy/deploy.sh` with `$STAGING_` environment variables on the production branch.
+
+#### Environment Variables
 
 Now, all you need to do next set up is a million environment variables. We make as many public as we can to make it easier to debug and track down things.
 
@@ -111,6 +113,32 @@ Set these environment variables under the “Settings” section of the Travis 
 
 **STAGING_REPOSITORY_NAME** — Look this up under Elastic Container Service > Repositories. The UI refers to it as the “Repository URI”. Kept private because it has our account ID.
 
-Once these are in place, push your branch to staging with the repo setup from above and see if it works. You’ll want to keep an eye on the Travis build log.
+
+#### Creating the Deploy Stack
+
+The Travis deploy user does not have permission to create a CloudFormation stack, just to propose a changeset for it. So, you’ll need to create the stack yourself before the Travis deploy can succeed.
+
+To do this, you’ll need many of the values from above.
+
+In the CloudFormation UI, create a new Stack.
+
+1. For the template, paste in the `DEPLOY_TEMPLATE_S3_HTTPS` URL
+1. The “Stack name” should be your service’s stack name plus “-Deploy” on the end
+1. For the Parameters, fill in matching values from above. Leave GitBranch and GitRevision blank. The Tag should default to “latest”. Keep that default.
+1. On the next page, under Advanced, set the SNS topic to AppsSns-Deploy, as before.
+1. Create the stack.
+
+#### Test Deploy from Travis
+
+Now go back and push your branch so that Travis sees it and runs a build. It should create a changeset, and Shippy-Toe should message the #digital_builds channel with the command line to execute it.
+
+Make sure that you’re logged in to AWS command line tools with an account in the DIGITAL-ADMIN-LOCAL-CLI group and paste that command into a terminal window.
+
+Monitor the deployment in the CloudFormation UI.
 
 
+### DNS
+
+You’ll need to get public DNS to point your new domain name to the ALB. Under EC2 > Load Balancing > Load Balancers find your ALB and copy its “DNS name”.
+
+Next, email Frank to ask for a CNAME from your service’s public DNS from above to this ALB address.
