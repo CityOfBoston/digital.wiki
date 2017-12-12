@@ -33,7 +33,7 @@ Run `docker build .` to test that the container can build.
 ### AWS
 
 #### Shared load balancer
-Under EC2 Dashboard > Load Balancing > Load Balancers pick the load balancer you’ll be binding to and make a note of how many rules are currently in its listener. You’ll need to specify the index of your rule and it will need to be one more than the highest number currently there.
+Look at the [shared resource list](Shared-resource-list) and find an unused listener priority for the ALB you’re connecting to.
 
 #### Deploy user
 Under IAM > Users click “Add user” to make a user for Travis deploys. (Don’t do this if you’re adding production to a service that’s already deployed to staging; they’ll share a user.) Give it the name travis-ci.org+<GitHub repo>. Enable “Programmatic access” and don’t give it any permissions.
