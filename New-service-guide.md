@@ -74,4 +74,43 @@ Click **Next**. Under **Advanced** set the “Notification options” to the “
 
 Click **Next** again, acknowledge that IAM resources will be created, and click **Create**.
 
-Make sure to set the Notification SNS to “Apps-Deploy”
+After a few minutes (many minutes if a CloudFront distribution is set up) you should have a CloudFormation stack for your service and either one or two substacks of common resources. Now on to Travis to set up your first deploy.
+
+#### Travis
+
+It is Travis’s job to run tests and, for changes on “staging” and “production” branches, build a Docker image, push it to the repository, and create a CloudFormation changeset that, when applied, will deploy the new code.
+
+Before going live, a service’s production branch should deploy to a staging environment. After go-live, it should go to production instead, with a staging branch available for force-pushing code to test internally. (Most changes should go directly to prod.)
+
+Copying a .travis.yml file from a working repository should mean that the following things are set up:
+
+ * A “trusty” distribution with the “docker” service enabled
+ * Running on all PRs but only staging, production, and [Greenkeeper](https://greenkeeper.io/) branches
+ * Installing the `awscli` command-line tool in a `before_deploy` step
+ * Running `deploy/deploy.sh` with `$STAGING_` environment variables on the production branch.
+
+Now, all you need to do next set up is a million environment variables. We make as many public as we can to make it easier to debug and track down things.
+
+Set these environment variables under the “Settings” section of the Travis configuration. Toggle on the “Display value in build log” for all “public” variables. (It defaults to “Off”)
+
+**AWS_ACCESS_KEY_ID** _public_ — The access key for the travis-ci+XXXXX deploy user you created above via the IAM UI. If you’ve lost the authentication info, reset it in the IAM interface.
+
+**AWS_DEFAULT_REGION** _public_ — us-east-1
+
+**AWS_SECRET_ACCESS_KEY** — Secret key from the Travis deploy user.
+
+**DEPLOY_NOTIFICATION_ARN** — The ARN (starting with `arn:aws:…`) of the AppsSns-Deploy topic. Look this up in the Simple Notification Service > Topics UI. We keep it private because it contains our AWS account ID.
+
+**DEPLOY_TEMPLATE_S3_HTTPS** _public_ — HTTPS URL starting with `https://cob-digital-cf-templates.s3.amazonaws.com/service/` Likely either the `default-webapp-service.yml` or `default-worker-service.yml`, though it could also be a service-specific template under the `custom` subdirectory. (This variable used to be public to obscure the bucket name, but it’s all access-controlled anyway.)
+
+**STAGING_APP_STACK** _public_ — Name of the stack created above for the service. _E.g._ “AppsStaging-RegistryCerts”
+
+**STAGING_CLUSTER_STACK** _public_ — “AppsStaging” or “AppsProd”
+
+**STAGING_DESIRED_COUNT** _public_ — Number of instances to actually run. You should start this at 0 to get the stack created without worrying about passing health checks with running service tasks.
+
+**STAGING_REPOSITORY_NAME** — Look this up under Elastic Container Service > Repositories. The UI refers to it as the “Repository URI”. Kept private because it has our account ID.
+
+Once these are in place, push your branch to staging with the repo setup from above and see if it works. You’ll want to keep an eye on the Travis build log.
+
+
