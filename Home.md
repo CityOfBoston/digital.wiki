@@ -36,7 +36,7 @@ _These projects are being driven and developed by other departments, with guidan
 _Projects that will be worked on next. The two focus areas are to reimplement cityofboston.gov’s legacy apps and to consolidate Heroku apps on AWS._
 
 * OEM alerts migration (Heroku)
-* [Assessing online] (Assessing online)
+* [Assessing online](Assessing online)
 * No-Tow
 * Dog licenses (cityofboston.gov)
 
