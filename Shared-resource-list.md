@@ -6,6 +6,8 @@ Redis supports up to 16 separate databases. We combine Redis users into the same
 
 ### AppsStagingAlb
 
+Used for all staging environment apps. Publicly accessible.
+
 **Listener Priorities:**
 
 1: AppsStaging-RegistryCerts<br/>
@@ -16,11 +18,15 @@ Redis supports up to 16 separate databases. We combine Redis users into the same
 
 ### AppsProdAlb
 
+Used for some prod environment apps. Limited to only accept traffic from the City network and Incapsula’s reverse proxies.
+
 **Listener Priorities**
 
 _none yet_
 
 ### AppsPublicAlb
+
+Used for prod environment apps that don’t need to be behind Incapsula. Publicly accessible.
 
 **Listener Priorities:**
 
