@@ -18,7 +18,6 @@ _These projects are currently being worked on for either initial launch or conti
   * ESRI Leaflet Maps module — _planning_
   * search.boston.gov decommission/convert to Drupal search module (Heroku turndown) — _inventory_
 * [311 web portal](311-web-portal) / [311 crowdsourcing](https://github.com/CityOfBoston/311-description-crowdsource) — _implementing_
-* Wicked Free Wifi landing pages - _implementing_
 * Procurement advertisement (cityofboston.gov) — _implementing_
 * [Death certificates](Death-certificates) — _implementing_
 * FY19 Budget Site — _implementing_
@@ -53,3 +52,4 @@ _Projects that are currently live in production and owned by the Digital team bu
 * CodeRED API connection
 * [Snowstats](Snowstats) 
 * [Election results](Election-results)
+* Wicked Free Wi-Fi landing pages
