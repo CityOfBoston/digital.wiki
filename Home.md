@@ -25,6 +25,7 @@ _These projects are currently being worked on for either initial launch or conti
 * [Forms online](https://github.com/CityOfBoston/forms) — _implementing_
 * Email newsletters — _implementing_
 * Drupal 7 to Drupal 8 migration — _planning_
+* Digital video / asset management — _planning_
 
 ### Supporting Development
 _These projects are being driven and developed by other departments, with guidance and productionization support from the Digital team._
