@@ -5,7 +5,7 @@
   * [Death certificates](Death-certificates)
   * [Budget](Budget)
   * [cityofboston.gov](cityofboston.gov)
-  * Maps
+  * [Data visualization library](Data-visualization-library)
   * [search.boston.gov](search.boston.gov)
 * Documentation
   * [Engineering guides](Engineering-guides)
