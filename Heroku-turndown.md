@@ -6,4 +6,4 @@ Engineering: Fin Hopkins, Matt Crist
 Product: Reilly Zlab
 
 **Documents**
- * [Apps](https://docs.google.com/a/boston.gov/spreadsheets/d/1rUV91I0PfQK6L4MHGAWdkNc-NJ8Qya3MOT48W70QAwQ/edit?usp=sharing)
+ * [Apps status / plan spreadsheet](https://docs.google.com/a/boston.gov/spreadsheets/d/1rUV91I0PfQK6L4MHGAWdkNc-NJ8Qya3MOT48W70QAwQ/edit?usp=sharing)
