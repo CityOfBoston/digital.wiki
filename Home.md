@@ -14,6 +14,7 @@ Note that while this site’s pages are publicly available on the web, not all d
 
 ### Active Development
 _These projects are currently being worked on for either initial launch or continuous feature development._
+
 * [Boston.gov / The Hub](Boston.gov)
   * ESRI Leaflet Maps module — _implementing_
   * search.boston.gov decommission/convert to Drupal search module ([Heroku turndown](Heroku)) — _inventory_
@@ -29,9 +30,9 @@ _These projects are currently being worked on for either initial launch or conti
 
 ### Supporting Development
 _These projects are being driven and developed by other departments, with guidance and productionization support from the Digital team._
+
 * Email newsletters
 * Retirement calculator
-* [Code enforcement](Code-enforcement)
 
 ### Prioritized Backlog
 _Projects that will be worked on next. The two focus areas are to reimplement cityofboston.gov’s legacy apps and to consolidate Heroku apps on AWS._
@@ -42,7 +43,6 @@ _Projects that will be worked on next. The two focus areas are to reimplement ci
 * Dog licenses (cityofboston.gov)
 
 ### Maintenance Mode
-
 _Projects that are currently live in production and owned by the Digital team but are not being actively worked on._
 
 * [Fleet pattern library](Fleet)
@@ -55,3 +55,8 @@ _Projects that are currently live in production and owned by the Digital team bu
 * [Snowstats](Snowstats) 
 * [Election results](Election-results)
 * Wicked Free Wi-Fi landing pages
+
+### Historical 
+_
+
+* [Code enforcement](Code-enforcement)
