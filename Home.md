@@ -57,6 +57,6 @@ _Projects that are currently live in production and owned by the Digital team bu
 * Wicked Free Wi-Fi landing pages
 
 ### Historical 
-_These projects are developed and owned by other departments, but the Digital Team provided guidance and productionization support during original build and/or enhancements. No active development or monitoring is being done on this by the Digital Team._
+_Projects that the Digital Team has had some involvement with in the past, but are maintained by other teams or departments._
 
 * [Code enforcement](Code-enforcement)
