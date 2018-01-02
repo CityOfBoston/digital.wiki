@@ -16,7 +16,7 @@ Note that while this site’s pages are publicly available on the web, not all d
 _These projects are currently being worked on for either initial launch or continuous feature development._
 * [Boston.gov / The Hub](Boston.gov)
   * ESRI Leaflet Maps module — _implementing_
-  * search.boston.gov decommission/convert to Drupal search module (Heroku turndown) — _inventory_
+  * search.boston.gov decommission/convert to Drupal search module ([Heroku turndown](Heroku-turndown)) — _inventory_
 * [311 web portal](311-web-portal) / [311 crowdsourcing](https://github.com/CityOfBoston/311-description-crowdsource) — _blocked_
 * Procurement advertisement (cityofboston.gov) — _implementing_
 * [Death certificates](Death-certificates) — _implementing_
@@ -37,7 +37,7 @@ _These projects are being driven and developed by other departments, with guidan
 ### Prioritized Backlog
 _Projects that will be worked on next. The two focus areas are to reimplement cityofboston.gov’s legacy apps and to consolidate Heroku apps on AWS._
 
-* OEM alerts migration (Heroku)
+* OEM alerts migration ([Heroku](Heroku-turndown))
 * [Assessing Online](Assessing-Online) (cityofboston.gov)
 * No-Tow
 * Dog licenses (cityofboston.gov)
