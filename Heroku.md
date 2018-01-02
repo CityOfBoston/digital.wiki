@@ -4,8 +4,8 @@ Using free Heroku dynos, especially code review deploys, is perfectly fine where
 
 **Contacts**
 
-Engineering: Fin Hopkins, Matt Crist
-Product: Reilly Zlab
+Engineering: Fin Hopkins, Matt Crist<br/>
+Product: Reilly Zlab<br/>
 
 **Documents**
  * [App status / migration plan spreadsheet](https://docs.google.com/a/boston.gov/spreadsheets/d/1rUV91I0PfQK6L4MHGAWdkNc-NJ8Qya3MOT48W70QAwQ/edit?usp=sharing)
