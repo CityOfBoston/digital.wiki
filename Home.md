@@ -21,12 +21,11 @@ _These projects are currently being worked on for either initial launch or conti
 * Procurement advertisement (cityofboston.gov) — _implementing_
 * [Death certificates](Death-certificates) — _implementing_
 * FY19 Budget Site — _blocked_
-* [cityofboston.gov](cityofboston.gov) decommission — _planning_
-* webcob cleanup - _implementing_
+* [cityofboston.gov](cityofboston.gov) decommission/webcob cleanup — _implementing_
 * [Forms online](https://github.com/CityOfBoston/forms) — _implementing_
 * Drupal 7 to Drupal 8 migration — _planning_
 * Digital video / asset management — _planning_
-* [Data visualization library](Data-visualization-library)
+* [Data visualization library](Data-visualization-library) - _implementing_
 
 ### Supporting Development
 _These projects are being driven and developed by other departments, with guidance and productionization support from the Digital team._
