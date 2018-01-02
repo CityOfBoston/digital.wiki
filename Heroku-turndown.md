@@ -1,5 +1,7 @@
 We need to get off all paid Heroku services, migrating to AWS/S3 as appropriate.
 
+Using free Heroku dynos, especially code review deploys, is perfectly fine where appropriate. Staging apps, however, should generally deploy to AWS to match production-like environments.
+
 **Contacts**
 
 Engineering: Fin Hopkins, Matt Crist
