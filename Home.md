@@ -51,7 +51,6 @@ _Projects that are currently live in production and owned by the Digital team bu
 * [Notice Signage](https://github.com/CityOfBoston/notice-signage)
 * [CityScore API](CityScore-API) ([Heroku](Heroku))
 * CodeRED API connection
-* [Snowstats](Snowstats) 
 * [Election results](Election-results)
 * Wicked Free Wi-Fi landing pages
 
@@ -59,3 +58,4 @@ _Projects that are currently live in production and owned by the Digital team bu
 _Projects that the Digital Team has had some involvement with in the past, but are maintained by other teams or departments._
 
 * [Code enforcement](Code-enforcement)
+* [Snowstats](Snowstats) 
