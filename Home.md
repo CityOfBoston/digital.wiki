@@ -16,7 +16,7 @@ Note that while this site’s pages are publicly available on the web, not all d
 _These projects are currently being worked on for either initial launch or continuous feature development._
 
 * [Boston.gov / The Hub](Boston.gov)
-  * ESRI Leaflet Maps module — _implementing_
+  * [ESRI Leaflet Maps module](Maps-module) — _implementing_
   * search.boston.gov decommission/convert to Drupal search module ([Heroku turndown](Heroku)) — _inventory_
 * [311 web portal](311-web-portal) / [311 crowdsourcing](https://github.com/CityOfBoston/311-description-crowdsource) — _blocked_
 * Procurement advertisement (cityofboston.gov) — _implementing_
@@ -26,7 +26,6 @@ _These projects are currently being worked on for either initial launch or conti
 * [Forms online](https://github.com/CityOfBoston/forms) — _implementing_
 * Drupal 7 to Drupal 8 migration — _planning_
 * Digital video / asset management — _planning_
-* [Data visualization library](Data-visualization-library) - _implementing_
 
 ### Supporting Development
 _These projects are being driven and developed by other departments, with guidance and productionization support from the Digital team._
