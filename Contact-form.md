@@ -25,7 +25,7 @@ The reply_to header of the email is set to the constituents email first and the 
 
 Here's a diagram of the overall flow:
 
-
+![diagram](https://user-images.githubusercontent.com/34665739/34566740-b4a90256-f12d-11e7-8162-f2abaaba7454.png)
 
 ### Links
 * **Production**: https://contactform.boston.gov/ – [Sidekiq dashboard](https://contactform.boston.gov/sidekiq)
