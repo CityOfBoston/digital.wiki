@@ -21,6 +21,8 @@ Emails are sent from an email address that is generated for each email sent. The
 
 {random_string}@contactform.boston.gov
 
+**We can't send the email from the original sender's email address as that could be a vector for an email spoofing attack.**
+
 The reply_to header of the email is set to the constituents email first and the unique address of the contact form second. When someone replies to the email the to address of the email is set to the constituents email first and the unique address second. This delivers two copies of the email. One goes directly to the constituent, and one to the contact form API. We log the response time using the copy that gets sent to the contact form API. Once the reply email is delivered to the constituent, further replies will be direct between the constituent and city.
 
 [Here's a diagram of the overall flow:](https://user-images.githubusercontent.com/34665739/34566740-b4a90256-f12d-11e7-8162-f2abaaba7454.png)
