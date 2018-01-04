@@ -7,6 +7,26 @@ It has no public UI and serves just as an AJAX endpoint (via CORS) for Boston.go
 
 It has a volume and response time dashboard behind a password, as well as the Sidekiq dashboard.
 
+## Sending email from Boston.gov
+
+The contact form API sends emails to any linked email address on Boston.gov. The API uses [Postmark](https://postmarkapp.com) to handle the sending of the emails. 
+
+### Logging
+
+When an email is sent using a contact form on Boston.gov, the API logs the IP address of the sender along with the message, to address, name, and from address in a database. 
+
+### Sending
+
+Emails are sent from an email address that is generated for each email sent. The format of the email address is:
+
+{random_string}@contactform.boston.gov
+
+The reply_to header of the email is set to the constituents email first and the unique address of the contact form second. When someone replies to the email the to address of the email is set to the constituents email first and the unique address second. This delivers two copies of the email. One goes directly to the constituent, and one to the contact form API. We log the response time using the copy that gets sent to the contact form API. Once the reply email is delivered to the constituent, further replies will be direct between the constituent and city.
+
+Here's a diagram of the overall flow:
+
+
+
 ### Links
 * **Production**: https://contactform.boston.gov/ – [Sidekiq dashboard](https://contactform.boston.gov/sidekiq)
 * **GitHub**: [CityOfBoston/cob-contact](https://github.com/CityOfBoston/cob-contact)
