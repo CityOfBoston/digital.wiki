@@ -38,7 +38,7 @@ _These projects are being driven and developed by other departments, with guidan
 ### Prioritized Backlog
 _Projects that will be worked on next. The two focus areas are to reimplement cityofboston.gov’s legacy apps and to consolidate Heroku apps on AWS._
 
-* [OEM alerts migration](emergency alerts) ([Heroku](Heroku))
+* [OEM alerts migration](emergency-alerts) ([Heroku](Heroku))
 * Boards and Commissions (cityofboston.gov)
 * [Assessing Online](Assessing-Online) (cityofboston.gov)
 * No-Tow
