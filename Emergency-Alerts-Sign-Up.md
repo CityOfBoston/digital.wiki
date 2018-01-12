@@ -27,6 +27,6 @@ UI Iterations
  
 Database 70% full [received notification] > Fin will address this as they port from AWS to Heroku
 Debt bash?
-Alert Boston can do multilingual, the new system can’t yet
+Alert Boston can do multilingual, the new system can’t yet (https://github.com/CityOfBoston/boston.gov/issues/882)
 Color issue: blue text on blue background (https://github.com/CityOfBoston/boston.gov/issues/727) -- Reilly update ticket 
 Matt will create wiki with links for things line Code Red API docs and create a better README
