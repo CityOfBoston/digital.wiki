@@ -1,9 +1,14 @@
-Takes form data from a component on Boston.gov and processes it with the CodeRed API (it’s a vendor that is a national notification system: phone calls, text alerts for emergencies for things like snow storms).
-We have a proxy application that sits in the middle because the CodeRed API requires you to login every time before interacting with it
-Alert Boston: https://public.coderedweb.com/cne/en-US/BFB5F355FAB8 (this does the same thing as the form on boston.gov)
+In progress by RZ:
+
+Takes form data from a component on Boston.gov (example here: https://www.boston.gov/departments/emergency-management#sign-up-for-alerts) and and processes it with the CodeRed API.
+ 
+[CodeRed](https://www.onsolve.com/solutions/products/codered/?nabe=4761028343889920:0&utm_referrer=https%3A%2F%2Fwww.google.com%2F) is a software used by the City to send emergency notifications. People need to opt into the system.
+
+We have a proxy application that sits in the middle, because CodeRed/Alert Boston requires you to login every time before interacting with it, the front end UI of Alert Boston does not match up with the City's brand, and we can not easily integrate/embed the Alert Boston/CodeRed UI into boston.gov: https://public.coderedweb.com/cne/en-US/BFB5F355FAB8 (this does the same thing as the form on boston.gov)
+
+Alert Boston sign up: https://public.coderedweb.com/cne/en-US/BFB5F355FAB8
 
 boston.gov/emergency-management (https://www.boston.gov/departments/emergency-management)
-https://www.boston.gov/departments/emergency-management#sign-up-for-alerts
 Component on boston.gov
 
 
