@@ -9,7 +9,7 @@ Product: Josh Gee
 Engineering: Matt Crist, Fin Hopkins
 
 Documents
-API documentation: [Matt or Josh need to put here]
+[API documentation](https://github.com/CityOfBoston/boston.gov/files/1391197/CGtemplate_language.2.xlsx)
 
 Requested Enhancements:
 * Need to move from Heroku to AWS
