@@ -38,3 +38,6 @@ The reply_to header of the email is set to the constituents email first and the 
 
 ### Documentation
 * [Upaknee re-subscribe API](https://drive.google.com/file/d/1DS7MlR7ayjy6lCV5ZKZ29zOkux2sqcRc/view)
+
+### Potential Future Enhancements [which will be cleared out quarterly based on public feedback/needs]
+* [Add ability to send to separate email addresses within a department (conditional sending)](https://github.com/CityOfBoston/boston.gov/issues/696)
