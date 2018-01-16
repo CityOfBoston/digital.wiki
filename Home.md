@@ -10,7 +10,9 @@ These pages document product and engineering information for projects the Digita
 
 Note that while this site’s pages are publicly available on the web, not all documentation links are visible outside of the boston.gov organization.
 
-**Priorities current as of 1/12/17.**
+**Priorities current as of 1/16/18.**
+
+### Debt Bash (Jan 16–19): https://github.com/orgs/CityOfBoston/projects/4
 
 ### Active Development
 _These projects are currently being worked on for either initial launch or continuous feature development._
@@ -18,15 +20,15 @@ _These projects are currently being worked on for either initial launch or conti
 * [Boston.gov / The Hub](Boston.gov)
   * [ESRI Leaflet Maps module](Maps-module) — _implementing_
   * search.boston.gov decommission/convert to Drupal search module ([Heroku turndown](Heroku)) — _inventory_
+  * documents management — _planning_
 * [311 web portal](311-web-portal) / [311 crowdsourcing](https://github.com/CityOfBoston/311-description-crowdsource) — _blocked_
-* Successlink - _implementing_
+* Successlink — _implementing_
 * [Death certificates](Death-certificates) — _implementing_
 * FY19 Budget Site — _blocked_
-* Procurement advertisement (cityofboston.gov) — _implementing_
 * [cityofboston.gov](cityofboston.gov) decommission/webcob cleanup — _implementing_
 * [Forms online](https://github.com/CityOfBoston/forms) — _implementing_
-* Drupal 7 to Drupal 8 migration — _planning_
 * Digital video / asset management — _planning_
+* Procurement advertisement (cityofboston.gov) — _inventory, not complete_
 
 ### Supporting Development
 _These projects are being driven and developed by other departments, with guidance and productionization support from the Digital team._
@@ -42,6 +44,7 @@ _Projects that will be worked on next. The two focus areas are to reimplement ci
 * Boards and Commissions (cityofboston.gov)
 * [Assessing Online](Assessing-Online) (cityofboston.gov)
 * No-Tow
+* Drupal 7 to Drupal 8 migration
 
 ### Maintenance Mode
 _Projects that are currently live in production and owned by the Digital team but are not being actively worked on._
