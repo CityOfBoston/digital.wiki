@@ -6,10 +6,13 @@ We have a proxy application that sits in the middle, because CodeRed/Alert Bosto
 
 Contacts
 Product: Josh Gee
+
 Engineering: Matt Crist, Fin Hopkins
 
-Documents
-
+Documents:
+[CG Import Guide.pdf](https://github.com/CityOfBoston/boston.gov/files/1635669/CG.Import.Guide.pdf)
+[CodeRED Web API for Contact Groups v3.0 (1).pdf](https://github.com/CityOfBoston/boston.gov/files/1635670/CodeRED.Web.API.for.Contact.Groups.v3.0.1.pdf)
+[ECN FTP Contact Group Instructions.pdf](https://github.com/CityOfBoston/boston.gov/files/1635671/ECN.FTP.Contact.Group.Instructions.pdf)
 [Example template for sending contacts](https://github.com/CityOfBoston/boston.gov/files/1391197/CGtemplate_language.2.xlsx)
 
 Requested Enhancements:
