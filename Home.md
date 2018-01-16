@@ -13,6 +13,7 @@ Note that while this site’s pages are publicly available on the web, not all d
 **Priorities current as of 1/16/18.**
 
 ### Debt Bash (Jan 16–19): https://github.com/orgs/CityOfBoston/projects/4
+* [Emergency alerts sign up migration](Emergency-Alerts-Sign-Up) ([Heroku](Heroku))
 
 ### Active Development
 _These projects are currently being worked on for either initial launch or continuous feature development._
@@ -40,7 +41,7 @@ _These projects are being driven and developed by other departments, with guidan
 ### Prioritized Backlog
 _Projects that will be worked on next. The two focus areas are to reimplement cityofboston.gov’s legacy apps and to consolidate Heroku apps on AWS._
 
-* [Emergency alerts sign up migration](Emergency-Alerts-Sign-Up) ([Heroku](Heroku))
+
 * Boards and Commissions (cityofboston.gov)
 * [Assessing Online](Assessing-Online) (cityofboston.gov)
 * No-Tow
