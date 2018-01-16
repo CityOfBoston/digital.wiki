@@ -37,4 +37,4 @@ The reply_to header of the email is set to the constituents email first and the 
 * **Engineering**: Fin Hopkins
 
 ### Documentation
-* [Upaknee API](https://drive.google.com/file/d/1DS7MlR7ayjy6lCV5ZKZ29zOkux2sqcRc/view)
+* [Upaknee re-subscribe API](https://drive.google.com/file/d/1DS7MlR7ayjy6lCV5ZKZ29zOkux2sqcRc/view)
