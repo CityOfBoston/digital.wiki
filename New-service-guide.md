@@ -172,3 +172,9 @@ You can test that your service starts up and can serve traffic by going to Elast
 You should see things update and reach a “Steady state”. If you go to EC2 > Load Balancing > Target Groups, you should see a healthy target in the service’s target group.
 
 Monitor whether there are many task creations in the service’s events, which is a sign of flapping. If there is, or the service does not register as healthy, check the logs in CloudWatch.
+
+## Tips for Rails
+
+* If running with Puma, get SSL listening by having a `CMD` of: `CMD ["bundle", "exec", "puma", "-b", "ssl://0.0.0.0:3000?key=server.key&cert=server.crt"]`
+* Set the `RAILS_LOG_TO_STDOUT` env variable to `1` in .env
+* Ensure that the `dotenv-rails` Gem is included in all environments, not just development / test
