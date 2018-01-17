@@ -15,6 +15,7 @@ Used for all staging environment apps. Publicly accessible.
 3: AppsStaging-PaymentWebhooks<br/>
 4: AppsStaging-ContactForm<br/>
 5: AppsStaging-311-Staging<br/>
+6: AppsStaging-CodeRedProxy<br/>
 
 ### AppsProdAlb
 
@@ -35,6 +36,7 @@ Used for prod environment apps that don’t need to be behind Incapsula. Publicl
 3: AppsProd-Mayors24<br/>
 4: _unused_<br/>
 5: AppsProd-ContactForm<br/>
+6: AppsProd-CodeRedProxy<br/>
 
 ### AppsStagingRedis
 
