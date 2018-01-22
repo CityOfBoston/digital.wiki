@@ -10,10 +10,7 @@ These pages document product and engineering information for projects the Digita
 
 Note that while this site’s pages are publicly available on the web, not all documentation links are visible outside of the boston.gov organization.
 
-**Priorities current as of 1/16/18.**
-
-### Debt Bash (Jan 16–19): https://github.com/orgs/CityOfBoston/projects/4
-* [Emergency alerts sign up migration](Emergency-Alerts-Sign-Up) ([Heroku](Heroku))
+**Priorities current as of 1/22/18.**
 
 ### Active Development
 _These projects are currently being worked on for either initial launch or continuous feature development._
@@ -25,6 +22,7 @@ _These projects are currently being worked on for either initial launch or conti
 * [311 web portal](311-web-portal) / [311 crowdsourcing](https://github.com/CityOfBoston/311-description-crowdsource) — _blocked_
 * Successlink — _implementing_
 * [Death certificates](Death-certificates) — _implementing_
+* [Emergency alerts sign up migration](Emergency-Alerts-Sign-Up) ([Heroku](Heroku)) - _implementing_
 * FY19 Budget Site — _blocked_
 * [cityofboston.gov](cityofboston.gov) decommission/webcob cleanup — _implementing_
 * [Forms online](https://github.com/CityOfBoston/forms) — _implementing_
@@ -67,3 +65,4 @@ _Projects that the Digital Team has had some involvement with in the past, but a
 
 * [Code enforcement](Code-enforcement)
 * [Snowstats](Snowstats) 
+* Debt Bash (Jan 16–19): https://github.com/orgs/CityOfBoston/projects/4
