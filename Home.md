@@ -65,4 +65,4 @@ _Projects that the Digital Team has had some involvement with in the past, but a
 
 * [Code enforcement](Code-enforcement)
 * [Snowstats](Snowstats) 
-* Debt Bash (Jan 16–19): https://github.com/orgs/CityOfBoston/projects/4
+* [Debt Bash - January 16–19](https://github.com/orgs/CityOfBoston/projects/4)
