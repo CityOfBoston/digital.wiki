@@ -22,8 +22,7 @@ _These projects are currently being worked on for either initial launch or conti
 * [311 web portal](311-web-portal) / [311 crowdsourcing](https://github.com/CityOfBoston/311-description-crowdsource) — _blocked_
 * Successlink — _implementing_
 * [Death certificates](Death-certificates) — _implementing_
-* [Emergency alerts sign up migration](Emergency-Alerts-Sign-Up) ([Heroku](Heroku)) - _implementing_
-* FY19 Budget Site — _blocked_
+* FY19 Budget Site — _implementing_
 * [cityofboston.gov](cityofboston.gov) decommission/webcob cleanup — _implementing_
 * [Forms online](Forms-Online) — _implementing_
 * Digital video / asset management — _planning_
@@ -53,7 +52,7 @@ _Projects that are currently live in production and owned by the Digital team bu
 * [Climate Change Data](https://github.com/CityOfBoston/climatechangeisreal)
 * [Notice Signage](https://github.com/CityOfBoston/notice-signage)
 * [CityScore API](CityScore-API) ([Heroku](Heroku))
-* CodeRED API connection
+* [CodeRED (emergency alerts / Alert Boston)](Emergency-Alerts-Sign-Up) API connection
 * [Election results](Election-results)
 * Wicked Free Wi-Fi landing pages
 * Dog licenses (cityofboston.gov)
