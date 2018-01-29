@@ -10,23 +10,23 @@ These pages document product and engineering information for projects the Digita
 
 Note that while this site’s pages are publicly available on the web, not all documentation links are visible outside of the boston.gov organization.
 
-**Priorities current as of 1/22/18.**
+**Priorities current as of 1/29/18.**
 
 ### Active Development
 _These projects are currently being worked on for either initial launch or continuous feature development._
 
+* FY19 Budget Site — _blocked_
+* Successlink — _implementing_
 * [Boston.gov / The Hub](Boston.gov)
   * [ESRI Leaflet Maps module](Maps-module) — _implementing_
   * search.boston.gov decommission/convert to Drupal search module ([Heroku turndown](Heroku)) — _inventory_
-  * documents management — _planning_
+  * documents management — _implementing_
 * [311 web portal](311-web-portal) / [311 crowdsourcing](https://github.com/CityOfBoston/311-description-crowdsource) — _blocked_
-* Successlink — _implementing_
 * [Death certificates](Death-certificates) — _implementing_
-* FY19 Budget Site — _implementing_
+* Procurement advertisement (cityofboston.gov) — _inventory, not complete_
 * [cityofboston.gov](cityofboston.gov) decommission/webcob cleanup — _implementing_
 * [Forms online](Forms-Online) — _implementing_
 * Digital video / asset management — _planning_
-* Procurement advertisement (cityofboston.gov) — _inventory, not complete_
 
 ### Supporting Development
 _These projects are being driven and developed by other departments, with guidance and productionization support from the Digital team._
