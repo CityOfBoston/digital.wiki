@@ -126,7 +126,7 @@ _Possible change:_ Adding a “Staging” lane to differentiate with “Inventor
 
 * All development work must be in service of an issue or ticket.
 * We use Github Projects to layer a Kanban board over GitHub issues.
-* Our current Kanban columns are [information on individual column set up](Information on Individual Column Set Up):
+* Our current Kanban columns are [information on individual column set up](Information-on-Individual-Column-Set-Up):
   * Backlog: Priority-order ranking of work we’ve committed to doing. Do not let this grow indefinitely. Backlog tickets should not be assigned to anyone, on the basis that any engineer on the product could reasonably pick up the next-highest priority item. Other feature enhancements should be added to project wikis and reviewed quarterly.
   * Next: Work we expect to do this week. These should be assigned.
   * Current: In-progress work. Be mindful of a work in progress limit.
