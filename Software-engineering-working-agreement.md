@@ -124,7 +124,7 @@ _Possible change:_ Adding a “Staging” lane to differentiate with “Inventor
 
 ### Github Projects
 
-* All development work must be in service of an issue or ticket.
+* All development work must be in service of an issue or ticket. Product managers should own management of the projects.
 * We use Github Projects to layer a Kanban board over GitHub issues.
 * Our current Kanban columns are:
   * Backlog: Priority-order ranking of work we’ve committed to doing. Do not let this grow indefinitely. Backlog tickets should not be assigned to anyone, on the basis that any engineer on the product could reasonably pick up the next-highest priority item. Other feature enhancements should be added to project wikis and reviewed quarterly.
