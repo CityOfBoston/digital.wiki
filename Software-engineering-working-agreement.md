@@ -78,7 +78,7 @@ These are browsers we support for development and quality assurance testing. Not
 * Firefox 50 and higher
 * Edge 13 and higher
 
-#### Testing Screen Resolutions 
+#### Testing Breakpoints
 * 320
 * 840
 * 1280
