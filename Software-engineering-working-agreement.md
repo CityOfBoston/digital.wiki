@@ -70,7 +70,7 @@ Optional: design, content
 
 ## Browsers We Support
 
-These are browsers we support for development and quality assurance testing. _Note: These are based on the City's top browser versions tracked via City's analytics traffic. These will be revisited quarterly._
+These are browsers we support for development and quality assurance testing. Note: These are based on the City's top browser versions tracked via City's analytics traffic. These will be revisited quarterly by the product-development team and quality assurance lead.
 
 * Google Chrome 61 and higher  
 * Safari 9 and higher
