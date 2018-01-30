@@ -90,6 +90,8 @@ These are browsers we support for development and quality assurance testing. Not
 * 412x846 (Samsung)
 * 320x570 (LG, ZTE)
 
+Adjust to: 320, 840, 1280
+
 ## Tools
 
 ### GitHub
