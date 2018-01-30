@@ -73,23 +73,23 @@ Optional: design, content
 ### Supported browsers for development and quality assurance testing
 _Note: These are based on the City's top browser versions tracked via City's analytics traffic. These will be revisited quarterly._
 
-Google Chrome 61 and higher  
-Safari 9 and higher
-Internet Explorer 11 and higher 
-Firefox 50 and higher
-Edge 13 and higher
+* Google Chrome 61 and higher  
+* Safari 9 and higher
+* Internet Explorer 11 and higher 
+* Firefox 50 and higher
+* Edge 13 and higher
 
 #### Testing Screen Resolutions 
-375x667 (iPhone 6/6s/7/8/X-landscape view)
-360x640 (Samsung Galaxy S5/S6/S7)
-414x736 (iPhone: 6s Plus/ 7 Plus, 8 plus)
-320x568 (iPhone 5/5S SE)
-768x1024 (Apple iPad Mini/Apple iPad Retina) 
-375x812 (iPhone X)
-412x732 (Google, Samsung)
-360x740 (Samsung)
-412x846 (Samsung)
-320x570 (LG, ZTE)
+* 375x667 (iPhone 6/6s/7/8/X-landscape view)
+* 360x640 (Samsung Galaxy S5/S6/S7)
+* 414x736 (iPhone: 6s Plus/ 7 Plus, 8 plus)
+* 320x568 (iPhone 5/5S SE)
+* 768x1024 (Apple iPad Mini/Apple iPad Retina) 
+* 375x812 (iPhone X)
+* 412x732 (Google, Samsung)
+* 360x740 (Samsung)
+* 412x846 (Samsung)
+* 320x570 (LG, ZTE)
 
 ## Tools
 
