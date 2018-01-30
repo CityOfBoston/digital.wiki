@@ -79,18 +79,9 @@ These are browsers we support for development and quality assurance testing. Not
 * Edge 13 and higher
 
 #### Testing Screen Resolutions 
-* 375x667 (iPhone 6/6s/7/8/X-landscape view)
-* 360x640 (Samsung Galaxy S5/S6/S7)
-* 414x736 (iPhone: 6s Plus/ 7 Plus, 8 plus)
-* 320x568 (iPhone 5/5S SE)
-* 768x1024 (Apple iPad Mini/Apple iPad Retina) 
-* 375x812 (iPhone X)
-* 412x732 (Google, Samsung)
-* 360x740 (Samsung)
-* 412x846 (Samsung)
-* 320x570 (LG, ZTE)
-
-Adjust to: 320, 840, 1280
+* 320
+* 840
+* 1280
 
 ## Tools
 
