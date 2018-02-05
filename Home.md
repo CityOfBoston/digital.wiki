@@ -30,6 +30,7 @@ _These projects are currently being worked on for either initial launch or conti
 ### Supporting Development
 _These projects are being driven and developed by other departments, with guidance and productionization support from the Digital team._
 
+* Managed services team
 * [Email newsletters](https://github.com/CityOfBoston/upaknee/projects)
 * Retirement calculator
 * Diversity dashboard
@@ -37,7 +38,7 @@ _These projects are being driven and developed by other departments, with guidan
 ### Prioritized Backlog
 _Projects that will be worked on next. The two focus areas are to reimplement cityofboston.gov’s legacy apps and to consolidate Heroku apps on AWS._
 
-* Digital video / asset management — _planning_
+* Digital video / asset management
 * Boards and Commissions (cityofboston.gov)
 * [Assessing Online](Assessing-Online) (cityofboston.gov)
 * My neighborhood look-up
