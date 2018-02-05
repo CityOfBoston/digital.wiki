@@ -40,6 +40,7 @@ _Projects that will be worked on next. The two focus areas are to reimplement ci
 * Digital video / asset management — _planning_
 * Boards and Commissions (cityofboston.gov)
 * [Assessing Online](Assessing-Online) (cityofboston.gov)
+* My neighborhood look-up
 * [No-Tow](No-Tow)
 * Drupal 7 to Drupal 8 migration
 
