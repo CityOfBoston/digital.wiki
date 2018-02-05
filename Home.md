@@ -15,7 +15,7 @@ Note that while this site’s pages are publicly available on the web, not all d
 ### Active Development
 _These projects are currently being worked on for either initial launch or continuous feature development._
 
-* FY19 Budget Site — _blocked_
+* FY19 Budget Site — _implementing_
 * Successlink — _implementing_
 * [Boston.gov / The Hub](Boston.gov)
   * [ESRI Leaflet Maps module](Maps-module) — _implementing_
@@ -26,7 +26,6 @@ _These projects are currently being worked on for either initial launch or conti
 * Procurement advertisement (cityofboston.gov) — _inventory, not complete_
 * [cityofboston.gov](cityofboston.gov) decommission/webcob cleanup — _implementing_
 * [Forms online](Forms-Online) — _implementing_
-* Digital video / asset management — _planning_
 
 ### Supporting Development
 _These projects are being driven and developed by other departments, with guidance and productionization support from the Digital team._
@@ -38,6 +37,7 @@ _These projects are being driven and developed by other departments, with guidan
 ### Prioritized Backlog
 _Projects that will be worked on next. The two focus areas are to reimplement cityofboston.gov’s legacy apps and to consolidate Heroku apps on AWS._
 
+* Digital video / asset management — _planning_
 * Boards and Commissions (cityofboston.gov)
 * [Assessing Online](Assessing-Online) (cityofboston.gov)
 * [No-Tow](No-Tow)
