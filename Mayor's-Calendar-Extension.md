@@ -2,6 +2,8 @@ This is an extension that is used by the Mayor's scheduling staff to add more me
 
 ### Links
 
+* **Source** https://github.com/CityOfBoston/mayors-calendar-extension
+
 ### Documentation
 
 * **GitHub:**
