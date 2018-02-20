@@ -24,6 +24,7 @@ _These projects are currently being worked on for either initial launch or conti
   * documents management — _implementing_
 * [311 web portal](311-web-portal) / [311 crowdsourcing](https://github.com/CityOfBoston/311-description-crowdsource) — _blocked_
 * [Death certificates](Death-certificates) — _inventory_
+* Boards and Commissions (cityofboston.gov)
 * [cityofboston.gov](cityofboston.gov) decommission/webcob cleanup — _implementing_
 * [Forms online](Forms-Online) — _implementing_
 
@@ -39,7 +40,6 @@ _These projects are being driven and developed by other departments, with guidan
 _Projects that will be worked on next. The two focus areas are to reimplement cityofboston.gov’s legacy apps and to consolidate Heroku apps on AWS._
 
 * Digital video / asset management
-* Boards and Commissions (cityofboston.gov)
 * [Assessing Online](Assessing-Online) (cityofboston.gov)
 * My neighborhood look-up
 * [No-Tow](No-Tow)
