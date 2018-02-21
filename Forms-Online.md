@@ -28,7 +28,7 @@ However, the pilot has also shown us we'll always need the ability to quickly an
 
 ### Contacts
 * **Content:** James Fisk, Sarah Figalora
-* **Product:** Josh Gee
+* **Product:** Rachel Braun
 
 ### [Priorities/Forms in Process](https://github.com/orgs/CityOfBoston/projects/5)
 
