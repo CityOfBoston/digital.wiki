@@ -7,7 +7,7 @@ Online shopping cart for death certificates from the Registry department.
   * **Payments webhook server:** [CityOfBoston/payment-webhooks-server](https://github.com/CityOfBoston/payment-webhooks-server)
 
 ### Contacts
-* **Product:** Josh Gee
+* **Product:** Rachel Braun
 * **App Engineering:** Fin Hopkins
 * **Fulfillment Engineering:** Scott Blackwell, Rich Oliver
 
