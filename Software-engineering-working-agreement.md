@@ -46,9 +46,12 @@ Participants: devs, PMs
 
 Optional: design, content, CDO - they can be pulled in anytime, join anytime they wish 
 
+1st 15 minutes:
 * Accomplishments or discoveries from the previous day
 * Priorities for the day
 * Any roadblocks, questions, or hang-ups?
+
+2nd 15 minutes (optional): discussions that came up out of the status updates.
 
 **Staff meeting:**
 
