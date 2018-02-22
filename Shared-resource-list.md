@@ -37,6 +37,7 @@ Used for prod environment apps that don’t need to be behind Incapsula. Publicl
 4: _unused_<br/>
 5: AppsProd-ContactForm<br/>
 7: AppsProd-CodeRedProxy<br/>
+8: AppsProd-RegistryCerts<br/>
 
 ### AppsStagingRedis
 
