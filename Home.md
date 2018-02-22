@@ -24,7 +24,7 @@ _These projects are currently being worked on for either initial launch or conti
   * documents management — _implementing_
 * [311 web portal](311-web-portal) / [311 crowdsourcing](https://github.com/CityOfBoston/311-description-crowdsource) — _blocked_
 * [Death certificates](Death-certificates) — _inventory_
-* Boards and Commissions (cityofboston.gov)
+* [Boards and Commissions](Boards-and-Commissions) (cityofboston.gov)
 * [cityofboston.gov](cityofboston.gov) decommission/webcob cleanup — _implementing_
 * [Forms online](Forms-Online) — _implementing_
 
