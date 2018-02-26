@@ -12,6 +12,7 @@ Online shopping cart for death certificates from the Registry department.
 * **Fulfillment Engineering:** Scott Blackwell, Rich Oliver
 
 ### Documents
+* [Release plan](https://docs.google.com/document/d/186UXOGV3vtFtlm7jeAfu2_h8H3dCy45DynzbU1IIxZM/edit?usp=sharing)
 * [Database requirements for creating / querying orders](https://docs.google.com/a/boston.gov/spreadsheets/d/1aOCB5_9XsYby-Z-57ByH-i5rZu-VDmXq03MHR-wWNF4/edit?usp=sharing)
 * [Funeral home usability script](https://docs.google.com/a/boston.gov/document/d/1LqCO1s300tryn_LWHsFtoZQf41Vg1HLoVUnvoc8HhEI/edit?usp=sharing)
 
