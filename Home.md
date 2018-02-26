@@ -33,8 +33,6 @@ _These projects are being driven and developed by other departments, with guidan
 
 * Managed services team
 * [Email newsletters](https://github.com/CityOfBoston/upaknee/projects)
-* Retirement calculator
-* Diversity dashboard
 * Public records project with Harvard class (user research)
 
 ### Prioritized Backlog
