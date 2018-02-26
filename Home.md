@@ -35,6 +35,7 @@ _These projects are being driven and developed by other departments, with guidan
 * [Email newsletters](https://github.com/CityOfBoston/upaknee/projects)
 * Retirement calculator
 * Diversity dashboard
+* Public records project with Harvard class (user research)
 
 ### Prioritized Backlog
 _Projects that will be worked on next. The two focus areas are to reimplement cityofboston.gov’s legacy apps and to consolidate Heroku apps on AWS._
