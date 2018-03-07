@@ -1,7 +1,5 @@
 New frontend to replace 311.boston.gov when the new Salesforce-based backend rolls out.
 
-**Expected launch:** January 2018
-
 ### Links
 * **Staging:** https://311.digital-staging.boston.gov/
 * **Crowdsourcing App:** https://bos311-crowdsource.herokuapp.com/
