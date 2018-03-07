@@ -8,7 +8,7 @@ New frontend to replace 311.boston.gov when the new Salesforce-based backend rol
   * Indexer: [CityOfBoston/311-indexer](https://github.com/CityOfBoston/311-indexer)
   * Mayors24 redirector: [CityOfBoston/mayors24-redirector](https://github.com/CityOfBoston/mayors24-redirector)
   * Crowdsourcing app: [CityOfBoston/311-description-crowdsource](https://github.com/CityOfBoston/311-description-crowdsource)
-* **Designs** https://drive.google.com/file/d/17w1I-RSg67PH9fjA_6HWnI9roMCztQyl/view?usp=sharing 
+* **Designs:** https://drive.google.com/file/d/17w1I-RSg67PH9fjA_6HWnI9roMCztQyl/view?usp=sharing 
 
 ### Contacts
 * **Product:** Reilly Zlab
