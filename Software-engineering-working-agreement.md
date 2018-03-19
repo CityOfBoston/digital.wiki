@@ -147,6 +147,10 @@ _Possible change:_ Adding a “Staging” lane to differentiate with “Inventor
 * Percy.io changes must be approved before merge. Make sure there are no surprises.
 * Non-deterministic UI, such as Mapbox or a random icon, should be either made deterministic or removed when run by Percy. Flaky UI is not tolerated.
 
+### BrowserStack
+
+We use BrowserStack to live test our website and mobile apps across mobile devices and platforms. Browserstack’s device cloud carries an exhaustive list of devices that lets us easily/speedily switch between multiple breakpoints to test our site’s responsiveness. 
+
 ### AWS
 
 * All AWS setup should be done through CloudFormation templates. No one-off changes allowed.
