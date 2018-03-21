@@ -88,7 +88,8 @@ These are browsers we support for development and quality assurance testing. Not
 
 ## Tools
 
-### GitHub
+### GitHub <br>
+[![github logo](https://github.com/CityOfBoston/digital/blob/master/Wiki%20Tool%20Logos/github%20small.png)](https://github.com/)
 
 * All new software is checked in to GitHub.
 * Legacy software that needs maintenance gets moved to GitHub.
@@ -131,15 +132,16 @@ _Possible change:_ Adding a “Staging” lane to differentiate with “Inventor
 * We use automation to help manage our Kanban process. Documentation on the presets we use on every Kanban board can be found [online](https://github.com/CityOfBoston/digital/wiki/Information-on-Individual-Kanban-Column-Set-Up).
 * Repos should have a red “blocked” tag that is added to cards that cannot be worked on. There should be an issue comment that explains the blockage.
 
-### Travis
-
+### Travis <br>
+[![travis logo](https://github.com/CityOfBoston/digital/blob/master/Wiki%20Tool%20Logos/TravisCI-Mascot%20small.png)](https://travis-ci.org/)
 * Unless a repo is static content or an app with a very limited lifespan (_e.g._ private Amazon bid site) it must have some tests, which must be easily runnable by Travis.
 * Test failures on the default branch must be addressed immediately.
 * In general, tests must pass before merging a PR, though if the change will not affect the tests (such as a documentation or script change) it’s okay to override that requirement so you can move on.
 * Travis should handle all packaging for deployment for maximum repeatability. For security reasons, it’s generally best to have a second process for actually executing the deploy, however.
 * Flaky tests are not tolerated.
 
-### Percy.io
+### Percy.io <br>
+[![percy logo](https://github.com/CityOfBoston/digital/blob/master/Wiki%20Tool%20Logos/percy%20small.png)](https://percy.io/)
 
 * All apps with UI should be set up to submit to Percy.io as part of every PR.
 * For React-based apps, this typically means using Storybook and is a good reason to make state-lite UI components that are fully exercised by Storybook.
@@ -147,32 +149,36 @@ _Possible change:_ Adding a “Staging” lane to differentiate with “Inventor
 * Percy.io changes must be approved before merge. Make sure there are no surprises.
 * Non-deterministic UI, such as Mapbox or a random icon, should be either made deterministic or removed when run by Percy. Flaky UI is not tolerated.
 
-### BrowserStack
+### BrowserStack <br>
+[![browserstack logo](https://github.com/CityOfBoston/digital/blob/master/Wiki%20Tool%20Logos/browserstack%20small.png)](https://browserstack.com/)
 
 We use BrowserStack to live test our website and mobile apps across mobile devices and platforms. Browserstack’s device cloud carries an exhaustive list of devices that lets us easily/speedily switch between multiple breakpoints to test our site’s responsiveness. 
 
-### AWS
-
+### Amazon Web Services <br>
+[![aws logo](https://github.com/CityOfBoston/digital/blob/master/Wiki%20Tool%20Logos/aws%20small.png)](https://aws.amazon.com/)
 * All AWS setup should be done through CloudFormation templates. No one-off changes allowed.
 * Generic CloudFormation templates are checked in to the [devops](https://github.com/CityOfBoston/devops) repo. Services will also typically have a setup.yml template for service-specific customizations.
 * We should never be surprised by an outage. CloudWatch should be monitoring our apps and the services they depend on.
 * If an alarm goes off regularly, either its root cause should be fixed or the alarm should be adjusted or removed.
 
 ### Opbeat
+[![opbeat logo](https://github.com/CityOfBoston/digital/blob/master/Wiki%20Tool%20Logos/opbeat_small.png)](https://opbeat.com/)
 
 * We use Opbeat to track server-side and client-side exceptions.
 * Exceptions we cannot eliminate should be silenced on the Opbeat side or prevented from throwing in the first place. If necessary, they should be converted to logs that can be monitored.
 
-### Updown.io
-
+### Updown.io <br>
+[![updown logo](https://github.com/CityOfBoston/digital/blob/master/Wiki%20Tool%20Logos/updownio%20small.png)](https://updown.io/)
 * We use Updown.io for blackbox monitoring of our sites’ availability.
 * Yes, parking tickets goes down every night and it’s annoying.
 
 ### Heroku
+[![heroku logo](https://github.com/CityOfBoston/digital/blob/master/Wiki%20Tool%20Logos/Heroku%202%20small.png)](https://www.heroku.com/home)
 
 * Heroku is appropriate for very one-off apps (such as the 311 crowdsource app) where we don’t mind not being on a boston.gov URL or waiting for the dyno to spin up after inactivity.
 
-### Slack
+### Slack <br>
+[![slack logo](https://github.com/CityOfBoston/digital/blob/master/Wiki%20Tool%20Logos/Slack_Small.png)](https://slack.com/)
 
 * We chat with each other in the `#swe-pals` channel to pass along interesting engineering things or to co-ordinate shared things.
 * The `#digital_builds` channel reports build and deployment status.
