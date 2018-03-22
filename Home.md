@@ -56,6 +56,7 @@ _Projects that are currently live in production and owned by the Digital team bu
 * [Election results](Election-results)
 * Wicked Free Wi-Fi landing pages
 * Dog licenses (cityofboston.gov)
+* [Rentsmart](rentsmart)
 * [Workers' Comp](Workers'-Comp)
 
 ### Historical 
