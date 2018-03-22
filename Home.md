@@ -15,7 +15,7 @@ Note that while this site’s pages are publicly available on the web, not all d
 ### Active Development
 _These projects are currently being worked on for either initial launch or continuous feature development._
 
-* FY19 Budget Site — _implementing_
+* [FY19 Budget Site](Budget) — _implementing_
 * Successlink — _implementing_
 * [Boston.gov / The Hub](Boston.gov)
   * [ESRI Leaflet Maps module](Maps-module) — _implementing_
@@ -56,7 +56,7 @@ _Projects that are currently live in production and owned by the Digital team bu
 * [Election results](Election-results)
 * Wicked Free Wi-Fi landing pages
 * Dog licenses (cityofboston.gov)
-* [Rentsmart](rentsmart)
+* [Rentsmart](Rentsmart)
 * [Workers' Comp](Workers'-Comp)
 
 ### Historical 
