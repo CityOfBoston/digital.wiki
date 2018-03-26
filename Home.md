@@ -22,7 +22,6 @@ _These projects are currently being worked on for either initial launch or conti
   * Procurement advertisement (cityofboston.gov) — _implementing_
   * S3 documents management — _implementing_
 * [311 web portal](311-web-portal) / [311 crowdsourcing](https://github.com/CityOfBoston/311-description-crowdsource) — _blocked_
-* [Death certificates](Death-certificates) — _beta release_
 * [Boards and Commissions](Boards-and-Commissions) (cityofboston.gov) — _planning_
 * [cityofboston.gov](cityofboston.gov) decommission/webcob cleanup — _implementing_
 * [Forms online](Forms-Online) — _implementing_
@@ -47,6 +46,7 @@ _Projects that will be worked on next. The two focus areas are to reimplement ci
 _Projects that are currently live in production and owned by the Digital team but are not being actively worked on._
 
 * [Fleet pattern library](Fleet)
+* [Death certificates](Death-certificates)
 * [Contact form](Contact-form)
 * [Amazon.boston.gov](https://Amazon.boston.gov)
 * [Climate Change Data](https://github.com/CityOfBoston/climatechangeisreal)
