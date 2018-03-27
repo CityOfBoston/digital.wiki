@@ -22,6 +22,9 @@ Built in php and Javascript
 Bootstrap front end
 Data services (SAP) - sits on City side. Every night loads/nightly job into postgres database (data services drops data then PHP to post gres [to stage the data/make it look nice])
 SAP = ATl platform
+PHP script to get data to website
+Ensure that the data runs before page load -- set within the code
+index.html - served on apache
 
 Post gres backend databases
 
