@@ -10,17 +10,24 @@ Rebuilt a few different times
 
 Original version was built with police data
 
-Qlarion Been hosting since launch first one
+Qlarion been hosting since launch first one
 
 On heroku now
+uses heroku resources
 
 Could be moved to AWS
 potentially elastic beanstalk
 
-Built in php with a Java
+Built in php and Javascript
 Bootstrap front end
+Data services (SAP) - sits on City side. Every night loads/nightly job into postgres database
+ATl platform
 
 Post gres backend databases
+
+Data sources:
+- ISD
+- Lagan/311
 
 Uses Lagan field for 311
 Need to switch 311 to salesforce
@@ -36,4 +43,4 @@ Bandwidth for hosting: single production dyno
 
 Since launch no issues or outages
 
-1 week of time to switch the data sources and restructure data which qlarion could do
+probably 1 week of time to switch the data sources and restructure data which qlarion could do [if we wanted]
