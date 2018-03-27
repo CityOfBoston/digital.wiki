@@ -20,8 +20,8 @@ potentially elastic beanstalk
 
 Built in php and Javascript
 Bootstrap front end
-Data services (SAP) - sits on City side. Every night loads/nightly job into postgres database
-ATl platform
+Data services (SAP) - sits on City side. Every night loads/nightly job into postgres database (data services drops data then PHP to post gres [to stage the data/make it look nice])
+SAP = ATl platform
 
 Post gres backend databases
 
