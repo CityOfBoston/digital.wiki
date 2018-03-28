@@ -16,7 +16,7 @@ Note that while this site’s pages are publicly available on the web, not all d
 _These projects are currently being worked on for either initial launch or continuous feature development._
 
 * [FY19 Budget Site](Budget) — _implementing_
-* [Successlink](https://github.com/orgs/CityOfBoston/projects/6) — _implementing_
+* [SuccessLink](https://github.com/orgs/CityOfBoston/projects/6) — _implementing_
 * [Debt Bash](https://github.com/orgs/CityOfBoston/projects/4)
 * [Boston.gov / The Hub](Boston.gov)
   * [ESRI Leaflet Maps module](Maps-module) — _implementing_
