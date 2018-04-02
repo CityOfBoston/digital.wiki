@@ -16,13 +16,12 @@ Note that while this site’s pages are publicly available on the web, not all d
 _These projects are currently being worked on for either initial launch or continuous feature development._
 
 * [FY19 Budget Site](Budget) — _implementing_
-* [SuccessLink](https://github.com/orgs/CityOfBoston/projects/6) — _implementing_
-* [Debt Bash](https://github.com/orgs/CityOfBoston/projects/4)
+* [311 web portal](311-web-portal) / [311 crowdsourcing](https://github.com/CityOfBoston/311-description-crowdsource) — _blocked_
+* [SuccessLink](https://github.com/orgs/CityOfBoston/projects/6) — _blocked_
 * [Boston.gov / The Hub](Boston.gov)
   * [ESRI Leaflet Maps module](Maps-module) — _implementing_
   * Procurement advertisement (cityofboston.gov) — _implementing_
   * S3 documents management — _implementing_
-* [311 web portal](311-web-portal) / [311 crowdsourcing](https://github.com/CityOfBoston/311-description-crowdsource) — _blocked_
 * [Boards and Commissions](Boards-and-Commissions) (cityofboston.gov) — _planning_
 * [cityofboston.gov](cityofboston.gov) decommission/webcob cleanup — _implementing_
 * [Forms online](Forms-Online) — _implementing_
