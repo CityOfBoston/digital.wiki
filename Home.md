@@ -24,6 +24,7 @@ _These projects are currently being worked on for either initial launch or conti
   * S3 documents management — _implementing_
 * [Boards and Commissions](Boards-and-Commissions) (cityofboston.gov) — _planning_
 * [Rentsmart](Rentsmart) — _adopting_
+* Birth certificates — _planning_
 * Boston ID — _planning_
 
 ### Supporting Development
@@ -43,7 +44,6 @@ _Projects that will be worked on next. The two focus areas are to reimplement [c
 * [No-Tow](No-Tow)
 * Drupal 7 to Drupal 8 migration
 * Deleting shadowed webcob content
-* Birth certificates
 
 ### Maintenance Mode
 _Projects that are currently live in production and owned by the Digital team but are not being actively worked on._
