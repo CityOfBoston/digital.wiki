@@ -30,7 +30,7 @@ _These projects are currently being worked on for either initial launch or conti
 ### Supporting Development
 _These projects are being driven and developed by other departments, with guidance and productionization support from the Digital team._
 
-* Managed services team
+* Managed services team (cloud planning)
 * [Email newsletters](https://github.com/CityOfBoston/upaknee/projects)
 * Public records project with Harvard class (user research)
 
