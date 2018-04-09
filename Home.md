@@ -20,7 +20,7 @@ _These projects are currently being worked on for either initial launch or conti
 * [SuccessLink](https://github.com/orgs/CityOfBoston/projects/6) — _blocked_
 * [Boston.gov / The Hub](Boston.gov)
   * [ESRI Leaflet Maps module](Maps-module) — _implementing_
-  * Procurement advertisement (cityofboston.gov) — _implementing_
+  * Procurement advertisement (cityofboston.gov) — _inventory_
   * S3 documents management — _implementing_
 * [Boards and Commissions](Boards-and-Commissions) (cityofboston.gov) — _planning_
 * [cityofboston.gov](cityofboston.gov) decommission/webcob cleanup — _implementing_
