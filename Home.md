@@ -23,8 +23,6 @@ _These projects are currently being worked on for either initial launch or conti
   * Procurement advertisement (cityofboston.gov) — _inventory_
   * S3 documents management — _implementing_
 * [Boards and Commissions](Boards-and-Commissions) (cityofboston.gov) — _planning_
-* [cityofboston.gov](cityofboston.gov) decommission/webcob cleanup — _implementing_
-* [Forms online](Forms-Online) — _implementing_
 * [Rentsmart](Rentsmart) — _adopting_
 
 ### Supporting Development
@@ -33,15 +31,17 @@ _These projects are being driven and developed by other departments, with guidan
 * Managed services team (cloud planning)
 * [Email newsletters](https://github.com/CityOfBoston/upaknee/projects)
 * Public records project with Harvard class (user research)
+* [Forms online](Forms-Online) — _implementing_
 
 ### Prioritized Backlog
-_Projects that will be worked on next. The two focus areas are to reimplement cityofboston.gov’s legacy apps and to consolidate Heroku apps on AWS._
+_Projects that will be worked on next. The two focus areas are to reimplement [cityofboston.gov](cityofboston.gov)’s legacy apps and to consolidate Heroku apps on AWS._
 
 * Digital video / asset management
 * [Assessing Online](Assessing-Online) (cityofboston.gov)
 * My neighborhood look-up
 * [No-Tow](No-Tow)
 * Drupal 7 to Drupal 8 migration
+* Deleting shadowed webcob content
 
 ### Maintenance Mode
 _Projects that are currently live in production and owned by the Digital team but are not being actively worked on._
