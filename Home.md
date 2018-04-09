@@ -25,6 +25,7 @@ _These projects are currently being worked on for either initial launch or conti
 * [Boards and Commissions](Boards-and-Commissions) (cityofboston.gov) — _planning_
 * [cityofboston.gov](cityofboston.gov) decommission/webcob cleanup — _implementing_
 * [Forms online](Forms-Online) — _implementing_
+* [Rentsmart](Rentsmart) — _adopting_
 
 ### Supporting Development
 _These projects are being driven and developed by other departments, with guidance and productionization support from the Digital team._
@@ -56,7 +57,6 @@ _Projects that are currently live in production and owned by the Digital team bu
 * [Election results](Election-results)
 * Wicked Free Wi-Fi landing pages
 * Dog licenses (cityofboston.gov)
-* [Rentsmart](Rentsmart)
 * [Workers' Comp](Workers'-Comp)
 
 ### Historical 
