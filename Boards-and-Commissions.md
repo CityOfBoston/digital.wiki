@@ -6,6 +6,7 @@ Bringing existing [cityofboston.gov boards and commissions webpage](https://www.
 * **Backend Engineering:** Rich Oliver
 
 ## Documents
+* [Product requirements](https://docs.google.com/document/d/1M313Oksc8JRYUbT7c-sUU8zsGpPMbcwIpcJ7lK6Z_Sc/edit?usp=sharing)
 * [Feedback Form](https://www.boston.gov/boards-and-commissions-feedback-form)
 
 ## Notes
