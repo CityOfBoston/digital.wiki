@@ -17,6 +17,7 @@ _These projects are currently being worked on for either initial launch or conti
 
 * [FY19 Budget Site](Budget) — _implementing_
 * [311 web portal](311-web-portal) / [311 crowdsourcing](https://github.com/CityOfBoston/311-description-crowdsource) — _blocked_
+* Automated testing environment - _implementing_
 * [SuccessLink](https://github.com/orgs/CityOfBoston/projects/6) — _blocked_
 * [Boston.gov / The Hub](Boston.gov)
   * [ESRI Leaflet Maps module](Maps-module) — _implementing_
