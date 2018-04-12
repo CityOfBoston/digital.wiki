@@ -1,5 +1,7 @@
 Bringing existing [cityofboston.gov boards and commissions webpage](https://www.cityofboston.gov/boardsandcommissions/Default.aspx) onto boston.gov. Adding functionality to the page and improving the user experience.
 
+Example application form: [Boston Waterways Board](https://www.cityofboston.gov/boardsandcommissions/application/apply.aspx?bid=Boston%20Waterways%20Board&pid=)
+
 ## Contacts
 * **Product:** Kayla Patel
 * **Engineering:** Fin Hopkins
