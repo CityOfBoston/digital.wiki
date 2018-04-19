@@ -10,12 +10,11 @@ These pages document product and engineering information for projects the Digita
 
 Note that while this site’s pages are publicly available on the web, not all documentation links are visible outside of the boston.gov organization.
 
-**Priorities current as of 4/9/18.**
+**Priorities current as of 4/18/18.**
 
 ### Active Development
 _These projects are currently being worked on for either initial launch or continuous feature development._
 
-* [FY19 Budget Site](Budget) — _implementing_
 * [311 web portal](311-web-portal) / [311 crowdsourcing](https://github.com/CityOfBoston/311-description-crowdsource) — _blocked_
 * Automated testing environment - _implementing_
 * [SuccessLink](https://github.com/orgs/CityOfBoston/projects/6) — _blocked_
@@ -31,10 +30,11 @@ _These projects are currently being worked on for either initial launch or conti
 ### Supporting Development
 _These projects are being driven and developed by other departments, with guidance and productionization support from the Digital team._
 
-* Managed services team (cloud planning)
+* [FY19 Budget Site](Budget) — _implementing_
 * [Email newsletters](https://github.com/CityOfBoston/upaknee/projects)
 * Public records project with Harvard class (user research)
 * [Forms online](Forms-Online)
+* Managed services team (cloud planning)
 
 ### Prioritized Backlog
 _Projects that will be worked on next. The two focus areas are to reimplement [cityofboston.gov](cityofboston.gov)’s legacy apps and to consolidate Heroku apps on AWS._
