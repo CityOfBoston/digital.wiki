@@ -31,7 +31,7 @@ _These projects are currently being worked on for either initial launch or conti
 _These projects are being driven and developed by other departments, with guidance and productionization support from the Digital team._
 
 * [Email newsletters](https://github.com/CityOfBoston/upaknee/projects)
-* Public records project with Harvard class (user research)
+* Public records project with Harvard class 
 * [Forms online](Forms-Online)
 * Managed services team (cloud planning)
 
