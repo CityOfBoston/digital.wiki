@@ -30,7 +30,6 @@ _These projects are currently being worked on for either initial launch or conti
 ### Supporting Development
 _These projects are being driven and developed by other departments, with guidance and productionization support from the Digital team._
 
-* [FY19 Budget Site](Budget) — _implementing_
 * [Email newsletters](https://github.com/CityOfBoston/upaknee/projects)
 * Public records project with Harvard class (user research)
 * [Forms online](Forms-Online)
@@ -51,6 +50,7 @@ _Projects that are currently live in production and owned by the Digital team bu
 
 * [Fleet pattern library](Fleet)
 * [Death certificates](Death-certificates)
+* [FY19 Budget Site](Budget)
 * [Contact form](Contact-form)
 * [Amazon.boston.gov](https://Amazon.boston.gov)
 * [Climate Change Data](https://github.com/CityOfBoston/climatechangeisreal)
