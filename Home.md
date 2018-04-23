@@ -24,7 +24,7 @@ _These projects are currently being worked on for either initial launch or conti
   * S3 documents management — _blocked_ [by other project priorities]
 * [Boards and Commissions](Boards-and-Commissions) (cityofboston.gov) — _planning_
 * [Rentsmart](Rentsmart) — _adopting_
-* Birth certificates — _planning_
+* Birth and marriage certificates — _planning_
 * Boston ID — _planning_
 
 ### Supporting Development
