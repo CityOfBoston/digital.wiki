@@ -21,7 +21,7 @@ _These projects are currently being worked on for either initial launch or conti
 * [Boston.gov / The Hub](Boston.gov)
   * [ESRI Leaflet Maps module](Maps-module) — _implementing_
   * Procurement advertisement (cityofboston.gov) — _inventory_
-  * S3 documents management — _implementing_
+  * S3 documents management — _blocked_ [by other project priorities]
 * [Boards and Commissions](Boards-and-Commissions) (cityofboston.gov) — _planning_
 * [Rentsmart](Rentsmart) — _adopting_
 * Birth certificates — _planning_
