@@ -10,14 +10,14 @@ These pages document product and engineering information for projects the Digita
 
 Note that while this site’s pages are publicly available on the web, not all documentation links are visible outside of the boston.gov organization.
 
-**Priorities current as of 4/18/18.**
+**Priorities current as of 4/23/18.**
 
 ### Active Development
 _These projects are currently being worked on for either initial launch or continuous feature development._
 
 * [311 web portal](311-web-portal) / [311 crowdsourcing](https://github.com/CityOfBoston/311-description-crowdsource) — _blocked_
 * Automated testing environment - _implementing_
-* [SuccessLink](https://github.com/orgs/CityOfBoston/projects/6) — _blocked_
+* [SuccessLink](https://github.com/orgs/CityOfBoston/projects/6) — _implementing_
 * [Boston.gov / The Hub](Boston.gov)
   * [ESRI Leaflet Maps module](Maps-module) — _implementing_
   * Procurement advertisement (cityofboston.gov) — _inventory_
