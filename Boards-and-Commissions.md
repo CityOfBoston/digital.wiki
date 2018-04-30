@@ -9,6 +9,7 @@ Example application form: [Boston Waterways Board](https://www.cityofboston.gov/
 
 ## Documents
 * [Product requirements](https://docs.google.com/document/d/1M313Oksc8JRYUbT7c-sUU8zsGpPMbcwIpcJ7lK6Z_Sc/edit?usp=sharing)
+* [Engineering plan](https://docs.google.com/document/d/1evPv_wLCLqfFuZh1u18csSCO3z68teArDCifDV9Ge_c/edit#)
 * [Feedback Form](https://www.boston.gov/boards-and-commissions-feedback-form)
 
 ## Notes
