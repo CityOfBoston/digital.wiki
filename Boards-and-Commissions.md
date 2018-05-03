@@ -13,5 +13,5 @@ Example application form: [Boston Waterways Board](https://www.cityofboston.gov/
 * [Feedback Form](https://www.boston.gov/boards-and-commissions-feedback-form)
 
 ## Notes
-* This app will likely be a test bed for a monorepo and better setup/deployment story.
+* This app is piloting the new web application development patterns outlined in [Accelerating Webapp Development](https://docs.google.com/document/d/1Hu9OTgQ8X9kta7rEreT25PZDi4kg6zxpIiphQSvQ7F8/edit).
 * Could use [react-jsonschema-form](https://github.com/mozilla-services/react-jsonschema-form) to help generate the application form.
