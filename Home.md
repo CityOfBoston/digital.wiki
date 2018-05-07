@@ -16,13 +16,13 @@ Note that while this site’s pages are publicly available on the web, not all d
 _These projects are currently being worked on for either initial launch or continuous feature development._
 
 * [311 web portal](311-web-portal) / [311 crowdsourcing](https://github.com/CityOfBoston/311-description-crowdsource) — _blocked_
+* [SuccessLink](https://github.com/orgs/CityOfBoston/projects/6) — _running_
 * Automated testing environment - _implementing_
-* [SuccessLink](https://github.com/orgs/CityOfBoston/projects/6) — _inventory_
 * [Boston.gov / The Hub](Boston.gov)
-  * [ESRI Leaflet Maps module](Maps-module) — _implementing_
-  * Procurement advertisement (cityofboston.gov) — _inventory_
   * S3 documents management — _implementing_ [by other project priorities]
-* [Boards and Commissions](Boards-and-Commissions) (cityofboston.gov) — _planning_
+  * Procurement advertisement (cityofboston.gov) — _inventory_
+  * [ESRI Leaflet Maps module](Maps-module) — _implementing_
+* [Boards and Commissions](Boards-and-Commissions) (cityofboston.gov) — _implementing_
 * [Rentsmart](Rentsmart) — _adopting_
 * Birth and marriage certificates — _planning_
 * Boston ID — _planning_
