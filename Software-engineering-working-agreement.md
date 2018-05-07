@@ -8,7 +8,7 @@ We value iterative development and continuous deployment. We recognize that deli
 
 We value communication and shared knowledge. While we may work on separate areas of Digital’s portfolio, we develop and document so that others can step into our shoes as needed. We visualize work to better communicate and hold ourselves accountable. We celebrate each other’s wins.
 
-We value transparency. We are part of a public institution working for the people of Boston, and we are accountable to that. We make our roadmap, work in progress, and results public for all.
+We value transparency. We are part of a public institution working for the people of Boston, and we are accountable to that. We make our roadmap, work in progress, and results public to all.
 
 We value continuous improvement. We hold retrospectives and experiment with our process in order to learn and work together more effectively.
 
@@ -30,17 +30,17 @@ We run fairly process-lite, not because we reject process in general, we just on
 
 ### Prioritization
 
-The overall prioritization of projects is the responsibility of the Chief Digital Officer, and should be the overall guide for deciding which new work to pull. Engineers have some leeway in this area to try and minimize switching cost between projects.
+The overall prioritization of projects is the responsibility of the Chief Digital Officer, and should be the overall guide for deciding which new work to “pull.” (Glossary: [What is a Pull System?](https://kanbanize.com/lean-management/pull/what-is-pull-system/)) Engineers have some leeway in this area to try and minimize switching cost between projects.
 
-Prioritization of a project’s features is the responsibility of the product manager for that project. Work for a project should generally be pulled in priority order. Use good judgement to pull other work if available time or available collaborators suggests it.
+Prioritization of a project’s features is the responsibility of the product manager for that project. Work for a project should generally be pulled in priority order. Use good judgement to pull other work in exceptional cases (for example, someone you need to work with has free cycles).
 
-It is of course the responsibility of engineering to provide honest information and be a good collaborator in the prioritization process. “Responsibility” for the CDO and PM is not “sole responsibility.” Engineering is expected to be a participant in the prioritization process.
+It is the responsibility of engineering to provide honest information and be a good collaborator in the prioritization process. “Responsibility” for the CDO and PM is not “sole responsibility.” Engineering is expected to be a participant in the prioritization process.
 
 See below about using a Kanban board to track prioritization within a project.
 
 ### Meetings
 
-**Daily standups:**
+**Standups:** _Daily_
 
 Participants: devs, PMs
 
@@ -51,29 +51,57 @@ Optional: design, content, CDO - they can be pulled in anytime, join anytime the
 * Priorities for the day
 * Any roadblocks, questions, or hang-ups?
 
-2nd 15 minutes (optional): discussions that came up out of the status updates.
+2nd 15 minutes (optional): Bonus round! Discussions that came up out of the status updates.
 
-**Staff meeting:**
+**Digital staff meeting:** _Tuesdays_
 
 Participants: All digital team members plus invited guests as appropriate
 
-**Dev/PM sync:**
+Format: Each team member describes a “learn,” a “brag,” and any “flags” that the team needs to be aware of.
+
+**Dev/PM sync:** _Mondays_
 
 Participants: devs, PMs, CDO
 
 Optional: design, content
 
-1) Look over the [project prioritization](Home) and adjust as necessary
-1) What is our focus for the week? 
-1) What value are we shipping to constituents this week?
+Format:
+
+Look over the [project prioritization](Home) and adjust as necessary.
+
+Each person describes:
+1) What is my focus for the week? 
+1) What value am I shipping to constituents this week?
+
+Team discussion:
 1) What's slowing us down / how can we go faster? [identify any pain points]
 1) Are there any experiments we want to run with our process?
+
+**Project team meetings:** _Weekly_
+
+Used when a project has more than one engineer.
+
+Participants: Product manager and engineering for a particular project.
+
+Format: Go right to left through the project’s Kanban board.
+
+1) Remove “Shipped” items from the board
+1) Review “Inventory.” What do we need to do to ship it?
+1) Ask what is needed to move any “In Progress” cards forward.
+1) Update “Next” to reflect what we expect to do for the week.
+1) Ensure that the “Backlog” is still in priority order.
+
+**Dev Guild:** _Bi-Weekly_
+
+Participants: Engineers
+
+Format: Go over any issues that affect engineering. Share knowledge and wins.
 
 **#virtualdemo:** Every Friday, each member of the team should give a virtual “demo” of something that they shipped or is otherwise worth celebrating.
 
 ## Browsers We Support
 
-These are browsers we support for development and quality assurance testing. Note: These are based on the City's top browser versions tracked via City's analytics traffic. These will be revisited quarterly by the product-development team and quality assurance lead.
+These are browsers we support for development and quality assurance testing. Note: These are based on the City's top browser versions tracked via City's analytics traffic. These will be revisited quarterly by the product development team and quality assurance lead.
 
 * Google Chrome 61 and higher  
 * Safari 9 and higher
@@ -93,11 +121,14 @@ These are browsers we support for development and quality assurance testing. Not
 
 * All new software is checked in to GitHub.
 * Legacy software that needs maintenance gets moved to GitHub.
-* Absent a _very_ compelling reason, repos are public from day one and source code is released under the CC0-1.0 public domain license.
+* We are currently using one repo per project. This may change if we adopt a monorepo. See the [Accelerating Web Development](https://docs.google.com/document/d/1Hu9OTgQ8X9kta7rEreT25PZDi4kg6zxpIiphQSvQ7F8/edit) plan for details.
+* Absent a _very_ compelling reason, repos are public from day one and source code is released under the [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) public domain license.
 * Changes are made on feature branches and merged through PRs, regardless of whether those PRs are reviewed.
 * PRs should be merged by the assignee, who is typically the person who made the PR.
 * Code reviews are required if more than one engineer has interest in the repo, regardless of the relative experience between the engineers.
 * Code reviews take priority over feature work, and must be responded to quickly.
+
+_A note on code reviewing:_ We are still establishing team norms around effective code reviews and when they’re necessary. Nevertheless, several of us have found [How to Do Code Reviews Like a Human Part 1](https://mtlynch.io/human-code-reviews-1/) and [How to Do Code Reviews Like a Human Part 2](https://mtlynch.io/human-code-reviews-2/) quite valuable.
 
 #### Continuous deployment apps
 
@@ -124,11 +155,11 @@ _Possible change:_ Adding a “Staging” lane to differentiate with “Inventor
 * All development work must be in service of an issue or ticket. Product managers should own management of the projects.
 * We use Github Projects to layer a Kanban board over GitHub issues.
 * Our current Kanban columns are:
-  * Backlog: Priority-order ranking of work we’ve committed to doing. Do not let this grow indefinitely. Backlog tickets should not be assigned to anyone, on the basis that any engineer on the product could reasonably pick up the next-highest priority item. Other feature enhancements should be added to project wikis and reviewed quarterly.
-  * Next: Work we expect to do this week. These should be assigned.
-  * Current: In-progress work. Be mindful of a work in progress limit.
-  * Inventory: Work that is either out for code review or merged and not yet shipped. Can also include things that are out for approval or completed designs that are not implemented.
-  * Closed: Shipped stuff! Yay!
+  * _Backlog:_ Priority-order ranking of work we’ve committed to doing. Do not let this grow indefinitely. Backlog tickets should not be assigned to anyone, on the basis that any engineer on the product could reasonably pick up the next-highest priority item. Other feature enhancements should be added to project wikis and reviewed quarterly.
+  * _Next:_ Work we expect to do this week. These should be assigned.
+  * _Current:_ In-progress work. Be mindful of a work in progress limit.
+  * _Inventory:_ Work that is either out for code review or merged and not yet shipped. Can also include things that are out for approval or completed designs that are not implemented.
+  * _Closed:_ Shipped stuff! Yay!
 * We use automation to help manage our Kanban process. Documentation on the presets we use on every Kanban board can be found [online](https://github.com/CityOfBoston/digital/wiki/Information-on-Individual-Kanban-Column-Set-Up).
 * Repos should have a red “blocked” tag that is added to cards that cannot be worked on. There should be an issue comment that explains the blockage.
 
@@ -145,18 +176,21 @@ _Possible change:_ Adding a “Staging” lane to differentiate with “Inventor
 
 * All apps with UI should be set up to submit to Percy.io as part of every PR.
 * For React-based apps, this typically means using Storybook and is a good reason to make state-lite UI components that are fully exercised by Storybook.
-* The Percy.io configuration should be set for a mobile width, the smallest desktop width, and a large desktop width.
+* The Percy.io configuration should be set for a mobile width, the smallest desktop width, and a large desktop width. (See “Testing Breakpoints” above.)
 * Percy.io changes must be approved before merge. Make sure there are no surprises.
 * Non-deterministic UI, such as Mapbox or a random icon, should be either made deterministic or removed when run by Percy. Flaky UI is not tolerated.
 
 ### BrowserStack <br>
 [![browserstack logo](https://github.com/CityOfBoston/digital/blob/master/Wiki%20Tool%20Logos/browserstack%20small.png)](https://browserstack.com/)
 
-We use BrowserStack to live test our website and mobile apps across mobile devices and platforms. Browserstack’s device cloud carries an exhaustive list of devices that lets us easily/speedily switch between multiple breakpoints to test our site’s responsiveness. 
+We use BrowserStack to live test our website and mobile apps across mobile devices and platforms. BrowserStack’s device cloud carries an exhaustive list of devices that lets us easily/speedily switch between multiple breakpoints to test our site’s responsiveness.
+
+We are currently experimenting with [TestCafe](https://testcafe.devexpress.com/) to run browser integration tests on top of BrowserStack. 
 
 ### Amazon Web Services <br>
 [![aws logo](https://github.com/CityOfBoston/digital/blob/master/Wiki%20Tool%20Logos/aws%20small.png)](https://aws.amazon.com/)
 * All AWS setup should be done through CloudFormation templates. No one-off changes allowed.
+* We may be moving to [Terraform](https://www.terraform.io/) in the near future for new services and deploys.
 * Generic CloudFormation templates are checked in to the [devops](https://github.com/CityOfBoston/devops) repo. Services will also typically have a setup.yml template for service-specific customizations.
 * We should never be surprised by an outage. CloudWatch should be monitoring our apps and the services they depend on.
 * If an alarm goes off regularly, either its root cause should be fixed or the alarm should be adjusted or removed.
@@ -166,6 +200,7 @@ We use BrowserStack to live test our website and mobile apps across mobile devic
 
 * We use Opbeat to track server-side and client-side exceptions.
 * Exceptions we cannot eliminate should be silenced on the Opbeat side or prevented from throwing in the first place. If necessary, they should be converted to logs that can be monitored.
+* Opbeat is going away, we do not yet have a replacement.
 
 ### Updown.io <br>
 [![updown logo](https://github.com/CityOfBoston/digital/blob/master/Wiki%20Tool%20Logos/updownio%20small.png)](https://updown.io/)
@@ -176,6 +211,7 @@ We use BrowserStack to live test our website and mobile apps across mobile devic
 [![heroku logo](https://github.com/CityOfBoston/digital/blob/master/Wiki%20Tool%20Logos/Heroku%202%20small.png)](https://www.heroku.com/home)
 
 * Heroku is appropriate for very one-off apps (such as the 311 crowdsource app) where we don’t mind not being on a boston.gov URL or waiting for the dyno to spin up after inactivity.
+* We only want to use free tier dynos going forward.
 
 ### Slack <br>
 [![slack logo](https://github.com/CityOfBoston/digital/blob/master/Wiki%20Tool%20Logos/Slack_Small.png)](https://slack.com/)
@@ -192,4 +228,4 @@ The team communicates via Google Group listservs:
 * webmaster@cityofboston.gov
  
  
-_Last updated on 3/19/2018_
+_Last updated on 5/7/2018_
