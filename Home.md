@@ -10,7 +10,7 @@ These pages document product and engineering information for projects the Digita
 
 Note that while this site’s pages are publicly available on the web, not all documentation links are visible outside of the boston.gov organization.
 
-**Priorities current as of 5/2/18.**
+**Priorities current as of 5/7/18.**
 
 ### Active Development
 _These projects are currently being worked on for either initial launch or continuous feature development._
@@ -38,13 +38,14 @@ _These projects are being driven and developed by other departments, with guidan
 ### Prioritized Backlog
 _Projects that will be worked on next. The two focus areas are to reimplement [cityofboston.gov](cityofboston.gov)’s legacy apps and to consolidate Heroku apps on AWS._
 
+* Drupal 7 to Drupal 8 migration
+* Budget FY20
+* [Fleet iterations](Fleet)
 * Digital video / asset management
 * [Assessing Online](Assessing-Online) (cityofboston.gov)
 * My neighborhood look-up
 * [No-Tow](No-Tow)
-* Drupal 7 to Drupal 8 migration
 * Deleting shadowed webcob content
-* Budget FY20
 
 ### Maintenance Mode
 _Projects that are currently live in production and owned by the Digital team but are not being actively worked on._
