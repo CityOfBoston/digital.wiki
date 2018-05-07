@@ -18,10 +18,9 @@ _These projects are currently being worked on for either initial launch or conti
 * [311 web portal](311-web-portal) / [311 crowdsourcing](https://github.com/CityOfBoston/311-description-crowdsource) — _blocked_
 * [SuccessLink](https://github.com/orgs/CityOfBoston/projects/6) — _running_
 * Automated testing environment - _implementing_
-* [Boston.gov / The Hub](Boston.gov)
-  * S3 documents management — _implementing_ [by other project priorities]
-  * Procurement advertisement (cityofboston.gov) — _inventory_
-  * [ESRI Leaflet Maps module](Maps-module) — _implementing_
+* S3 documents management — _implementing_ [by other project priorities]
+* [ESRI Leaflet Maps module](Maps-module) — _implementing_
+* Procurement advertisement (cityofboston.gov) — _inventory_
 * [Boards and Commissions](Boards-and-Commissions) (cityofboston.gov) — _implementing_
 * [Rentsmart](Rentsmart) — _adopting_
 * Birth and marriage certificates — _planning_
@@ -50,6 +49,7 @@ _Projects that will be worked on next. The two focus areas are to reimplement [c
 ### Maintenance Mode
 _Projects that are currently live in production and owned by the Digital team but are not being actively worked on._
 
+* [Boston.gov / The Hub](Boston.gov)
 * [Fleet pattern library](Fleet)
 * [Death certificates](Death-certificates)
 * [FY19 Budget Site](Budget)
