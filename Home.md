@@ -20,6 +20,7 @@ _These projects are currently being worked on for either initial launch or conti
 * Automated testing environment — _implementing_
 * S3 documents management — _implementing_ [by other project priorities]
 * [ESRI Leaflet Maps module](Maps-module) — _implementing_
+* [Boston.gov](Boston.gov) backlog cleanup — _implementing_
 * Procurement advertisement (cityofboston.gov) — _inventory_
 * [Boards and Commissions](Boards-and-Commissions) (cityofboston.gov) — _implementing_
 * Birth and marriage certificates — _planning_
