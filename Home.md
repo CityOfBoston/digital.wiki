@@ -10,7 +10,7 @@ These pages document product and engineering information for projects the Digita
 
 Note that while this site’s pages are publicly available on the web, not all documentation links are visible outside of the boston.gov organization.
 
-**Priorities current as of 5/7/18.**
+**Priorities current as of 5/16/18.**
 
 ### Active Development
 _These projects are currently being worked on for either initial launch or continuous feature development._
@@ -22,7 +22,6 @@ _These projects are currently being worked on for either initial launch or conti
 * [ESRI Leaflet Maps module](Maps-module) — _implementing_
 * Procurement advertisement (cityofboston.gov) — _inventory_
 * [Boards and Commissions](Boards-and-Commissions) (cityofboston.gov) — _implementing_
-* [Rentsmart](Rentsmart) — _adopting_
 * Birth and marriage certificates — _planning_
 * Boston ID — _planning_
 
@@ -37,6 +36,7 @@ _These projects are being driven and developed by other departments, with guidan
 ### Prioritized Backlog
 _Projects that will be worked on next. The two focus areas are to reimplement [cityofboston.gov](cityofboston.gov)’s legacy apps and to consolidate Heroku apps on AWS._
 
+* [Rentsmart](Rentsmart)
 * Drupal 7 to Drupal 8 migration
 * Budget FY20
 * [Fleet iterations](Fleet)
