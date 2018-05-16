@@ -24,6 +24,7 @@ _These projects are currently being worked on for either initial launch or conti
 * [Boards and Commissions](Boards-and-Commissions) (cityofboston.gov) — _implementing_
 * Birth and marriage certificates — _planning_
 * Boston ID — _planning_
+* Budget FY20 — _planning_
 
 ### Supporting Development
 _These projects are being driven and developed by other departments, with guidance and productionization support from the Digital team._
@@ -38,7 +39,6 @@ _Projects that will be worked on next. The two focus areas are to reimplement [c
 
 * [Rentsmart](Rentsmart)
 * Drupal 7 to Drupal 8 migration
-* Budget FY20
 * [Fleet iterations](Fleet)
 * Digital video / asset management
 * [Assessing Online](Assessing-Online) (cityofboston.gov)
