@@ -4,7 +4,7 @@ Example application form: [Boston Waterways Board](https://www.cityofboston.gov/
 
 ## Contacts
 * **Product:** Kayla Patel
-* **Engineering:** Fin Hopkins
+* **Engineering:** Fin Hopkins, John Fleurimond
 * **Backend Engineering:** Rich Oliver
 
 ## Documents
