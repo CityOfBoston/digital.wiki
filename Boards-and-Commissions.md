@@ -2,6 +2,8 @@ Bringing existing [cityofboston.gov boards and commissions webpage](https://www.
 
 Example application form: [Boston Waterways Board](https://www.cityofboston.gov/boardsandcommissions/application/apply.aspx?bid=Boston%20Waterways%20Board&pid=)
 
+[GitHub Project](https://github.com/orgs/CityOfBoston/projects/10)
+
 ## Contacts
 * **Product:** Kayla Patel
 * **Engineering:** Fin Hopkins, John Fleurimond
