@@ -20,6 +20,7 @@ _These projects are currently being worked on for either initial launch or conti
 * S3 documents management — _implementing_ [by other project priorities]
 * [ESRI Leaflet Maps module](Maps-module) — _implementing_
 * [Boston.gov](Boston.gov) backlog cleanup — _implementing_
+* Drupal 7 to Drupal 8 migration
 * Procurement advertisement (cityofboston.gov) — _inventory_
 * [Boards and Commissions](Boards-and-Commissions) (cityofboston.gov) — _implementing_
 * [311 web portal](311-web-portal) / [311 crowdsourcing](https://github.com/CityOfBoston/311-description-crowdsource) — _blocked_
@@ -38,7 +39,6 @@ _These projects are being driven and developed by other departments, with guidan
 _Projects that will be worked on next. The two focus areas are to reimplement [cityofboston.gov](cityofboston.gov)’s legacy apps and to consolidate Heroku apps on AWS._
 
 * [Rentsmart](Rentsmart)
-* Drupal 7 to Drupal 8 migration
 * [Fleet iterations](Fleet)
 * Digital video / asset management
 * [Assessing Online](Assessing-Online) (cityofboston.gov)
