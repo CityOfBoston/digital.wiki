@@ -16,7 +16,7 @@ Note that while this site’s pages are publicly available on the web, not all d
 _These projects are currently being worked on for either initial launch or continuous feature development._
 
 * [SuccessLink](https://github.com/orgs/CityOfBoston/projects/6) — _running_
-* Automated testing environment — _implementing_
+* Automated testing environment — _inventory_
 * S3 documents management — _implementing_ [by other project priorities]
 * [ESRI Leaflet Maps module](Maps-module) — _implementing_
 * [Boston.gov](Boston.gov) backlog cleanup — _implementing_
