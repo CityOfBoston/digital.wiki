@@ -23,14 +23,16 @@ _These projects are currently being worked on for either initial launch or conti
 * [Drupal 7 to Drupal 8 migration](Drupal-7-to-Drupal-8-migration) - _planning_
 * Procurement advertisement (cityofboston.gov) — _inventory_
 * [Boards and Commissions](Boards-and-Commissions) (cityofboston.gov) — _implementing_
+* Access Boston — _planning_
 * [311 web portal](311-web-portal) / [311 crowdsourcing](https://github.com/CityOfBoston/311-description-crowdsource) — _blocked_
 * Birth and marriage certificates — _planning_
-* Boston ID — _planning_
 * Budget FY20 — _planning_
+* Boston ID — _planning_
 
 ### Supporting Development
 _These projects are being driven and developed by other departments, with guidance and productionization support from the Digital team._
 
+* Ping Integration — _implementing_
 * [Email newsletters](https://github.com/CityOfBoston/upaknee/projects)
 * [Forms online](Forms-Online)
 * Managed services team (cloud planning)
