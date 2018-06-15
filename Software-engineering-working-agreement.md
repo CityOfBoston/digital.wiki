@@ -195,12 +195,12 @@ We are currently experimenting with [TestCafe](https://testcafe.devexpress.com/)
 * We should never be surprised by an outage. CloudWatch should be monitoring our apps and the services they depend on.
 * If an alarm goes off regularly, either its root cause should be fixed or the alarm should be adjusted or removed.
 
-### Opbeat
-[![opbeat logo](https://github.com/CityOfBoston/digital/blob/master/Wiki%20Tool%20Logos/opbeat_small.png)](https://opbeat.com/)
+### Rollbar
 
-* We use Opbeat to track server-side and client-side exceptions.
-* Exceptions we cannot eliminate should be silenced on the Opbeat side or prevented from throwing in the first place. If necessary, they should be converted to logs that can be monitored.
-* Opbeat is going away, we do not yet have a replacement.
+[![Rollbar logo](https://github.com/CityOfBoston/digital/blob/master/Wiki%20Tool%20Logos/rollbar-mark-color%20(SMALL).png)](https://rollbar.com/)
+
+* We use Rollbar to track server-side and client-side exceptions.
+* Exceptions we cannot eliminate should be silenced on the Rollbar side or prevented from throwing in the first place. If necessary, they should be converted to logs that can be monitored.
 
 ### Updown.io <br>
 [![updown logo](https://github.com/CityOfBoston/digital/blob/master/Wiki%20Tool%20Logos/updownio%20small.png)](https://updown.io/)
