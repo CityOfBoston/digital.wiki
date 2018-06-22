@@ -22,6 +22,7 @@ _These projects are currently being worked on for either initial launch or conti
 * [Boston.gov](Boston.gov) backlog cleanup — _implementing_
 * [Drupal 7 to Drupal 8 migration](Drupal-7-to-Drupal-8-migration) - _planning_
 * Procurement advertisement (cityofboston.gov) — _inventory_
+* My neighborhood look-up - _planning_
 * [Boards and Commissions](Boards-and-Commissions) (cityofboston.gov) — _implementing_
 * Access Boston — _planning_
 * Birth and marriage certificates — _planning_
@@ -44,7 +45,6 @@ _Projects that will be worked on next. The two focus areas are to reimplement [c
 * [Fleet iterations](Fleet)
 * Digital video / asset management
 * [Assessing Online](Assessing-Online) (cityofboston.gov)
-* My neighborhood look-up
 * [No-Tow](No-Tow)
 * Deleting shadowed webcob content
 
