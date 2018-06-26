@@ -23,6 +23,7 @@ _These projects are currently being worked on for either initial launch or conti
 * Automated testing environment — _inventory_
 * [Boston.gov](Boston.gov) backlog cleanup — _implementing_
 * [Drupal 7 to Drupal 8 migration](Drupal-7-to-Drupal-8-migration) - _planning_
+* [Rentsmart](Rentsmart)
 * My neighborhood look-up - _planning_
 * Access Boston — _planning_
 * Birth and marriage certificates — _planning_
@@ -41,7 +42,6 @@ _These projects are being driven and developed by other departments, with guidan
 ### Prioritized Backlog
 _Projects that will be worked on next. The two focus areas are to reimplement [cityofboston.gov](cityofboston.gov)’s legacy apps and to consolidate Heroku apps on AWS._
 
-* [Rentsmart](Rentsmart)
 * [Fleet iterations](Fleet)
 * Digital video / asset management
 * [Assessing Online](Assessing-Online) (cityofboston.gov)
