@@ -19,10 +19,10 @@ _These projects are currently being worked on for either initial launch or conti
 * S3 documents management — _implementing_ [by other project priorities]
 * [Boards and Commissions](Boards-and-Commissions) (cityofboston.gov) — _implementing_
 * [ESRI Leaflet Maps module](Maps-module) — _implementing_
+* Procurement advertisement (cityofboston.gov) — _inventory_
 * Automated testing environment — _inventory_
 * [Boston.gov](Boston.gov) backlog cleanup — _implementing_
 * [Drupal 7 to Drupal 8 migration](Drupal-7-to-Drupal-8-migration) - _planning_
-* Procurement advertisement (cityofboston.gov) — _inventory_
 * My neighborhood look-up - _planning_
 * Access Boston — _planning_
 * Birth and marriage certificates — _planning_
