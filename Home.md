@@ -32,11 +32,11 @@ _These projects are currently being worked on for either initial launch or conti
 ### Supporting Development
 _These projects are being driven and developed by other departments, with guidance and productionization support from the Digital team._
 
-* Ping Integration — _implementing_
 * [311 web portal](311-web-portal) / [311 crowdsourcing](https://github.com/CityOfBoston/311-description-crowdsource) — _blocked_
-* [Email newsletters](https://github.com/CityOfBoston/upaknee/projects)
+* Ping Integration — _implementing_
 * [Forms online](Forms-Online)
 * Managed services team (cloud planning)
+* [Email newsletters](https://github.com/CityOfBoston/upaknee/projects)
 
 ### Prioritized Backlog
 _Projects that will be worked on next. The two focus areas are to reimplement [cityofboston.gov](cityofboston.gov)’s legacy apps and to consolidate Heroku apps on AWS._
