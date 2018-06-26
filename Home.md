@@ -34,7 +34,7 @@ _These projects are being driven and developed by other departments, with guidan
 
 * Ping Integration — _implementing_
 * [311 web portal](311-web-portal) / [311 crowdsourcing](https://github.com/CityOfBoston/311-description-crowdsource) — _blocked_
-[Email newsletters](https://github.com/CityOfBoston/upaknee/projects)
+* [Email newsletters](https://github.com/CityOfBoston/upaknee/projects)
 * [Forms online](Forms-Online)
 * Managed services team (cloud planning)
 
