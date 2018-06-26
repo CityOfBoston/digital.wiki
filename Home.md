@@ -16,10 +16,10 @@ Note that while this site’s pages are publicly available on the web, not all d
 _These projects are currently being worked on for either initial launch or continuous feature development._
 
 * [SuccessLink](https://github.com/orgs/CityOfBoston/projects/6) — _running_
-* Automated testing environment — _inventory_
 * S3 documents management — _implementing_ [by other project priorities]
 * [Boards and Commissions](Boards-and-Commissions) (cityofboston.gov) — _implementing_
 * [ESRI Leaflet Maps module](Maps-module) — _implementing_
+* Automated testing environment — _inventory_
 * [Boston.gov](Boston.gov) backlog cleanup — _implementing_
 * [Drupal 7 to Drupal 8 migration](Drupal-7-to-Drupal-8-migration) - _planning_
 * Procurement advertisement (cityofboston.gov) — _inventory_
