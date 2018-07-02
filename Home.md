@@ -20,15 +20,15 @@ _These projects are currently being worked on for either initial launch or conti
 * S3 documents management — _planning_ [by other project priorities]
 * [ESRI Leaflet Maps module](Maps-module) — _inventory_
 * Procurement advertisement (cityofboston.gov) — _inventory_
-* Automated testing environment — _inventory_
 * [Boston.gov](Boston.gov) backlog cleanup — _implementing_
 * [Drupal 7 to Drupal 8 migration](Drupal-7-to-Drupal-8-migration) - _planning_
 * [Rentsmart](Rentsmart)
 * My neighborhood look-up - _planning_
 * Access Boston — _planning_
-* Birth and marriage certificates — _planning_
+* Birth certificates — _planning_
 * Budget FY20 — _planning_
 * Boston ID — _planning_
+* Automated testing environment — _inventory_
 
 ### Supporting Development
 _These projects are being driven and developed by other departments, with guidance and productionization support from the Digital team._
