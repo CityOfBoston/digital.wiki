@@ -22,7 +22,7 @@ _These projects are currently being worked on for either initial launch or conti
 * Procurement advertisement (cityofboston.gov) — _inventory_
 * [Boston.gov](Boston.gov) backlog cleanup — _implementing_
 * [Drupal 7 to Drupal 8 migration](Drupal-7-to-Drupal-8-migration) - _planning_
-* [Rentsmart](Rentsmart)
+* [Rentsmart](Rentsmart) - _moving_
 * My neighborhood look-up - _planning_
 * Access Boston — _planning_
 * Birth certificates — _planning_
