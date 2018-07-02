@@ -18,7 +18,7 @@ _These projects are currently being worked on for either initial launch or conti
 * [SuccessLink](https://github.com/orgs/CityOfBoston/projects/6) — _running_
 * [Boards and Commissions](Boards-and-Commissions) (cityofboston.gov) — _implementing_
 * S3 documents management — _planning_ [by other project priorities]
-* [ESRI Leaflet Maps module](Maps-module) — _implementing_
+* [ESRI Leaflet Maps module](Maps-module) — _inventory_
 * Procurement advertisement (cityofboston.gov) — _inventory_
 * Automated testing environment — _inventory_
 * [Boston.gov](Boston.gov) backlog cleanup — _implementing_
