@@ -16,7 +16,7 @@ Note that while this site’s pages are publicly available on the web, not all d
 _These projects are currently being worked on for either initial launch or continuous feature development._
 
 * [SuccessLink](https://github.com/orgs/CityOfBoston/projects/6) — _running_
-* S3 documents management — _implementing_ [by other project priorities]
+* S3 documents management — _planning_ [by other project priorities]
 * [Boards and Commissions](Boards-and-Commissions) (cityofboston.gov) — _implementing_
 * [ESRI Leaflet Maps module](Maps-module) — _implementing_
 * Procurement advertisement (cityofboston.gov) — _inventory_
