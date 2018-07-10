@@ -25,7 +25,7 @@ _These projects are currently being worked on for either initial launch or conti
 * [Rentsmart](Rentsmart) - _moving_
 * My neighborhood look-up - _planning_
 * Access Boston — _planning_
-* Birth certificates — _planning_
+* [Birth certificates](https://github.com/CityOfBoston/registry-certs/wiki) — _planning_
 * Budget FY20 — _planning_
 * Boston ID — _planning_
 * Automated testing environment — _inventory_
