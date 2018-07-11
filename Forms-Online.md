@@ -27,7 +27,7 @@ However, the pilot has also shown us we'll always need the ability to quickly an
 * [Bid Document From Pilot With SeamlessDocs](https://github.com/CityOfBoston/Forms/blob/master/3.9.16%20Request%20for%20Written%20Quotes%20-%20Forms%20Tool.pdf)
 
 ### Contacts
-* **Content:** James Fisk, Sarah Figalora
+* **Content:** James Duffy, Sarah Figalora
 * **Product:** Rachel Braun
 
 ### [Priorities/Forms in Process](https://github.com/orgs/CityOfBoston/projects/5)
