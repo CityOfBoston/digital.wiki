@@ -4,5 +4,9 @@ Drupal module to make it easy to embed accessible ESRI maps.
 
 ### Contacts
 
- * **Engineering:** Jim Fisk, Corey Oordt, Kayla Patel
+ * **Engineering:** Fin Hopkins, Kayla Patel
  * **Product:** Kayla Patel
+
+### Links
+
+ * [New modal design](https://github.com/CityOfBoston/design-team-workflow/issues/764)
