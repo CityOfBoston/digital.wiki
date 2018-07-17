@@ -10,14 +10,13 @@ These pages document product and engineering information for projects the Digita
 
 Note that while this site’s pages are publicly available on the web, not all documentation links are visible outside of the boston.gov organization.
 
-**Priorities current as of 7/2/18.**
+**Priorities current as of 7/17/18.**
 
 ### Active Development
 _These projects are currently being worked on for either initial launch or continuous feature development._
 
 * [SuccessLink](https://github.com/orgs/CityOfBoston/projects/6) — _running_
 * [Boards and Commissions](Boards-and-Commissions) (cityofboston.gov) — _implementing_
-* S3 documents management — _planning_ [by other project priorities]
 * [ESRI Leaflet Maps module](Maps-module) — _implementing_
 * Procurement advertisement (cityofboston.gov) — _inventory_
 * [Boston.gov](Boston.gov) backlog cleanup — _inventory_
@@ -65,6 +64,7 @@ _Projects that are currently live in production and owned by the Digital team bu
 * Wicked Free Wi-Fi landing pages
 * Dog licenses (cityofboston.gov)
 * [Workers' Comp](Workers'-Comp)
+* [Rentsmart](https://github.com/cityofboston/digital/wiki/rentsmart)
 
 ### Historical 
 _Projects that the Digital Team has had some involvement with in the past, but are maintained by other teams or departments._
