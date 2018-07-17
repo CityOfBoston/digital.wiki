@@ -15,7 +15,6 @@ Note that while this site’s pages are publicly available on the web, not all d
 ### Active Development
 _These projects are currently being worked on for either initial launch or continuous feature development._
 
-* [SuccessLink](https://github.com/orgs/CityOfBoston/projects/6) — _running_
 * [Boards and Commissions](Boards-and-Commissions) (cityofboston.gov) — _implementing_
 * Access Boston — _implementing_
 * [ESRI Leaflet Maps module](Maps-module) — _implementing_
