@@ -20,9 +20,8 @@ _These projects are currently being worked on for either initial launch or conti
 * S3 documents management — _planning_ [by other project priorities]
 * [ESRI Leaflet Maps module](Maps-module) — _implementing_
 * Procurement advertisement (cityofboston.gov) — _inventory_
-* [Boston.gov](Boston.gov) backlog cleanup — _implementing_
-* [Drupal 7 to Drupal 8 migration](Drupal-7-to-Drupal-8-migration) - _planning_
-* [Rentsmart](Rentsmart) - _moving_
+* [Boston.gov](Boston.gov) backlog cleanup — _inventory_
+* [Drupal 7 to Drupal 8 migration](Drupal-7-to-Drupal-8-migration) - _implementing_
 * [My neighborhood look-up](https://github.com/CityOfBoston/digital/wiki/My-Neighborhood-look-up) - _planning_
 * Access Boston — _planning_
 * [Birth certificates](https://github.com/CityOfBoston/registry-certs/wiki) — _planning_
