@@ -31,11 +31,11 @@ _These projects are currently being worked on for either initial launch or conti
 ### Supporting Development
 _These projects are being driven and developed by other departments, with guidance and productionization support from the Digital team._
 
+* [311 web portal](311-web-portal) / [311 crowdsourcing](https://github.com/CityOfBoston/311-description-crowdsource) — _blocked_
 * Ping Integration — _inventory_
 * Freedom Trail design
 * [Forms online](Forms-Online)
 * Managed services team (cloud planning)
-* [311 web portal](311-web-portal) / [311 crowdsourcing](https://github.com/CityOfBoston/311-description-crowdsource) — _blocked_
 * [Email newsletters](https://github.com/CityOfBoston/upaknee/projects)
 
 ### Prioritized Backlog
