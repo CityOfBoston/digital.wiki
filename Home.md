@@ -10,7 +10,7 @@ These pages document product and engineering information for projects the Digita
 
 Note that while this site’s pages are publicly available on the web, not all documentation links are visible outside of the boston.gov organization.
 
-**Priorities current as of 7/17/18.**
+**Priorities current as of 7/23/18.**
 
 ### Active Development
 _These projects are currently being worked on for either initial launch or continuous feature development._
@@ -24,7 +24,6 @@ _These projects are currently being worked on for either initial launch or conti
 * [My neighborhood look-up](https://github.com/CityOfBoston/digital/wiki/My-Neighborhood-look-up) - _planning_
 * [Birth certificates](https://github.com/CityOfBoston/registry-certs/wiki) — _planning_
 * Budget FY20 — _planning_
-* Boston ID — _planning_
 * Automated testing environment — _inventory_
 
 ### Supporting Development
@@ -41,6 +40,7 @@ _These projects are being driven and developed by other departments, with guidan
 _Projects that will be worked on next. The two focus areas are to reimplement [cityofboston.gov](cityofboston.gov)’s legacy apps and to consolidate Heroku apps on AWS._
 
 * [Fleet iterations](Fleet)
+* Boston ID — _planning_
 * Digital video / asset management
 * [Assessing Online](Assessing-Online) (cityofboston.gov)
 * [No-Tow](No-Tow)
