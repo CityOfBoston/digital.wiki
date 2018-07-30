@@ -32,8 +32,8 @@ _These projects are being driven and developed by other departments, with guidan
 
 * [311 web portal](311-web-portal) / [311 crowdsourcing](https://github.com/CityOfBoston/311-description-crowdsource) — _blocked_
 * Ping Integration — _inventory_
-* Freedom Trail design
 * [Forms online](Forms-Online)
+* [Freedom Trail Signage/Wayfinding Design](https://github.com/CityOfBoston/design-team-workflow/issues/675)
 * Managed services team (cloud planning)
 * [Email newsletters](https://github.com/CityOfBoston/upaknee/projects)
 
