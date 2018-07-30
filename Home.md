@@ -15,7 +15,7 @@ Note that while this site’s pages are publicly available on the web, not all d
 ### Active Development
 _These projects are currently being worked on for either initial launch or continuous feature development._
 
-* [AccessBoston](https://github.com/orgs/CityOfBoston/projects/11) — _implementing_
+* [Access Boston](https://github.com/orgs/CityOfBoston/projects/11) — _implementing_
 * Vision Zero — _implementing_
 * [Boards and Commissions](Boards-and-Commissions) (cityofboston.gov) — _implementing_
 * [ESRI Leaflet Maps module](Maps-module) — _implementing_
