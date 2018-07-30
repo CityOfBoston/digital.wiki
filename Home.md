@@ -10,12 +10,13 @@ These pages document product and engineering information for projects the Digita
 
 Note that while this site’s pages are publicly available on the web, not all documentation links are visible outside of the boston.gov organization.
 
-**Priorities current as of 7/23/18.**
+**Priorities current as of 7/30/18.**
 
 ### Active Development
 _These projects are currently being worked on for either initial launch or continuous feature development._
 
 * [AccessBoston](https://github.com/orgs/CityOfBoston/projects/11) — _implementing_
+* Vision Zero — _implementing_
 * [Boards and Commissions](Boards-and-Commissions) (cityofboston.gov) — _implementing_
 * [ESRI Leaflet Maps module](Maps-module) — _implementing_
 * Procurement advertisement (cityofboston.gov) — _inventory_
