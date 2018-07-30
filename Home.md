@@ -18,11 +18,11 @@ _These projects are currently being worked on for either initial launch or conti
 * [AccessBoston](https://github.com/orgs/CityOfBoston/projects/11) — _implementing_
 * [Boards and Commissions](Boards-and-Commissions) (cityofboston.gov) — _implementing_
 * [ESRI Leaflet Maps module](Maps-module) — _implementing_
-* Procurement advertisement (cityofboston.gov) — _inventory_
-* [Boston.gov](Boston.gov) backlog cleanup — _inventory_
-* [Drupal 7 to Drupal 8 migration](Drupal-7-to-Drupal-8-migration) - _implementing_
+* Procurement advertisement (cityofboston.gov) — _inventory_
+* [Boston.gov](Boston.gov) backlog cleanup — _inventory_
+* [Drupal 7 to Drupal 8 migration](Drupal-7-to-Drupal-8-migration) — _implementing_
 * [Birth Certificates](https://github.com/CityOfBoston/registry-certs/wiki) — _implementing_
-* [My Neighborhood Look-up](https://github.com/CityOfBoston/digital/wiki/My-Neighborhood-look-up) - _planning_
+* [My Neighborhood look-up](https://github.com/CityOfBoston/digital/wiki/My-Neighborhood-look-up) - _planning_
 * Budget FY20 — _planning_
 * Automated testing environment — _inventory_
 
