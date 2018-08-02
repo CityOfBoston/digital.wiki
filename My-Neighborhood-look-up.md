@@ -1,5 +1,5 @@
 ### Links
-* **Old Page:** https://citofboston.gov/myneighborhood
+* **Old Page:** https://cityofboston.gov/myneighborhood
 * **Test:** https://link.boston.gov/
 
 ### Contacts
