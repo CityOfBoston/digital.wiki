@@ -59,14 +59,14 @@ _Projects that are currently live in production and owned by the Digital team bu
 * [Contact form](Contact-form)
 * [Amazon.boston.gov](https://Amazon.boston.gov)
 * [Climate Change Data](https://github.com/CityOfBoston/climatechangeisreal)
-* [Notice Signage](https://github.com/CityOfBoston/notice-signage)
+* [Notice Signage](https://github.com/CityOfBoston/notice-signage) ([Heroku](Heroku))
 * [CityScore API](CityScore-API) ([Heroku](Heroku))
 * [CodeRED (emergency alerts / Alert Boston)](Emergency-Alerts-Sign-Up) API connection
 * [Election results](Election-results)
 * Wicked Free Wi-Fi landing pages
 * Dog licenses (cityofboston.gov)
 * [Workers' Comp](Workers'-Comp)
-* [Rentsmart](https://github.com/cityofboston/digital/wiki/rentsmart)
+* [Rentsmart](https://github.com/cityofboston/digital/wiki/rentsmart) ([Heroku](Heroku))
 
 ### Historical 
 _Projects that the Digital Team has had some involvement with in the past, but are maintained by other teams or departments._
