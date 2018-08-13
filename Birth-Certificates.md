@@ -22,4 +22,4 @@ The birth certificates application is currently in the planning and early develo
 - Engineering: Fin Hopkins
 
 ### Looking Towards the Future
-We plan to develop and launch applications for birth and marriage certificates by Fall 2019.
+We plan to develop and launch applications for birth and marriage certificates by Spring 2019.
