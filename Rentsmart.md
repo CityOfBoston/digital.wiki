@@ -11,18 +11,18 @@ could use ckan API
 * Initially very GIS focused
 
 #### Technology used
-* Hosted on heroku [by Qlarion since launched]
+* Hosted on heroku [migrated from Qlarion to City's heroku in July 2018]
 * Uses heroku resources - uses single production dyno
-* Could most likely be moved to AWS [down the road], but would need to rethink infrastructure/architecture a little. Could potentially use elastic beanstalk.
+* Could be moved to AWS [down the road], but would need to create a PHP container in the current AWS setup
 * Built in php and javascript
 * Bootstrap front end [Sebastian advised on this at some point]
 * Data services (SAP) sits on City side. Every night loads/nightly job into postgres database (data services drops data then PHP to post gres to stage the data/make it look nice). SAP = ATl platform. PHP script to get data to website.
 * Assurance that the data runs before page load is set within the code.
-*index.html - served on apache
+* index.html - served on apache
 
 #### Some known data sources:
 * ISD
-* Lagan/311 (uses Lagan field for 311)
+* Lagan/311 (uses Lagan field for 311, will break once 311 goes live)
 * Assessing
 * Open question: Are there more?
 
