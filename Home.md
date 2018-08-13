@@ -20,7 +20,7 @@ _These projects are currently being worked on for either initial launch or conti
 * [Boards and Commissions](Boards-and-Commissions) (cityofboston.gov) — _implementing_
 * [ESRI Leaflet Maps module](Maps-module) — _implementing_
 * [Boston.gov](Boston.gov) backlog cleanup — _inventory_
-* Drupal PHP 7/Drush updates
+* Drupal PHP 7/Drush updates — _implementing_
 * [Drupal 7 to Drupal 8 migration](Drupal-7-to-Drupal-8-migration) — _implementing_
 * [Birth Certificates](https://github.com/CityOfBoston/registry-certs/wiki) — _implementing_
 * Budget FY20 — _planning_
