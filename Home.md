@@ -22,7 +22,7 @@ _These projects are currently being worked on for either initial launch or conti
 * [Boston.gov](Boston.gov) backlog cleanup — _inventory_
 * Drupal PHP 7/Drush updates — _implementing_
 * [Drupal 7 to Drupal 8 migration](Drupal-7-to-Drupal-8-migration) — _implementing_
-* [Birth Certificates](https://github.com/CityOfBoston/registry-certs/wiki) — _planning_
+* [Birth Certificates](Birth-Certificates) — _planning_
 * Budget FY20 — _implementing_
 * Made in Boston - _planning_
 
