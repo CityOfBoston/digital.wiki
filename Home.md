@@ -23,8 +23,8 @@ _These projects are currently being worked on for either initial launch or conti
 * Drupal PHP 7/Drush updates — _implementing_
 * [Drupal 7 to Drupal 8 migration](Drupal-7-to-Drupal-8-migration) — _implementing_
 * [Birth Certificates](https://github.com/CityOfBoston/registry-certs/wiki) — _planning_
-* Budget FY20 — _planning_
-* Automated testing environment — _inventory_
+* Budget FY20 — _implementing_
+* Made in Boston - _planning_
 
 ### Supporting Development
 _These projects are being driven and developed by other departments, with guidance and productionization support from the Digital team._
