@@ -40,7 +40,7 @@ _These projects are being driven and developed by other departments, with guidan
 _Projects that will be worked on next. The two focus areas are to reimplement [cityofboston.gov](cityofboston.gov)’s legacy apps and to consolidate Heroku apps on AWS._
 
 * [Fleet iterations](Fleet)
-* [My Neighborhood look-up](https://github.com/CityOfBoston/digital/wiki/My-Neighborhood-look-up)
+* [My Neighborhood look-up](https://github.com/CityOfBoston/digital/wiki/My-Neighborhood-look-up) - _planning inventory_
 * [Assessing Online](Assessing-Online) (cityofboston.gov)
 * [No-Tow](No-Tow)
 * Deleting shadowed webcob content
