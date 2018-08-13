@@ -10,9 +10,7 @@ These pages document product and engineering information for projects the Digita
 
 Note that while this site’s pages are publicly available on the web, not all documentation links are visible outside of the boston.gov organization.
 
-**All work on active development paused 8/6/18-8/10/18 to devote time to [bash week](https://github.com/orgs/CityOfBoston/projects/12).**
-
-**Priorities current as of 7/30/18.**
+**Priorities current as of 8/13/18.**
 
 ### Active Development
 _These projects are currently being worked on for either initial launch or continuous feature development._
@@ -21,11 +19,9 @@ _These projects are currently being worked on for either initial launch or conti
 * Vision Zero — _implementing_
 * [Boards and Commissions](Boards-and-Commissions) (cityofboston.gov) — _implementing_
 * [ESRI Leaflet Maps module](Maps-module) — _implementing_
-* Procurement advertisement (cityofboston.gov) — _inventory_
 * [Boston.gov](Boston.gov) backlog cleanup — _inventory_
 * [Drupal 7 to Drupal 8 migration](Drupal-7-to-Drupal-8-migration) — _implementing_
 * [Birth Certificates](https://github.com/CityOfBoston/registry-certs/wiki) — _implementing_
-* [My Neighborhood look-up](https://github.com/CityOfBoston/digital/wiki/My-Neighborhood-look-up) - _planning_
 * Budget FY20 — _planning_
 * Automated testing environment — _inventory_
 
@@ -43,11 +39,12 @@ _These projects are being driven and developed by other departments, with guidan
 _Projects that will be worked on next. The two focus areas are to reimplement [cityofboston.gov](cityofboston.gov)’s legacy apps and to consolidate Heroku apps on AWS._
 
 * [Fleet iterations](Fleet)
-* Boston ID — _planning_
-* Digital video / asset management
+* [My Neighborhood look-up](https://github.com/CityOfBoston/digital/wiki/My-Neighborhood-look-up)
 * [Assessing Online](Assessing-Online) (cityofboston.gov)
 * [No-Tow](No-Tow)
 * Deleting shadowed webcob content
+* Boston ID — _planning_
+* Digital video / asset management
 
 ### Maintenance Mode
 _Projects that are currently live in production and owned by the Digital team but are not seeing active feature development._
@@ -73,4 +70,5 @@ _Projects that the Digital Team has had some involvement with in the past, but a
 
 * [Code enforcement](Code-enforcement)
 * [Snowstats](Snowstats) 
-* [Debt Bash - June 4-8](https://github.com/orgs/CityOfBoston/projects/4)
+* [Debt Bash - June 4-8, 2018](https://github.com/orgs/CityOfBoston/projects/4)
+* [Debt Bash - August 6-10, 2018](https://github.com/orgs/CityOfBoston/projects/12)
