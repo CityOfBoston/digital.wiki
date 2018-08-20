@@ -15,9 +15,9 @@ Note that while this site’s pages are publicly available on the web, not all d
 ### Active Development
 _These projects are currently being worked on for either initial launch or continuous feature development._
 
+* [311 web portal](311-web-portal) / [311 crowdsourcing](https://github.com/CityOfBoston/311-description-crowdsource) — _blocked_
 * [Access Boston](https://github.com/orgs/CityOfBoston/projects/11) — _implementing_
 * [Boards and Commissions](Boards-and-Commissions) (cityofboston.gov) — _implementing_
-* [Boston.gov](Boston.gov) backlog cleanup — _inventory_
 * Drupal PHP 7/Drush updates — _implementing_
 * [Drupal 7 to Drupal 8 migration](Drupal-7-to-Drupal-8-migration) — _implementing_
 * [Birth Certificates](Birth-Certificates) — _planning_
@@ -28,7 +28,6 @@ _These projects are currently being worked on for either initial launch or conti
 _These projects are being driven and developed by other departments, with guidance and productionization support from the Digital team._
 
 * [ESRI Leaflet Maps module](Maps-module)
-* [311 web portal](311-web-portal) / [311 crowdsourcing](https://github.com/CityOfBoston/311-description-crowdsource) — _blocked_
 * Ping Integration — _inventory_
 * [Forms online](Forms-Online)
 * [Freedom Trail Signage/Wayfinding Design](https://github.com/CityOfBoston/design-team-workflow/issues/675)
