@@ -10,15 +10,13 @@ These pages document product and engineering information for projects the Digita
 
 Note that while this site’s pages are publicly available on the web, not all documentation links are visible outside of the boston.gov organization.
 
-**Priorities current as of 8/13/18.**
+**Priorities current as of 8/20/18.**
 
 ### Active Development
 _These projects are currently being worked on for either initial launch or continuous feature development._
 
 * [Access Boston](https://github.com/orgs/CityOfBoston/projects/11) — _implementing_
-* Vision Zero — _implementing_
 * [Boards and Commissions](Boards-and-Commissions) (cityofboston.gov) — _implementing_
-* [ESRI Leaflet Maps module](Maps-module) — _implementing_
 * [Boston.gov](Boston.gov) backlog cleanup — _inventory_
 * Drupal PHP 7/Drush updates — _implementing_
 * [Drupal 7 to Drupal 8 migration](Drupal-7-to-Drupal-8-migration) — _implementing_
@@ -29,6 +27,7 @@ _These projects are currently being worked on for either initial launch or conti
 ### Supporting Development
 _These projects are being driven and developed by other departments, with guidance and productionization support from the Digital team._
 
+* [ESRI Leaflet Maps module](Maps-module)
 * [311 web portal](311-web-portal) / [311 crowdsourcing](https://github.com/CityOfBoston/311-description-crowdsource) — _blocked_
 * Ping Integration — _inventory_
 * [Forms online](Forms-Online)
@@ -50,6 +49,7 @@ _Projects that will be worked on next. The two focus areas are to reimplement [c
 ### Maintenance Mode
 _Projects that are currently live in production and owned by the Digital team but are not seeing active feature development._
 
+* Vision Zero
 * [Boston.gov / The Hub](Boston.gov) (new features to this are tracked as their own projects)
 * [Fleet pattern library](Fleet)
 * [Death certificates](Death-certificates)
