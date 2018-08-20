@@ -22,12 +22,12 @@ _These projects are currently being worked on for either initial launch or conti
 * [Drupal 7 to Drupal 8 migration](Drupal-7-to-Drupal-8-migration) — _implementing_
 * [Birth Certificates](Birth-Certificates) — _planning_
 * Budget FY20 — _implementing_
-* Made in Boston - _planning_
 
 ### Supporting Development
 _These projects are being driven and developed by other departments, with guidance and productionization support from the Digital team._
 
 * [ESRI Leaflet Maps module](Maps-module)
+* Made in Boston - _planning_
 * Ping Integration — _inventory_
 * [Forms online](Forms-Online)
 * [Freedom Trail Signage/Wayfinding Design](https://github.com/CityOfBoston/design-team-workflow/issues/675)
