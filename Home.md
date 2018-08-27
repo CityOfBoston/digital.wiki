@@ -16,28 +16,28 @@ Note that while this site’s pages are publicly available on the web, not all d
 _These projects are currently being worked on for either initial launch or continuous feature development._
 
 * [311 web portal](311-web-portal) / [311 crowdsourcing](https://github.com/CityOfBoston/311-description-crowdsource) — _blocked_
+* Drupal PHP 7/Drush updates — _implementing_
 * [Access Boston](https://github.com/orgs/CityOfBoston/projects/11) — _implementing_
 * [Boards and Commissions](Boards-and-Commissions) (cityofboston.gov) — _implementing_
-* Drupal PHP 7/Drush updates — _implementing_
 * [Drupal 7 to Drupal 8 migration](Drupal-7-to-Drupal-8-migration) — _implementing_
 * [Birth Certificates](Birth-Certificates) — _planning_
 * Budget FY20 — _implementing_
 
 ### Supporting Development
-_These projects are being driven and developed by other departments, with guidance and productionization support from the Digital team._
+_These projects are being driven and developed by other departments with guidance and productionization support from the Digital team._
 
-* [ESRI Leaflet Maps module](Maps-module)
 * Made in Boston - _planning_
-* Ping Integration — _inventory_
 * [Forms online](Forms-Online)
+* Maps on Boston.gov
+* Ping Integration - _inventory_
 * [Freedom Trail Signage/Wayfinding Design](https://github.com/CityOfBoston/design-team-workflow/issues/675)
-* Managed services team (cloud planning)
 * [Email newsletters](https://github.com/CityOfBoston/upaknee/projects)
 
 ### Prioritized Backlog
 _Projects that will be worked on next. The two focus areas are to reimplement [cityofboston.gov](cityofboston.gov)’s legacy apps and to consolidate Heroku apps on AWS._
 
 * [Fleet iterations](Fleet)
+* Managed services team (cloud planning)
 * [My Neighborhood look-up](https://github.com/CityOfBoston/digital/wiki/My-Neighborhood-look-up) - _planning inventory_
 * [Assessing Online](Assessing-Online) (cityofboston.gov)
 * [No-Tow](No-Tow)
@@ -66,7 +66,7 @@ _Projects that are currently live in production and owned by the Digital team bu
 * [Rentsmart](https://github.com/cityofboston/digital/wiki/rentsmart) ([Heroku](Heroku))
 
 ### Historical 
-_Projects that the Digital Team has had some involvement with in the past, but are maintained by other teams or departments._
+_Projects that the Digital Team has had some involvement with in the past but are maintained by other teams or departments._
 
 * [Code enforcement](Code-enforcement)
 * [Snowstats](Snowstats) 
