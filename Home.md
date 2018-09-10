@@ -16,7 +16,7 @@ Note that while this site’s pages are publicly available on the web, not all d
 _These projects are currently being worked on for either initial launch or continuous feature development._
 
 * [311 web portal](311-web-portal) / [311 crowdsourcing](https://github.com/CityOfBoston/311-description-crowdsource) — _blocked_
-* Drupal PHP 7/Drush updates — _implementing_
+* Drupal PHP 7/Drush updates — _inventory_
 * [Access Boston](https://github.com/orgs/CityOfBoston/projects/11) — _implementing_
 * [Boards and Commissions](Boards-and-Commissions) (cityofboston.gov) — _implementing_
 * [Drupal 7 to Drupal 8 migration](Drupal-7-to-Drupal-8-migration) — _implementing_
