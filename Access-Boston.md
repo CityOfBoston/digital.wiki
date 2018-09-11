@@ -8,3 +8,8 @@ Portal for SSO apps and registration / password workflows for new IAM system.
 
  * [Access Boston GitHub project](https://github.com/orgs/CityOfBoston/projects/11)
  * [IdentityIQ workflow examples](https://drive.google.com/file/d/0B2nwidq4cybTSW9VUU9qVWVSbV9hYzZnWWFQMmFTWmNVRzU4/view)
+
+## Flowcharts
+ * [Forgot password](https://drive.google.com/file/d/1W0UJkvadC7oikc5oSZhPkvJ8lGOn-oUD/view)
+ * [Change password](https://drive.google.com/file/d/1tMCBDuloMNJ_ItJ7UbuieJwR6B0q1Bdk/view)
+ * [First time signup](https://drive.google.com/file/d/1N20A0oNhy00lmHIRuTuwA2wcQxA3oJJ9/view)
