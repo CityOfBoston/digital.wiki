@@ -31,3 +31,4 @@ New frontend to replace 311.boston.gov when the new Salesforce-based backend rol
 * [Run site through bing translate](https://github.com/CityOfBoston/311/issues/214)
 * [Move 'Unit' Down One Line on Location Picker](https://github.com/CityOfBoston/311/issues/772)
 * Add in status bar. Example: https://balt311.baltimorecity.gov/citizen/request/PARKCAN/location
+* In line editing of information before submitting. Example: https://balt311.baltimorecity.gov/citizen/request/PARKCAN/submit
