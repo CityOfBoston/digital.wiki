@@ -10,12 +10,13 @@ These pages document product and engineering information for projects the Digita
 
 Note that while this site’s pages are publicly available on the web, not all documentation links are visible outside of the boston.gov organization.
 
-**Priorities current as of 9/20/18.**
+**Priorities current as of 9/24/18.**
 
 ### Active Development
 _These projects are currently being worked on for either initial launch or continuous feature development._
 
 * [311 web portal](311-web-portal) / [311 crowdsourcing](https://github.com/CityOfBoston/311-description-crowdsource) — _blocked_
+* Ping Integration - _inventory_
 * [Access Boston](Access-Boston) — _implementing_
 * [Boards and Commissions](Boards-and-Commissions) (cityofboston.gov) — _implementing_
 * [Drupal 7 to Drupal 8 migration](Drupal-7-to-Drupal-8-migration) — _implementing_
@@ -27,7 +28,6 @@ _These projects are being driven and developed by other departments with guidanc
 
 * Made in Boston - _planning_
 * [Forms online](Forms-Online)
-* Ping Integration - _inventory_
 * [Freedom Trail Signage/Wayfinding Design](https://github.com/CityOfBoston/design-team-workflow/issues/675)
 * [Email newsletters](https://github.com/CityOfBoston/upaknee/projects)
 
