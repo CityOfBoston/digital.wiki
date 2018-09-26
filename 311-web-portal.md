@@ -19,6 +19,7 @@ New frontend to replace 311.boston.gov when the new Salesforce-based backend rol
 * [Locator Test Results](https://docs.google.com/spreadsheets/d/1OSQiyMkbNYRpGAp73LKF-B0Su1IhlFgryq1q4NQo9vM/edit?ts=5a1c2401#gid=0)
 * [Integrator Test Plan](https://docs.google.com/spreadsheets/d/1URGZE2EFJXy7CqRNg5PMMopzCDq_f52MUnJQ7DQ7Ggg/edit?ts=5a2eaa47)
 * [311 iteration gif](https://drive.google.com/file/d/1yKJUvkhyp1rp8DU6juoxmqZ9MdR1F3lB/view?usp=sharing)
+* [Prediction endpoint](https://github.com/CityOfBoston/311-test-infra/blob/master/README.md)
 
 ### Potential Future Enhancements [which will be cleared out quarterly based on public feedback/needs]
 * [Allow ability to view private/blocked cases on unauthenticated version of site](https://github.com/CityOfBoston/311/issues/374)
