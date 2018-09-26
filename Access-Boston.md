@@ -14,3 +14,10 @@ Portal for SSO apps and registration / password workflows for new IAM system.
  * [Forgot password](https://drive.google.com/file/d/1W0UJkvadC7oikc5oSZhPkvJ8lGOn-oUD/view)
  * [Change password](https://drive.google.com/file/d/1tMCBDuloMNJ_ItJ7UbuieJwR6B0q1Bdk/view)
  * [First time signup](https://drive.google.com/file/d/1N20A0oNhy00lmHIRuTuwA2wcQxA3oJJ9/view)
+
+## Other Notes
+
+### Browser Support
+
+ * Using our standard browser matrix: latest Chrome / FF / Safari / Edge, IE11
+ * It is ok to require JavaScript
