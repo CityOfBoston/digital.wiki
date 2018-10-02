@@ -18,7 +18,7 @@ _These projects are currently being worked on for either initial launch or conti
 * [311 web portal](311-web-portal) / [311 crowdsourcing](https://github.com/CityOfBoston/311-description-crowdsource) — _blocked_
 * Ping Integration - _implementing_
 * [Access Boston](Access-Boston) — _implementing_
-* Drupal RFP review - _review_
+* [Drupal RFP review](https://www.boston.gov/news/bostongov-staying-date-drupal-8) - _review_
 * [Boards and Commissions](Boards-and-Commissions) (cityofboston.gov) — _implementing_
 * [Drupal 7 to Drupal 8 migration](Drupal-7-to-Drupal-8-migration) — _implementing_
 * [Birth Certificates](Birth-Certificates) — _planning_
