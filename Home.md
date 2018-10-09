@@ -10,7 +10,7 @@ These pages document product and engineering information for projects the Digita
 
 Note that while this site’s pages are publicly available on the web, not all documentation links are visible outside of the boston.gov organization.
 
-**Priorities current as of 10/2/18.**
+**Priorities current as of 10/9/18.**
 
 ### Active Development
 _These projects are currently being worked on for either initial launch or continuous feature development._
@@ -23,6 +23,8 @@ _These projects are currently being worked on for either initial launch or conti
 * [Drupal 7 to Drupal 8 migration](Drupal-7-to-Drupal-8-migration) — _implementing_
 * [Birth Certificates](Birth-Certificates) — _planning_
 * Budget FY20 — _implementing_
+* [My Neighborhood look-up](https://github.com/CityOfBoston/digital/wiki/My-Neighborhood-look-up) - _planning_
+* GitHub Repo Cleanup - _planning_
 
 ### Supporting Development
 _These projects are being driven and developed by other departments with guidance and productionization support from the Digital team._
@@ -31,13 +33,13 @@ _These projects are being driven and developed by other departments with guidanc
 * [Forms online](Forms-Online)
 * [Freedom Trail Signage/Wayfinding Design](https://github.com/CityOfBoston/design-team-workflow/issues/675)
 * [Email newsletters](https://github.com/CityOfBoston/upaknee/projects)
+* Alexa Skill Development
 
 ### Prioritized Backlog
 _Projects that will be worked on next. The two focus areas are to reimplement [cityofboston.gov](cityofboston.gov)’s legacy apps and to consolidate Heroku apps on AWS._
 
 * [Fleet iterations](Fleet)
 * Managed services team (cloud planning)
-* [My Neighborhood look-up](https://github.com/CityOfBoston/digital/wiki/My-Neighborhood-look-up) - _planning inventory_
 * [Assessing Online](Assessing-Online) (cityofboston.gov)
 * [No-Tow](No-Tow)
 * Deleting shadowed webcob content
