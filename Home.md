@@ -23,8 +23,8 @@ _These projects are currently being worked on for either initial launch or conti
 * [Drupal 7 to Drupal 8 migration](Drupal-7-to-Drupal-8-migration) — _implementing_
 * [Birth Certificates](Birth-Certificates) — _planning_
 * Budget FY20 — _implementing_
-* [My Neighborhood look-up](https://github.com/CityOfBoston/digital/wiki/My-Neighborhood-look-up) - _planning_
-* GitHub Repo Cleanup - _planning_
+* [My Neighborhood look-up](https://github.com/CityOfBoston/digital/wiki/My-Neighborhood-look-up) — _planning_
+* GitHub Repo Cleanup — _planning_
 
 ### Supporting Development
 _These projects are being driven and developed by other departments with guidance and productionization support from the Digital team._
