@@ -20,7 +20,7 @@ _These projects are currently being worked on for either initial launch or conti
 * [Access Boston](Access-Boston) — _implementing_
 * [Boards and Commissions](Boards-and-Commissions) (cityofboston.gov) — _implementing_
 * [Drupal RFP review](https://www.boston.gov/news/bostongov-staying-date-drupal-8) — _review_
-* [Drupal 7 to Drupal 8 migration](Drupal-7-to-Drupal-8-migration) — _implementing_
+* [Drupal 7 to Drupal 8 migration](https://github.com/CityOfBoston/boston.gov-d8/wiki) — _implementing_
 * [Birth Certificates](Birth-Certificates) — _planning_
 * Budget FY20 — _implementing_
 * [My Neighborhood look-up](https://github.com/CityOfBoston/digital/wiki/My-Neighborhood-look-up) — _planning_
