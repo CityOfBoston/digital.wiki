@@ -40,18 +40,13 @@ See below about using a Kanban board to track prioritization within a project.
 
 ### Meetings
 
-**Standups:** _Daily_
+**Standup on slack:** _Daily_
 
-Participants: devs, PMs
+Participants: devs, PMs, QA
 
-Optional: design, content, CDO - they can be pulled in anytime, join anytime they wish 
-
-1st 15 minutes:
 * Accomplishments or discoveries from the previous day
 * Priorities for the day
 * Any roadblocks, questions, or hang-ups?
-
-2nd 15 minutes (optional): Bonus round! Discussions that came up out of the status updates.
 
 **Digital staff meeting:** _Tuesdays_
 
@@ -65,13 +60,10 @@ Participants: devs, PMs, CDO
 
 Optional: design, content
 
-Format:
-
-Look over the [project prioritization](Home) and adjust as necessary.
+Format: Look over the [project prioritization](Home) and adjust as necessary.
 
 Each person describes:
 1) What is my focus for the week? 
-1) What value am I shipping to constituents this week?
 
 Team discussion:
 1) What's slowing us down / how can we go faster? [identify any pain points]
@@ -97,7 +89,13 @@ Participants: Engineers
 
 Format: Go over any issues that affect engineering. Share knowledge and wins.
 
-**#virtualdemo:** Every Friday, each member of the team should give a virtual “demo” of something that they shipped or is otherwise worth celebrating.
+**#Demo:** Every Friday
+
+Participants: devs, PMs, CDO
+
+Optional: design, content, others who want to join
+
+Format: Each member of the team demos something they've accomplished during the week. [Prompt on what you'll demo is made by slack on Thursday afternoon.
 
 ## Browsers We Support
 
