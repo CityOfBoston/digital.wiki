@@ -101,11 +101,11 @@ Format: Each member of the team demos something they've accomplished during the 
 
 These are browsers we support for development and quality assurance testing. Note: These are based on the City's top browser versions tracked via City's analytics traffic. These will be revisited quarterly by the product development team and quality assurance lead.
 
-* Google Chrome 61 and higher  
-* Safari 9 and higher
+* Google Chrome 68 and higher  
+* Safari 11 and higher
 * Internet Explorer 11 and higher 
-* Firefox 50 and higher
-* Edge 13 and higher
+* Firefox 61 and higher
+* Edge 17 and higher
 
 #### Testing Breakpoints
 * 320
