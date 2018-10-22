@@ -29,7 +29,6 @@ _These projects are currently being worked on for either initial launch or conti
 ### Supporting Development
 _These projects are being driven and developed by other departments with guidance and productionization support from the Digital team._
 
-* Made in Boston - _planning_
 * [Forms online](Forms-Online)
 * [Freedom Trail Signage/Wayfinding Design](https://github.com/CityOfBoston/design-team-workflow/issues/675)
 * [Email newsletters](https://github.com/CityOfBoston/upaknee/projects)
