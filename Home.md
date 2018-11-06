@@ -10,7 +10,7 @@ These pages document product and engineering information for projects the Digita
 
 Note that while this site’s pages are publicly available on the web, not all documentation links are visible outside of the boston.gov organization.
 
-**Priorities current as of 10/22/18.**
+**Priorities current as of 11/06/18.**
 
 ### Active Development
 _These projects are currently being worked on for either initial launch or continuous feature development._
@@ -22,7 +22,6 @@ _These projects are currently being worked on for either initial launch or conti
 * [Birth Certificates](Birth-Certificates) — _implementing_
 * Budget FY20 — _implementing_
 * [My Neighborhood look-up](https://github.com/CityOfBoston/digital/wiki/My-Neighborhood-look-up) — _planning_
-* GitHub Repo Cleanup — _planning_
 
 ### Supporting Development
 _These projects are being driven and developed by other departments with guidance and productionization support from the Digital team._
@@ -46,7 +45,7 @@ _Projects that will be worked on next. The two focus areas are to reimplement [c
 ### Maintenance Mode
 _Projects that are currently live in production and owned by the Digital team but are not seeing active feature development._
 
-* Boards and Commissions (cityofboston.gov
+* [Boards and Commissions](https://github.com/CityOfBoston/digital/issues?q=is%3Aissue+is%3Aclosed+label%3Acommissions-app) (cityofboston.gov)
 * Maps on Boston.gov
 * Vision Zero
 * [Boston.gov / The Hub](Boston.gov) (new features to this are tracked as their own projects)
