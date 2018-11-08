@@ -1,5 +1,3 @@
-# Third-Party Integrations
-
 | Tool | Purpose |
 | --- | --- |
 | [AWS](https://docs.aws.amazon.com/) | App hosting |
