@@ -1,5 +1,3 @@
-# Meetings
-
 ## Daily
 
 ### Slack Daily Standup
