@@ -10,7 +10,7 @@
 
 ## Best Practices
 
-* [General](Best-practices.md)
+* [General](Best-practices)
 * [Git & GitHub](Git-&-github)
 * [Deployments](Deployments)
 * [Hosting and monitoring](Hosting-&-monitoring)
