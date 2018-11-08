@@ -38,7 +38,7 @@ Prioritization of a project’s features is the responsibility of the product ma
 
 It is the responsibility of engineering to provide honest information and be a good collaborator in the prioritization process. “Responsibility” for the CDO and PM is not “sole responsibility.” Engineering is expected to be a participant in the prioritization process.
 
-[Learn more](/Git-&-Github#Projects) about using a Kanban board to track prioritization within a project.
+[Learn more](Git-&-Github#Projects) about using a Kanban board to track prioritization within a project.
 
 ## Browsers We Support
 
