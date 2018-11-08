@@ -1,5 +1,3 @@
-# General Best Practices
-
 ## Essentials
 
 * Use Yarn instead of NPM, because we are using [workspaces](https://yarnpkg.com/lang/en/docs/workspaces/) with Lerna.
