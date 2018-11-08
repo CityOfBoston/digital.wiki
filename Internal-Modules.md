@@ -1,4 +1,4 @@
-# City of Boston internal modules
+Common modules developed by the City of Boston Digital team which are used across our web applications.
 
 | Module | Purpose |
 | --- | --- |
