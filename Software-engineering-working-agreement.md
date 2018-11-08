@@ -1,5 +1,3 @@
-# Software Engineer Working Agreement
-
 ## Conduct
 
 Engineers on the Digital team will treat each other with kindness and respect. We will support each other in learning new things, honing our craft, and building great software for the people of Boston. We do not look down on each other for any reason, including background, area of expertise, or identity.
