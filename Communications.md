@@ -1,5 +1,3 @@
-# Communications
-
 ## Slack <br>
 [![slack logo](https://github.com/CityOfBoston/digital/blob/master/Wiki%20Tool%20Logos/Slack_Small.png)](https://slack.com/)
 
