@@ -1,5 +1,3 @@
-# Engineering Guides
-
 ## City of Boston
 
 * [Software engineering working agreement](Software-engineering-working-agreement)
