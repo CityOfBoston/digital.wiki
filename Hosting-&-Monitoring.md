@@ -1,4 +1,4 @@
-# Hosting and monitoring best practices
+# Best practices
 
 ## Hosting 
 
