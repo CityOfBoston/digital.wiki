@@ -1,5 +1,4 @@
-# Git & GitHub best practices <br>
-[![github logo](https://github.com/CityOfBoston/digital/blob/master/Wiki%20Tool%20Logos/github%20small.png)](https://github.com/)
+# [![github logo](https://github.com/CityOfBoston/digital/blob/master/Wiki%20Tool%20Logos/github%20small.png)](https://github.com/) Best practices
 
 :warning: Enable [two-factor authentication](https://help.github.com/articles/about-two-factor-authentication/) for your GitHub account. :warning:
 
