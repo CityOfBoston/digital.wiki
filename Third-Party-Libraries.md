@@ -1,5 +1,3 @@
-# Third-Party Libraries
-
 | Library | Purpose |
 | --- | --- |
 | [Babel](https://babeljs.io/) | Can transform and polyfill advanced JavaScript syntax to be supported on older browsers |
