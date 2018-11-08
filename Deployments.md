@@ -1,4 +1,4 @@
-# Deployment best practices
+# 🚀 Best practices
 
 ## Continuous deployment apps
 
