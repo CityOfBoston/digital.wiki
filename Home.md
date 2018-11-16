@@ -47,7 +47,7 @@ _Projects that will be worked on next. The two focus areas are to reimplement [c
 ### Maintenance Mode
 _Projects that are currently live in production and owned by the Digital team but are not seeing active feature development._
 
-* [Boards and Commissions](https://github.com/CityOfBoston/digital/issues?q=is%3Aissue+is%3Aclosed+label%3Acommissions-app) (cityofboston.gov)
+* [Boards and Commissions](https://github.com/CityOfBoston/digital/wiki/Boards-and-Commissions) (cityofboston.gov)
 * Maps on Boston.gov
 * Vision Zero
 * [Boston.gov / The Hub](Boston.gov) (new features to this are tracked as their own projects)
