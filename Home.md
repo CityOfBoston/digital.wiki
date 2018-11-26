@@ -10,12 +10,12 @@ These pages document product and engineering information for projects the Digita
 
 Note that while this site’s pages are publicly available on the web, not all documentation links are visible outside of the boston.gov organization.
 
-**Priorities current as of 11/13/18.**
+**Priorities current as of 11/26/18.**
 
 ### Active Development
 _These projects are currently being worked on for either initial launch or continuous feature development._
 
-* [311 web portal](311-web-portal) / [311 crowdsourcing](https://github.com/CityOfBoston/311-description-crowdsource) — _implementing_
+* [311 web portal](311-web-portal) — _implementing_
 * [Access Boston](Access-Boston) — _implementing_
 * [Drupal RFP review](https://www.boston.gov/news/bostongov-staying-date-drupal-8) — _review_
 * [Drupal 7 to Drupal 8 migration](https://github.com/CityOfBoston/boston.gov-d8/wiki) — _implementing_
@@ -65,6 +65,7 @@ _Projects that are currently live in production and owned by the Digital team bu
 * Dog licenses (cityofboston.gov)
 * [Workers' Comp](Workers'-Comp)
 * [Rentsmart](https://github.com/cityofboston/digital/wiki/rentsmart) ([Heroku](Heroku))
+* [311 crowdsourcing](https://github.com/CityOfBoston/311-description-crowdsource)
 
 ### Historical 
 _Projects that the Digital Team has had some involvement with in the past but are maintained by other teams or departments._
