@@ -8,3 +8,4 @@ This project replaces [this existing application](https://github.com/CityOfBosto
 
 ### Documents
 * [Project Documentation](https://docs.google.com/document/d/1DhqxKkWbrj4gcayWdp1iLs5CICpE6ZD0jZBFjoXjjPE/edit?usp=sharing)
+* [Backend Pipeline Documentation](https://github.com/CityOfBoston/analytics/wiki/cityscore)
