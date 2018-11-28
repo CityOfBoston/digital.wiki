@@ -52,4 +52,6 @@ SQL Server client for OSX.
 
 Open source IDE.
 
+In order to use VS Code for Drupal development, [use this guide](https://www.drupal.org/docs/develop/development-tools/configuring-visual-studio-code) as a starting point. The editor is highly configurable with many extensions available. You will likely want to customize it further based on your needs.
+
 #### Helpful extensions
