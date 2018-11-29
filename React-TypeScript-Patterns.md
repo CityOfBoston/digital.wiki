@@ -28,10 +28,10 @@ Prettier and ESLint provide static analysis as part of the build process. This g
 ## Common Patterns
 
 1. [Specifying defaultProps](#specifying-defaultprops)
+2. [Overriding TSC type errors](#overriding-type-errors)
 
 
 ### Specifying defaultProps
-
 Declare as a field on the component’s Class definition, and set its type as a Partial of the component’s Props interface.
 
 ```tsx
@@ -39,6 +39,17 @@ static defaultProps: Partial<Props> = {
     prop: 'value',
 };
 ```
+### Overriding Type Errors
+Remember: TypeScript errors are for **our** benefit as developers, so we should always take the time to resolve type errors as often as possible. Override only as a last resort!
+
+```tsx
+//@ts-ignore
+this.setState({ [event.target.name]: event.target.value }); // avoid
+
+this.setState({ [event.target.name]: event.target.value } as any); // preferred
+```
+
+
 
 ## Emotion
 
