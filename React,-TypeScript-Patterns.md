@@ -13,7 +13,7 @@ Prettier and ESLint provide static analysis as part of the build process. This g
 ## Basic Rules
 
 * Only one React component per file.
-* If you are using a pattern from this guide, it’s helpful to include a link back to it in a comment.
+* If you are using a pattern from this guide, it may be helpful to include a link back to it in a comment.
 
 ## Naming
 
