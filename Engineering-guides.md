@@ -15,7 +15,7 @@
 
 ### Code Patterns
 
-* [React / TypeScript](React-typescript-patterns)
+* [React / TypeScript](React,-typescript-patterns)
 * GraphQL
 * Hapi
 
