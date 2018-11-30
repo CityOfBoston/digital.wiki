@@ -1,6 +1,6 @@
 # React/TypeScript/JSX Pattern Library
 
-Prettier and ESLint provide static analysis as part of the build process. This guide is designed to provide answers to the age-old question _“how did we do that last time again?”_
+Prettier and ESLint provide static analysis as part of the build process. This guide is intended to provide answers to the age-old question _“how did we do that last time again?”_
 
 1. [Basic Rules](#basic-rules)
 2. [Naming](#naming)
