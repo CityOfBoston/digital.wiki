@@ -10,7 +10,7 @@ These pages document product and engineering information for projects the Digita
 
 Note that while this site’s pages are publicly available on the web, not all documentation links are visible outside of the boston.gov organization.
 
-**Priorities current as of 11/26/18.**
+**Priorities current as of 12/3/18.**
 
 ### Active Development
 _These projects are currently being worked on for either initial launch or continuous feature development._
@@ -23,7 +23,7 @@ _These projects are currently being worked on for either initial launch or conti
 * Budget FY20 — _implementing_
 * [CityScore update](CityScore) - _implementing_
 * [My Neighborhood look-up](https://github.com/CityOfBoston/digital/wiki/My-Neighborhood-look-up) — _on hold_
-* Onsolve/Emergency Sign Up Updates - _on hold_
+* Onsolve/Emergency Sign Up Updates - _reviewing_
 
 ### Supporting Development
 _These projects are being driven and developed by other departments with guidance and productionization support from the Digital team._
