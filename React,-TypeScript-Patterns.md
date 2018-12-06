@@ -17,13 +17,16 @@ Prettier and ESLint provide static analysis as part of the build process. This g
 ## Naming
 * File name should match the component name.
 * Use `.tsx` extension for React components.
+* Interface and type names should be in PascalCase.
 
 ## General syntax
 * Prefer `<></>` shorthand over `<React.Fragment></React.Fragment>`.
+* Avoid `var`; use `const` by default, or `let` when necessary.
 
 ## Common Patterns
 1. [Specifying defaultProps](#specifying-defaultprops)
-2. [Overriding TSC type errors](#overriding-type-errors)
+2. [Using Refs](#using-refs)
+3. [Overriding TSC type errors](#overriding-type-errors)
 
 
 ### Specifying defaultProps
@@ -34,6 +37,27 @@ static defaultProps: Partial<Props> = {
     prop: 'value',
 };
 ```
+
+### Using Refs
+See https://reactjs.org/docs/refs-and-the-dom.html for detailed information. When referencing a Ref in your code, don’t forget to point at the `current` attribute!
+
+```tsx
+export default class CustomInput extends React.Component {
+  private inputRef: any = React.createRef<HTMLInputElement>();
+  
+  private logValue = (): void => {
+    console.log(this.inputRef.current.value);
+  }
+
+  render() {
+    return (
+      <input type="text" ref={this.inputRef} />
+    );
+  }
+}
+```
+
+
 ### Overriding Type Errors
 Remember: TypeScript errors are for **our** benefit as developers, so we should always take the time to resolve type errors as often as possible. Override only as a last resort!
 
