@@ -33,8 +33,13 @@ Prettier and ESLint provide static analysis as part of the build process. This g
 Declare as a field on the component’s Class definition, and set its type as a Partial of the component’s Props interface.
 
 ```tsx
+interface Props {
+  isReady: boolean;
+  firstName?: string;
+}
+
 static defaultProps: Partial<Props> = {
-    prop: 'value',
+    isReady: false,
 };
 ```
 
