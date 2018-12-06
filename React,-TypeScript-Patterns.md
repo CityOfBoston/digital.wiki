@@ -39,7 +39,7 @@ interface Props {
 }
 
 static defaultProps: Partial<Props> = {
-    isReady: false,
+  isReady: false,
 };
 ```
 
