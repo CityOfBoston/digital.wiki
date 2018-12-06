@@ -44,7 +44,7 @@ static defaultProps: Partial<Props> = {
 ```
 
 ### Using Refs
-See https://reactjs.org/docs/refs-and-the-dom.html for detailed information. When referencing a Ref in your code, don’t forget to point at the `current` attribute!
+See https://reactjs.org/docs/refs-and-the-dom.html for detailed information. When referencing a Ref in your code, don’t forget that you need to use the `current` attribute to access the actual DOM element!
 
 ```tsx
 export default class CustomInput extends React.Component {
