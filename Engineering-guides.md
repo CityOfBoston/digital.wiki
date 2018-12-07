@@ -6,21 +6,21 @@
 * [Meetings](Meetings)
 
 
-## Best Practices
+## Standards & Best Practices
 
 * [General](Best-practices)
 * [Git & GitHub](Git-&-github)
 * [Deployments](Deployments)
 * [Hosting and monitoring](Hosting-&-monitoring)
 
-### Code Patterns
+### Code patterns
 
 * [React / TypeScript](React,-typescript-patterns)
 * GraphQL
 * Hapi
 
 
-## Reference
+## Internal reference
 
 * [@CityOfBoston internal modules](Internal-modules)
 * [Shared resource list](Shared-resource-list) 
@@ -35,7 +35,23 @@
 * Storybook - setup/use in an individual app
   
 
-## Resources
+## External learning resources
 
+### Drupal
+
+### TypeScript
+* [TypeScript Deep Dive](https://basarat.gitbooks.io/typescript/) - book
+* [TypeScript Playground](https://www.typescriptlang.org/play/) - see TS and its compiled JS side-by-side
+
+### React
+* [Official Tutorial](https://reactjs.org/tutorial/tutorial.html)
+* [Awesome React](https://github.com/enaqx/awesome-react) - curated list of React resources
+
+### Git
 * [Learning Git Branching Tutorial](https://learngitbranching.js.org/)
+
+### GraphQL
+* [How to GraphQL](https://www.howtographql.com/) - Recommended tutorial
+
+### Project management
 * [How Fabric Builds Fabric](https://www.youtube.com/watch?v=KIS4ySxWQgU)
