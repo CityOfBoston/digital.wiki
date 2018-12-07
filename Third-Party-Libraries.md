@@ -9,7 +9,7 @@
 | [Jest](https://jestjs.io) | JavaScript unit testing library |
 | [Lerna](https://lernajs.io/) | Monorepo management library |
 | [NextJS](https://nextjs.org/) | Provides server-side rendering for React |
-| [Prettier](https://prettier.io/) | Code style enforcement too |
+| [Prettier](https://prettier.io/) | Code style enforcement tool |
 | [React](https://reactjs.org) | Front end UI library |
 | [Rollup](https://rollupjs.org/) | A module bundler for JavaScript |
 | [Terraform](https://www.terraform.io/) | AWS infrastructure configuration/automation |
