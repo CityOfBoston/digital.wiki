@@ -23,13 +23,14 @@ _These projects are currently being worked on for either initial launch or conti
 * [Birth Certificates](Birth-Certificates) — _implementing_
 * Budget FY20 — _implementing_
 * [CityScore update](CityScore) - _implementing_
+* Recollect App - _blocked_
 * [My Neighborhood look-up](https://github.com/CityOfBoston/digital/wiki/My-Neighborhood-look-up) — _on hold_
 * Onsolve/Emergency Sign Up Updates - _reviewing_
+* [Forms online](Forms-Online) - _planning_
 
 ### Supporting Development
 _These projects are being driven and developed by other departments with guidance and productionization support from the Digital team._
 
-* [Forms online](Forms-Online)
 * [Freedom Trail Signage/Wayfinding Design](https://github.com/CityOfBoston/design-team-workflow/issues/675)
 * [Email newsletters](https://github.com/CityOfBoston/upaknee/projects)
 * Alexa Skill Development
