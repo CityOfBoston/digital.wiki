@@ -19,12 +19,12 @@ _These projects are currently being worked on for either initial launch or conti
 * [Access Boston](Access-Boston) — _blocked_
 * [Drupal RFP review](https://www.boston.gov/news/bostongov-staying-date-drupal-8) — _review_
 * [Drupal 7 to Drupal 8 migration](https://github.com/CityOfBoston/boston.gov-d8/wiki) — _implementing_
+* Fleet Accessibility Updates - _blocked_
 * [Birth Certificates](Birth-Certificates) — _implementing_
 * Budget FY20 — _implementing_
 * [CityScore update](CityScore) - _implementing_
 * [My Neighborhood look-up](https://github.com/CityOfBoston/digital/wiki/My-Neighborhood-look-up) — _on hold_
 * Onsolve/Emergency Sign Up Updates - _reviewing_
-* Fleet Accessibility Updates - _blocked_
 
 ### Supporting Development
 _These projects are being driven and developed by other departments with guidance and productionization support from the Digital team._
