@@ -17,13 +17,13 @@
 
 ## Pull Requests
 
+See our [code review](Code-Reviews) guidelines.
+
 * PRs should be merged by the assignee, who is typically the person who made the PR.
 * Assignee should delete the branch once it has been merged into `develop`.
 * Code reviews are required if more than one engineer has interest in the repo, regardless of the relative experience between the engineers.
 * Code reviews take priority over feature work, and must be responded to quickly.
 * Reviewer is responsible for approving changes detected by Percy.
-
-_A note on code reviewing:_ We are still establishing team norms around effective code reviews and when they’re necessary. Nevertheless, several of us have found [How to Do Code Reviews Like a Human Part 1](https://mtlynch.io/human-code-reviews-1/) and [How to Do Code Reviews Like a Human Part 2](https://mtlynch.io/human-code-reviews-2/) quite valuable.
 
 ### Projects
 
