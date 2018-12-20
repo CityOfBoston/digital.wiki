@@ -9,6 +9,7 @@
 ## Standards & Best Practices
 
 * [General](Best-practices)
+* [Code Reviews](Code-Reviews)
 * [Git & GitHub](Git-&-github)
 * [Deployments](Deployments)
 * [Hosting and monitoring](Hosting-&-monitoring)
