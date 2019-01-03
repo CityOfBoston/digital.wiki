@@ -62,7 +62,7 @@ _Projects that are currently live in production and owned by the Digital team bu
 * [CodeRED (emergency alerts / Alert Boston)](Emergency-Alerts-Sign-Up) API connection
 * [Election results](Election-results)
 * Wicked Free Wi-Fi landing pages
-* [Dog licenses](dog-license)
+* [Dog licenses](dog-licenses)
 * [Workers' Comp](Workers'-Comp)
 * [Rentsmart](https://github.com/cityofboston/digital/wiki/rentsmart) ([Heroku](Heroku))
 * [311 crowdsourcing](https://github.com/CityOfBoston/311-description-crowdsource)
