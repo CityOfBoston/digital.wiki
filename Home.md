@@ -17,7 +17,6 @@ _These projects are currently being worked on for either initial launch or conti
 
 * [311 web portal](311-web-portal) — _blocked_
 * [Access Boston](Access-Boston) — _blocked_
-* [Drupal RFP review](https://www.boston.gov/news/bostongov-staying-date-drupal-8) — _review_
 * [Drupal 7 to Drupal 8 migration](https://github.com/CityOfBoston/boston.gov-d8/wiki) — _implementing_
 * Fleet Accessibility Updates - _implementing_
 * [Birth Certificates](Birth-Certificates) — _implementing_
@@ -77,3 +76,4 @@ _Projects that the Digital Team has had some involvement with in the past but ar
 * [Debt Bash - August 6-10, 2018](https://github.com/orgs/CityOfBoston/projects/12)
 * [Debt Bash - November 29-December 2, 2018](https://github.com/orgs/CityOfBoston/projects/13)
 * [Dash Bash - January 7-11, 2019](https://github.com/orgs/CityOfBoston/projects/14)
+* [Drupal RFP review](https://www.boston.gov/news/bostongov-staying-date-drupal-8)
