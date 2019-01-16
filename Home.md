@@ -10,7 +10,7 @@ These pages document product and engineering information for projects the Digita
 
 Note that while this site’s pages are publicly available on the web, not all documentation links are visible outside of the boston.gov organization.
 
-**Priorities current as of 1/14/19.**
+**Priorities current as of 1/16/19.**
 
 ### Active Development
 _These projects are currently being worked on for either initial launch or continuous feature development._
@@ -57,7 +57,7 @@ _Projects that are currently live in production and owned by the Digital team bu
 * [Contact form](Contact-form)
 * [Amazon.boston.gov](https://Amazon.boston.gov)
 * [Climate Change Data](https://github.com/CityOfBoston/climatechangeisreal)
-* [Notice Signage](https://github.com/CityOfBoston/notice-signage) ([Heroku](Heroku))
+* [Notice Signage](notice-signage)
 * [CityScore API](CityScore-API) ([Heroku](Heroku))
 * [CodeRED (emergency alerts / Alert Boston)](Emergency-Alerts-Sign-Up) API connection
 * [Election results](Election-results)
@@ -77,3 +77,4 @@ _Projects that the Digital Team has had some involvement with in the past but ar
 * [Debt Bash - November 29-December 2, 2018](https://github.com/orgs/CityOfBoston/projects/13)
 * [Dash Bash - January 7-11, 2019](https://github.com/orgs/CityOfBoston/projects/14)
 * [Drupal RFP review](https://www.boston.gov/news/bostongov-staying-date-drupal-8)
+* [Notice Signage](https://github.com/CityOfBoston/notice-signage) ([Heroku](Heroku))
