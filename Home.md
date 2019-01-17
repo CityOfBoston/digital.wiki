@@ -25,6 +25,8 @@ _These projects are currently being worked on for either initial launch or conti
 * [My Neighborhood look-up](https://github.com/CityOfBoston/digital/wiki/My-Neighborhood-look-up) — _planning_
 * [Forms online](Forms-Online) - _planning_
 * UX RFP - _planning_
+* Testing out A/B testing software
+* Testing out bibblio
 
 ### Supporting Development
 _These projects are being driven and developed by other departments with guidance and productionization support from the Digital team._
