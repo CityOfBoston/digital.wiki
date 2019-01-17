@@ -8,6 +8,7 @@ The data for this is fetched client-side from a JSON API on Boston.gov.
  * Product Management: Reilly Zlab
  * Front-End Engineering: Fiona Hopkins
  * API Engineering: David Upton
+ * Design: Sebastian Ebarb
 
 
 ### History
