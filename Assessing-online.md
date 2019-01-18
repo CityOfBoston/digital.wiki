@@ -26,6 +26,7 @@ There's an old .NET app on the old WWW server that takes a constructs a liquidof
 
 
 ### Info about app
+* Data goes into the DMZ. Satyen and Fran work together to get this updated.
 
 
 ### Related assessing info (from Satyen)
