@@ -29,7 +29,7 @@ There's an old .NET app on the old WWW server that takes a constructs a liquidof
 ### Info about app [not gathered from Satyen, but from random sources]
 * Data goes into the DMZ. Satyen and Fran work together to get this updated.
 * Stayen updates the FY and the barcode start numbers [believe on the web app], as well as updates the Sample PDFs.  
-
+* There is some sort of export from Tyler/iNovah for payment data export. This is usually done in some coordination between Sundar/Georges/Collections. Potentially including: A daily export from Tyler/Inovah SQL to DMZ SQL containing real-estate tax payment history. Specifically, 1) historical billed tax amounts 2) payments, adjustments, other charges, and 3) current balance for each parcel. The legacy web application where the data is presented is here: https://www.cityofboston.gov/assessing/paymentinfo.asp?parcelid=0504203000&taxyear=prev/. There is an existing daily export from Tyler in general.
 
 ## Related assessing info (from Satyen)
 * From 2015: Assessing's public disclosure period starts tomorrow (11/13/15) and runs through the 24th.  Mass cities and towns do this every three years by state law, making a hard update to all property values.  The new values will be presented in boston.gov/assessing/search/.  If a constituent chooses, they can request assessing take a second look at a value by filling out boston.gov/assessing/revaluation. It's usually a quiet process. In 2012 there were 900 requests.
