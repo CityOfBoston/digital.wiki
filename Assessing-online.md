@@ -3,7 +3,7 @@
 
 * **Legacy Engineering:** Satyen Shah
 * **Assessing Contacts** Phillip (Phil) Cheetam, Francis (Fran) Gavin
-* Smart Team [vendor managed by Georges Hawat] updates the abatement and exemption forms that still live on LiquidOffice
+* SmartTeam [vendor managed by Georges Hawat] updates the abatement and exemption forms that still live on LiquidOffice
 
 ### Copy of code: https://github.com/CityOfBoston/legacy-assessing-online
 
