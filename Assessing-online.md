@@ -30,3 +30,5 @@ There's an old .NET app on the old WWW server that takes a constructs a liquidof
 
 ### Related assessing info (from Satyen)
 * From 2015: Assessing's public disclosure period starts tomorrow (11/13/15) and runs through the 24th.  Mass cities and towns do this every three years by state law, making a hard update to all property values.  The new values will be presented in boston.gov/assessing/search/.  If a constituent chooses, they can request assessing take a second look at a value by filling out boston.gov/assessing/revaluation. It's usually a quiet process. In 2012 there were 900 requests.
+
+### Info on Assessing Forms (research/tickets completed by Josh Gee): https://github.com/CityOfBoston/Forms/issues?q=is%3Aopen+is%3Aissue+label%3AAssessing
