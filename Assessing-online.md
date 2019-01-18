@@ -2,3 +2,31 @@
 ### Contacts
 
 * **Legacy Engineering:** Satyen Shah
+* **Assessing Contacts** Phillip (Phil) Cheetam, Francis (Fran) Gavin
+
+
+### Copy of code: https://github.com/CityOfBoston/legacy-assessing-online
+
+### The basic process:
+- on January 1, the Q3 tax bills are mailed out and Satyen updates assessing-search with new property values and tax amounts
+- constituents can apply for abatements in January, and for exemptions through March
+- assessing-search, on the individual parcel page, gives constituents a link to PDF abatement/exemption forms during the application period
+- the served PDF forms have some property info (parcel id, address, ownername, etc) prefilled on top
+- constituents fill, print, sign, and deliver their forms
+- links disappear from assessing-search after the deadlines pass
+
+Satyen's role is:
+
+- mid-december, Satyen gets an email from assessing about getting ready for Jan 1
+- assessing has a contractor who updates the PDF forms (the year is hardcoded on the top)
+- the contractor uploads the forms to liquidoffice
+- Satyen sends assessing a test link showing how it will look after January 1
+
+There's an old .NET app on the old WWW server that takes a constructs a liquidoffice URL containing the parcel attributes, and redirects the visitor to it.  I double check it works - don't have to modify anything.
+
+
+### Info about app
+
+
+### Related assessing info (from Satyen)
+* From 2015: Assessing's public disclosure period starts tomorrow (11/13/15) and runs through the 24th.  Mass cities and towns do this every three years by state law, making a hard update to all property values.  The new values will be presented in boston.gov/assessing/search/.  If a constituent chooses, they can request assessing take a second look at a value by filling out boston.gov/assessing/revaluation. It's usually a quiet process. In 2012 there were 900 requests.
