@@ -37,4 +37,10 @@ There's an old .NET app on the old WWW server that takes a constructs a liquidof
 ## Info on Assessing Forms (research/tickets completed by Josh Gee): https://github.com/CityOfBoston/Forms/issues?q=is%3Aopen+is%3Aissue+label%3AAssessing
 
 ## Info on Assessing Contact Form
-* The [assessing contact form](https://www.cityofboston.gov/assessing/contactform.asp) has not been moved into boston.gov because we could not match workflow that Assessing needed to date. It inserts a record into assessing's SQL containing details, and sends an email to assessing@cityofboston.gov saying that a new request was submitted.  TRAC then has some application they use to view the SQL records.
+* The [assessing contact form](https://www.cityofboston.gov/assessing/contactform.asp) has not been moved into boston.gov because we could not match workflow that Assessing needed to date. It inserts a record into assessing's SQL containing details, and sends an email to assessing@cityofboston.gov saying that a new request was submitted. TRAC then has some application they use to view the SQL records.
+
+The historical reasons behind the dedicated assessing contact page was:
+1) force constituents to enter structured responses, include a parcelid, etc
+2) TRAC had/has a ticket-like process for constituent requests
+
+Phil spoke with Christine Silva and the correspondence database, as it is known here, not only tracks request and response times, but also provides the reporting on that information which is required for our BAR metrics. 
