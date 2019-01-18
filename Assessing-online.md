@@ -1,13 +1,14 @@
 
-### Contacts
+## Contacts
 
 * **Legacy Engineering:** Satyen Shah
 * **Assessing Contacts** Phillip (Phil) Cheetam, Francis (Fran) Gavin
 * SmartTeam [vendor managed by Georges Hawat] updates the abatement and exemption forms that still live on LiquidOffice. Note: long form is for commercial properties; short form is for residential properties
 
-### Copy of code: https://github.com/CityOfBoston/legacy-assessing-online
+## Copy of code: https://github.com/CityOfBoston/legacy-assessing-online
+Fin pulled this into this repo so we'd have a back up of the code somewhere.
 
-### The basic process:
+## The basic process [as defined by Satyen]:
 - on January 1, the Q3 tax bills are mailed out and Satyen updates assessing-search with new property values and tax amounts
 - constituents can apply for abatements in January, and for exemptions through March
 - assessing-search, on the individual parcel page, gives constituents a link to PDF abatement/exemption forms during the application period
@@ -25,11 +26,15 @@ Satyen's role is:
 There's an old .NET app on the old WWW server that takes a constructs a liquidoffice URL containing the parcel attributes, and redirects the visitor to it.  I double check it works - don't have to modify anything.
 
 
-### Info about app
+### Info about app [not gathered from Satyen, but from random sources]
 * Data goes into the DMZ. Satyen and Fran work together to get this updated.
+* Stayen updates the FY and the barcode start numbers [believe on the web app], as well as updates the Sample PDFs.  
 
 
-### Related assessing info (from Satyen)
+## Related assessing info (from Satyen)
 * From 2015: Assessing's public disclosure period starts tomorrow (11/13/15) and runs through the 24th.  Mass cities and towns do this every three years by state law, making a hard update to all property values.  The new values will be presented in boston.gov/assessing/search/.  If a constituent chooses, they can request assessing take a second look at a value by filling out boston.gov/assessing/revaluation. It's usually a quiet process. In 2012 there were 900 requests.
 
-### Info on Assessing Forms (research/tickets completed by Josh Gee): https://github.com/CityOfBoston/Forms/issues?q=is%3Aopen+is%3Aissue+label%3AAssessing
+## Info on Assessing Forms (research/tickets completed by Josh Gee): https://github.com/CityOfBoston/Forms/issues?q=is%3Aopen+is%3Aissue+label%3AAssessing
+
+## Info on Assessing Contact Form
+* The [assessing contact form](https://www.cityofboston.gov/assessing/contactform.asp) has not been moved into boston.gov because we could not match workflow that Assessing needed to date. It inserts a record into assessing's SQL containing details, and sends an email to assessing@cityofboston.gov saying that a new request was submitted.  TRAC then has some application they use to view the SQL records.
