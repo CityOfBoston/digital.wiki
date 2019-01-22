@@ -21,7 +21,7 @@ _These projects are currently being worked on for either initial launch or conti
 * Fleet Accessibility Updates - _implementing_
 * [Birth Certificates](Birth-Certificates) — _implementing_
 * Budget FY20 — _implementing_
-* [CityScore update](CityScore) - _implementing_
+* [CityScore update](CityScore) - _blocked_
 * [My Neighborhood look-up](https://github.com/CityOfBoston/digital/wiki/My-Neighborhood-look-up) — _planning_
 * [Forms online](Forms-Online) - _planning_
 * UX RFP - _planning_
