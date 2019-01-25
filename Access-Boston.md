@@ -7,6 +7,7 @@ Portal for SSO apps and registration / password workflows for new IAM system.
 ## Documentation
 
  * [Access Boston GitHub project](https://github.com/orgs/CityOfBoston/projects/11)
+ * [Portal content](https://docs.google.com/spreadsheets/d/1OiH2HBLE55X8MzGaB7H9VC_a2WpQQcjV4-eyNpJGTPY/edit?)
  * [IdentityIQ workflow examples](https://drive.google.com/file/d/0B2nwidq4cybTSW9VUU9qVWVSbV9hYzZnWWFQMmFTWmNVRzU4/view)
  * [PingID sample code](https://github.com/pingidentity/pingid-node-samples)
 
