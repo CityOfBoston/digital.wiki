@@ -5,8 +5,13 @@ The Department of Innovation and Technology’s (DoIT) Digital Team is bringing 
 #### Contacts
 - Product Management: Rachel Braun
 - Engineering: Fin Hopkins, Jessica Marcus
+- Design: Caroline Stjarnborg
 - Database/Fulfillment: Rich Oliver, Scott Blackwell
 - Subject Matter Expert: Patty McMahon (City Registrar)
+
+### Links
+
+- [Design mockups](https://xd.adobe.com/view/54f75b0a-cc9f-4ff1-5b6c-5247020b7514-22c6/)
 
 ### What We're Working On Now
 The birth certificates application is currently in development.
