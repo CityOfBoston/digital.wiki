@@ -19,6 +19,7 @@
 * [React / TypeScript](React,-typescript-patterns)
 * GraphQL
 * Hapi
+* [Drupal 8: Dependnecy Injection](https://github.com/CityOfBoston/digital/wiki/Dependency-Injection-(DI)-Patterns-in-D8)
 
 
 ## Internal reference
