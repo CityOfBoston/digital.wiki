@@ -36,15 +36,20 @@ _These projects are being driven and developed by other departments with guidanc
 * Alexa Skill Development
 * [Email newsletters](https://github.com/CityOfBoston/upaknee/projects)
 * [Freedom Trail Signage/Wayfinding Design](https://github.com/CityOfBoston/design-team-workflow/issues/675)
+* Managed services team (cloud planning)
 
 ### Prioritized Backlog
 _Projects that will be worked on next. The two focus areas are to reimplement [cityofboston.gov](cityofboston.gov)’s legacy apps and to consolidate Heroku apps on AWS._
 
-* [Fleet iterations](Fleet)
-* Managed services team (cloud planning)
+* Marriage Certificates
 * [Assessing Online](Assessing-Online) (cityofboston.gov)
-* [No-Tow](No-Tow)
-* Deleting shadowed webcob content
+* External sharing of performance management
+* Permit Finder
+* Rentsmart
+* [Fleet iterations](Fleet)
+* [No-Tow](No-Tow) / Street Occupancy
+* Marriage Intention
+* Elections Results (Unofficial)
 * Boston ID — _planning_
 * Digital video / asset management
 
