@@ -23,6 +23,7 @@ _These projects are currently being worked on for either initial launch or conti
 * [CityScore update](CityScore) - _blocked_
 * [My Neighborhood look-up](https://github.com/CityOfBoston/digital/wiki/My-Neighborhood-look-up) — _planning_
 * [Forms online](Forms-Online) - _planning_
+* Public Records Management and Tracking RFP - _implementing_
 * UX RFP - _planning_
 * Site optimization planning - _planning_
      * Testing out A/B testing software
