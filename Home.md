@@ -19,6 +19,7 @@ _These projects are currently being worked on for either initial launch or conti
 * [Access Boston](Access-Boston) — _implementing_
 * [Drupal 7 to Drupal 8 migration](https://github.com/CityOfBoston/boston.gov-d8/wiki) — _implementing_
 * [Birth Certificates](Birth-Certificates) — _implementing_
+* Rethinking Documentation - _planning_
 * Budget FY20 — _implementing_
 * [CityScore update](CityScore) - _blocked_
 * [My Neighborhood look-up](https://github.com/CityOfBoston/digital/wiki/My-Neighborhood-look-up) — _planning_
