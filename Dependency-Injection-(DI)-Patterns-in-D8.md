@@ -9,8 +9,8 @@ The main thing to keep in mind is that any time you are writing a class in Drupa
 Controllers (extending `ControllerBase`), blocks (extending `BlockBase`) and forms (extending `FormBase`) have special access to the SC. They can access it directly via their `create()` method. The example below gets access to the `database` and `request_stack` services, and then passes those into the `__construct()` method so that they can be used later on in the class. These services could also be accessed statically, `\Drupal::database()`, `\Drupal::service('database'), `\Drupal::request()`, `\Drupal::service('request_stack')`, but since we're writing a class that's not the correct approach.
 
 ```php
-protected $db;
-protected $requestStack;
+  protected $db;
+  protected $requestStack;
 
   /**
    * {@inheritdoc}
@@ -46,8 +46,8 @@ arguments: ['@database', '@request_stack']
 This instructs Drupal to reach into the SC and pass the `database` and `request_stack` services into your class. This replaces the `create()` method in the example above. You can then add your services to your constructor like this:
 
 ```php
-protected $db;
-protected $requestStack;
+  protected $db;
+  protected $requestStack;
 
   /**
    * {@inheritdoc}
