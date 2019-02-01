@@ -10,7 +10,7 @@ These pages document product and engineering information for projects the Digita
 
 Note that while this site’s pages are publicly available on the web, not all documentation links are visible outside of the boston.gov organization.
 
-**Priorities current as of 1/28/19.**
+**Priorities current as of 2/1/19.**
 
 ### Active Development
 _These projects are currently being worked on for either initial launch or continuous feature development._
@@ -30,6 +30,8 @@ _These projects are currently being worked on for either initial launch or conti
 * Site optimization planning - _planning_
      * Testing out A/B testing software
      * Testing out bibblio
+* Emergency Alert Data Feed - _exploring_
+* Windows 10 Working Group - _implementing_
 
 ### Supporting Development
 _These projects are being driven and developed by other departments with guidance and productionization support from the Digital team._
