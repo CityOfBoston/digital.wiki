@@ -1,20 +1,19 @@
 New frontend to replace 311.boston.gov when the new Salesforce-based backend rolls out.
 
 ### Links
-* **Dev:** https://311-dev.digital-staging.boston.gov/
+* **Dev:** https://311.digital-staging.boston.gov/
 * **UAT:**: https://311-uat.digital-staging.boston.gov/
-* **Staging:** https://311.digital-staging.boston.gov/
-* **Crowdsourcing App:** https://bos311-crowdsource.herokuapp.com/
 * **GitHub:**
-  * App: [CityOfBoston/311](https://github.com/CityOfBoston/311)
-  * Indexer: [CityOfBoston/311-indexer](https://github.com/CityOfBoston/311-indexer)
+  * App: [CityOfBoston/digital](https://github.com/CityOfBoston/digital/tree/develop/services-js/311)
+  * Indexer: [CityOfBoston/digital](https://github.com/CityOfBoston/digital/tree/develop/services-js/311-indexer)
   * Mayors24 redirector: [CityOfBoston/mayors24-redirector](https://github.com/CityOfBoston/mayors24-redirector)
   * Crowdsourcing app: [CityOfBoston/311-description-crowdsource](https://github.com/CityOfBoston/311-description-crowdsource)
 * **Designs:** https://drive.google.com/file/d/17w1I-RSg67PH9fjA_6HWnI9roMCztQyl/view?usp=sharing 
 
 ### Contacts
 * **Product:** Reilly Zlab
-* **Engineering:** Fin Hopkins
+* **Engineering:** Fiona Hopkins
+* **Prediction Endpoint:** Albert Lee, Maria Borisova
 
 ### Documentation
 * [Digital team cutover plan](https://docs.google.com/document/d/1WpRvUBoF-Qg70DWT7PE8ZEURepQDKyj9tc_kE9RLYaQ/edit?disco=AAAABRCW61A&ts=5a1f1812)
