@@ -2,7 +2,7 @@ New frontend to replace 311.boston.gov when the new Salesforce-based backend rol
 
 ### Links
 * **Dev:** https://311.digital-staging.boston.gov/
-* **UAT:**: https://311-uat.digital-staging.boston.gov/
+* **UAT:** https://311-uat.digital-staging.boston.gov/
 * **GitHub:**
   * App: [CityOfBoston/digital](https://github.com/CityOfBoston/digital/tree/develop/services-js/311)
   * Indexer: [CityOfBoston/digital](https://github.com/CityOfBoston/digital/tree/develop/services-js/311-indexer)
