@@ -10,7 +10,7 @@ These pages document product and engineering information for projects the Digita
 
 Note that while this site’s pages are publicly available on the web, not all documentation links are visible outside of the boston.gov organization.
 
-**Priorities current as of 2/4/19.**
+**Priorities current as of 2/5/19.**
 
 ### Active Development
 _These projects are currently being worked on for either initial launch or continuous feature development._
@@ -47,7 +47,7 @@ _Projects that will be worked on next. The two focus areas are to reimplement [c
 * Marriage Certificates
 * [Assessing Online](Assessing-Online) (cityofboston.gov)
 * External sharing of performance management
-* Permit Finder
+* [Permit Finder](Permit-Finder)
 * Rentsmart
 * [Fleet iterations](Fleet)
 * [No-Tow](No-Tow) / Street Occupancy
