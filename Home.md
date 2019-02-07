@@ -27,8 +27,8 @@ _These projects are currently being worked on for either initial launch or conti
 * [Forms online](Forms-Online) - _planning_
 * Public Records Management and Tracking RFP - _implementing_
 * UX RFP - _planning_
-* [Site optimization planning](Site-Optimization-Planning) - _planning_
-     * Testing out A/B testing software
+* Site optimization planning - _planning_
+     * [Testing out A/B testing software](https://boston-gov-bibblio.digital-staging.boston.gov/affordable-housing-boston)
      * Testing out bibblio
 * Emergency Alert Data Feed - _exploring_
 * Windows 10 Working Group - _implementing_
