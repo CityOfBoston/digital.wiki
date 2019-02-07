@@ -10,7 +10,7 @@ These pages document product and engineering information for projects the Digita
 
 Note that while this site’s pages are publicly available on the web, not all documentation links are visible outside of the boston.gov organization.
 
-**Priorities current as of 2/5/19.**
+**Priorities current as of 2/7/19.**
 
 ### Active Development
 _These projects are currently being worked on for either initial launch or continuous feature development._
@@ -27,7 +27,7 @@ _These projects are currently being worked on for either initial launch or conti
 * [Forms online](Forms-Online) - _planning_
 * Public Records Management and Tracking RFP - _implementing_
 * UX RFP - _planning_
-* Site optimization planning - _planning_
+* [Site optimization planning](Site-Optimization-Planning) - _planning_
      * Testing out A/B testing software
      * Testing out bibblio
 * Emergency Alert Data Feed - _exploring_
