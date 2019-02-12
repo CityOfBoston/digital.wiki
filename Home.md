@@ -10,16 +10,15 @@ These pages document product and engineering information for projects the Digita
 
 Note that while this site’s pages are publicly available on the web, not all documentation links are visible outside of the boston.gov organization.
 
-**Priorities current as of 2/7/19.**
+**Priorities current as of 2/12/19.**
 
-### Active Development
+### Active Projects
 _These projects are currently being worked on for either initial launch or continuous feature development._
 
 * [311 web portal](311-web-portal) — _blocked_
 * [Access Boston](Access-Boston) — _implementing_
-* [Drupal 7 to Drupal 8 migration](https://github.com/CityOfBoston/boston.gov-d8/wiki) — _implementing_
+* [Drupal 7 to Drupal 8 migration](https://github.com/CityOfBoston/boston.gov-d8) — _implementing_
 * [Birth Certificates](Birth-Certificates) — _implementing_
-* Fleet Accessibility Updates - _implementing/inventory_
 * Rethinking Documentation - _planning_
 * Budget FY20 — _implementing_
 * [CityScore update](CityScore) - _blocked_
@@ -90,3 +89,4 @@ _Projects that the Digital Team has had some involvement with in the past but ar
 * [Dash Bash - January 7-11, 2019](https://github.com/orgs/CityOfBoston/projects/14)
 * [Drupal RFP review](https://www.boston.gov/news/bostongov-staying-date-drupal-8)
 * [Notice Signage](https://github.com/CityOfBoston/notice-signage) ([Heroku](Heroku))
+* Fleet Accessibility Updates - _implementing/inventory_
