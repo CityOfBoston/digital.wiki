@@ -16,16 +16,16 @@ Note that while this site’s pages are publicly available on the web, not all d
 _These projects are currently being worked on for either initial launch or continuous feature development._
 
 * [311 web portal](311-web-portal) — _blocked_
-* [Access Boston](Access-Boston) — _implementing_
+* [Access Boston](Access-Boston) — _blocked_
 * [Drupal 7 to Drupal 8 migration](https://github.com/CityOfBoston/boston.gov-d8) — _implementing_
 * [Birth Certificates](Birth-Certificates) — _implementing_
 * Rethinking Documentation - _planning_
 * Budget FY20 — _implementing_
 * [CityScore update](CityScore) - _blocked_
 * [My Neighborhood look-up](https://github.com/CityOfBoston/digital/wiki/My-Neighborhood-look-up) — _planning_
-* [Forms online](Forms-Online) - _planning_
+* [Forms online](Forms-Online) - _blocked_
 * Public Records Management and Tracking RFP - _implementing_
-* UX RFP - _planning_
+* UX RFP - _blocked_
 * Site optimization planning - _planning_
      * [Testing out A/B testing software](https://boston-gov-bibblio.digital-staging.boston.gov/affordable-housing-boston)
      * Testing out bibblio
