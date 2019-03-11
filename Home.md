@@ -10,7 +10,7 @@ These pages document product and engineering information for projects the Digita
 
 Note that while this site’s pages are publicly available on the web, not all documentation links are visible outside of the boston.gov organization.
 
-**Priorities current as of 3/5/19.**
+**Priorities current as of 3/11/19.**
 
 ### Active Projects
 _These projects are currently being worked on for either initial launch or continuous feature development._
@@ -89,4 +89,4 @@ _Projects that the Digital Team has had some involvement with in the past but ar
 * [Drupal RFP review](https://www.boston.gov/news/bostongov-staying-date-drupal-8)
 * [Notice Signage](https://github.com/CityOfBoston/notice-signage) ([Heroku](Heroku))
 * Fleet Accessibility Updates - _implementing/inventory_
-* Bash Week](https://github.com/orgs/CityOfBoston/projects/15).
+* [Debt Bash Week - March 4-8, 2019](https://github.com/orgs/CityOfBoston/projects/15)
