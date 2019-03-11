@@ -12,8 +12,6 @@ Note that while this site’s pages are publicly available on the web, not all d
 
 **Priorities current as of 3/5/19.**
 
-All active projects are paused for our team to participate in [Bash Week](https://github.com/orgs/CityOfBoston/projects/15).
-
 ### Active Projects
 _These projects are currently being worked on for either initial launch or continuous feature development._
 
@@ -91,3 +89,4 @@ _Projects that the Digital Team has had some involvement with in the past but ar
 * [Drupal RFP review](https://www.boston.gov/news/bostongov-staying-date-drupal-8)
 * [Notice Signage](https://github.com/CityOfBoston/notice-signage) ([Heroku](Heroku))
 * Fleet Accessibility Updates - _implementing/inventory_
+* Bash Week](https://github.com/orgs/CityOfBoston/projects/15).
