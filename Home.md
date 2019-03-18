@@ -21,7 +21,7 @@ _These projects are currently being worked on for either initial launch or conti
 * [Birth Certificates](Birth-Certificates) — _shipped_
 * Rethinking Documentation - _planning_
 * Budget FY20 — _implementing_
-* [CityScore update](CityScore) - _blocked_
+* [CityScore update](CityScore) - _implementing_
 * [My Neighborhood look-up](https://github.com/CityOfBoston/digital/wiki/My-Neighborhood-look-up) — _planning_
 * [Forms online](Forms-Online) - _blocked_
 * Public Records Management and Tracking RFP - _implementing_
