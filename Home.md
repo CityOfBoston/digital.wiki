@@ -35,7 +35,7 @@ _These projects are currently being worked on for either initial launch or conti
 _These projects are being driven and developed by other departments with guidance and productionization support from the Digital team._
 
 * Alexa Skill Development
-* [Email newsletters](https://github.com/CityOfBoston/upaknee/projects)
+* [Email newsletters-subscription center](https://github.com/CityOfBoston/upaknee/projects)
 * [Freedom Trail Signage/Wayfinding Design](https://github.com/CityOfBoston/design-team-workflow/issues/675)
 * Managed services team (cloud planning)
 
