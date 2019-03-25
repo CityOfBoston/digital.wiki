@@ -22,7 +22,6 @@ _These projects are currently being worked on for either initial launch or conti
 * [Drupal 7 to Drupal 8 migration](https://github.com/CityOfBoston/boston.gov-d8) — _implementing_
 * [Birth Certificates](Birth-Certificates) — _shipped_
 * Rethinking Documentation - _implementing_
-* [My Neighborhood look-up](https://github.com/CityOfBoston/digital/wiki/My-Neighborhood-look-up) — _planning_
 * [Forms online](Forms-Online) - _blocked_
 * Public Records Management and Tracking RFP - _implementing_
 * UX RFP - _blocked_
@@ -30,6 +29,7 @@ _These projects are currently being worked on for either initial launch or conti
      * [Testing out A/B testing software](https://boston-gov-bibblio.digital-staging.boston.gov/affordable-housing-boston)
      * Testing out bibblio
 * Windows 10 Working Group - _implementing_
+* [My Neighborhood look-up](https://github.com/CityOfBoston/digital/wiki/My-Neighborhood-look-up) — _planning_
 
 ### Supporting Development
 _These projects are being driven and developed by other departments with guidance and productionization support from the Digital team._
