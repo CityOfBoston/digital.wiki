@@ -16,7 +16,7 @@ Note that while this site’s pages are publicly available on the web, not all d
 _These projects are currently being worked on for either initial launch or continuous feature development._
 
 * [Access Boston](Access-Boston) — _implementing_
-* [311 web portal](311-web-portal) — _blocked_
+* [311 web portal](311-web-portal) — _implementing_
 * [Drupal 7 to Drupal 8 migration](https://github.com/CityOfBoston/boston.gov-d8) — _implementing_
 * [Birth Certificates](Birth-Certificates) — _shipped_
 * Rethinking Documentation - _planning_
