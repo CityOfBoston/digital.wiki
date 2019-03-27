@@ -23,7 +23,7 @@ _These projects are currently being worked on for either initial launch or conti
 * [Birth Certificates](Birth-Certificates) — _shipped_
 * Rethinking Documentation - _implementing_
 * Site optimization planning - _implementing_
-     * [Testing out A/B testing software](https://boston-gov-bibblio.digital-staging.boston.gov/affordable-housing-boston)
+     * Testing out A/B testing software
      * Testing out bibblio
 * [Forms online](Forms-Online) - _blocked_
 * Public Records Management and Tracking RFP - _implementing_
