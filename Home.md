@@ -21,7 +21,7 @@ _These projects are currently being worked on for either initial launch or conti
 * [311 web portal](311-web-portal) — _implementing_
 * [Drupal 7 to Drupal 8 migration](https://github.com/CityOfBoston/boston.gov-d8) — _implementing_
 * [Birth Certificates](Birth-Certificates) — _shipped_
-* Rethinking Documentation - _implementing_
+* Documentation migration - _implementing_
 * Site optimization planning - _implementing_
      * Testing out A/B testing software
      * Testing out bibblio
