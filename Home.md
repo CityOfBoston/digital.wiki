@@ -16,7 +16,6 @@ Note that while this site’s pages are publicly available on the web, not all d
 _These projects are currently being worked on for either initial launch or continuous feature development._
 
 * [Access Boston](Access-Boston) — _shipped_
-* [CityScore update](CityScore) - _shipped_
 * Budget FY20 — _implementing_
 * [311 web portal](311-web-portal) — _implementing_
 * [Drupal 7 to Drupal 8 migration](https://github.com/CityOfBoston/boston.gov-d8) — _implementing_
@@ -57,6 +56,7 @@ _Projects that will be worked on next. The two focus areas are to reimplement [c
 ### Maintenance Mode
 _Projects that are currently live in production and owned by the Digital team but are not seeing active feature development._
 
+* [CityScore update](CityScore)
 * [Boards and Commissions](https://github.com/CityOfBoston/digital/wiki/Boards-and-Commissions) (cityofboston.gov)
 * Maps on Boston.gov
 * Vision Zero
