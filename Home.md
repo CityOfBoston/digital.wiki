@@ -21,7 +21,7 @@ _These projects are currently being worked on for either initial launch or conti
 * Budget FY20 — _shipped_
 * [Birth Certificates](Birth-Certificates) — _shipped_
 * Documentation migration - _implementing_
-* Site optimization planning - _implementing_
+* Site optimization planning - _observing_
      * Testing out A/B testing software
      * Testing out bibblio
 * [Forms online](Forms-Online) - _blocked_
