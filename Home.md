@@ -51,7 +51,6 @@ _Projects that will be worked on next. The two focus areas are to reimplement [c
 * [Fleet iterations](Fleet)
 * [No-Tow](No-Tow) / Street Occupancy
 * [Marriage Intention](https://applications.cityhall.boston.cob:3443/Start/)
-* Elections Results (Unofficial)
 * Boston ID
 * Digital video / asset management
 
