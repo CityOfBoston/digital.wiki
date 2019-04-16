@@ -65,12 +65,11 @@ _Projects that are currently live in production and owned by the Digital team bu
 * [Boston.gov / The Hub](Boston.gov) (new features to this are tracked as their own projects)
 * [Fleet pattern library](Fleet)
 * [Death certificates](Death-certificates)
-* [FY19 Budget Site](Budget)
 * [Contact form](Contact-form)
 * [Amazon.boston.gov](https://Amazon.boston.gov)
 * [Climate Change Data](https://github.com/CityOfBoston/climatechangeisreal)
 * [Notice Signage](Notice-Signage)
-* [CityScore API](CityScore-API) ([Heroku](Heroku))
+* [CityScore API](CityScore-API)
 * [CodeRED (emergency alerts / Alert Boston)](Emergency-Alerts-Sign-Up) API connection
 * [Election results](Election-results)
 * Wicked Free Wi-Fi landing pages
