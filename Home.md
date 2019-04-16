@@ -52,7 +52,7 @@ _Projects that will be worked on next. The two focus areas are to reimplement [c
 * [No-Tow](No-Tow) / Street Occupancy
 * [Marriage Intention](https://applications.cityhall.boston.cob:3443/Start/)
 * Elections Results (Unofficial)
-* Boston ID — _planning_
+* Boston ID
 * Digital video / asset management
 
 ### Maintenance Mode
