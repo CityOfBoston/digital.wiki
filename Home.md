@@ -10,7 +10,7 @@ These pages document product and engineering information for projects the Digita
 
 Note that while this site’s pages are publicly available on the web, not all documentation links are visible outside of the boston.gov organization.
 
-**Priorities current as of 4/8/19.**
+**Priorities current as of 4/16/19.**
 
 ### Active Projects
 _These projects are currently being worked on for either initial launch or continuous feature development._
@@ -34,6 +34,8 @@ _These projects are currently being worked on for either initial launch or conti
 _These projects are being driven and developed by other departments with guidance and productionization support from the Digital team._
 
 * Alexa Skill Development
+* General Assembly environment project
+* General Assembly returning citizens project
 * [Email newsletters-subscription center](https://github.com/CityOfBoston/upaknee/projects)
 * [Freedom Trail Signage/Wayfinding Design](https://github.com/CityOfBoston/design-team-workflow/issues/675)
 * Managed services team (cloud planning)
