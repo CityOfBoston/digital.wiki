@@ -38,7 +38,6 @@ _These projects are being driven and developed by other departments with guidanc
 * General Assembly environment project
 * General Assembly returning citizens project
 * [Email newsletters-subscription center](https://github.com/CityOfBoston/upaknee/projects)
-* [Freedom Trail Signage/Wayfinding Design](https://github.com/CityOfBoston/design-team-workflow/issues/675)
 * Managed services team (cloud planning)
 
 ### Prioritized Backlog
@@ -59,6 +58,7 @@ _Projects that will be worked on next. The two focus areas are to reimplement [c
 ### Maintenance Mode
 _Projects that are currently live in production and owned by the Digital team but are not seeing active feature development._
 
+* [Freedom Trail Signage/Wayfinding Design](https://github.com/CityOfBoston/design-team-workflow/issues/675)
 * [CityScore update](CityScore)
 * [Boards and Commissions](https://github.com/CityOfBoston/digital/wiki/Boards-and-Commissions) (cityofboston.gov)
 * Maps on Boston.gov
