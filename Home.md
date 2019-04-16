@@ -24,6 +24,7 @@ _These projects are currently being worked on for either initial launch or conti
 * Site optimization planning - _observing_
      * Testing out A/B testing software
      * Testing out bibblio
+* CloudFormation to Terraform migration — _implementing_
 * [Forms online](Forms-Online) - _blocked_
 * Public Records Management and Tracking RFP - _implementing_
 * UX RFP - _blocked_
