@@ -18,6 +18,7 @@ _These projects are currently being worked on for either initial launch or conti
 * [311 web portal](311-web-portal) — _blocked_
 * [Drupal 7 to Drupal 8 migration](https://github.com/CityOfBoston/boston.gov-d8) — _implementing_
 * [Birth Certificates](Birth-Certificates) — _shipped_
+* [My Neighborhood look-up](https://github.com/CityOfBoston/digital/wiki/My-Neighborhood-look-up) — _planning_
 * Documentation migration - _implementing_
 * Site optimization planning - _observing_
      * Testing out A/B testing software
@@ -26,7 +27,6 @@ _These projects are currently being worked on for either initial launch or conti
 * Public Records Management and Tracking RFP - _implementing_
 * UX RFP - _blocked_
 * Windows 10 Working Group - _implementing_
-* [My Neighborhood look-up](https://github.com/CityOfBoston/digital/wiki/My-Neighborhood-look-up) — _planning_
 
 ### Supporting Development
 _These projects are being driven and developed by other departments with guidance and productionization support from the Digital team._
@@ -34,6 +34,7 @@ _These projects are being driven and developed by other departments with guidanc
 * [Alexa Skill Development](https://github.com/codeforboston/voiceapp311)
 * General Assembly environment project
 * General Assembly returning citizens project
+* COBUCS RFP - _implementing_
 * [Forms online](Forms-Online) - _blocked_
 * [Email newsletters-subscription center](https://github.com/CityOfBoston/upaknee/projects)
 * Managed services team (cloud planning)
