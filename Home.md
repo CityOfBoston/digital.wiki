@@ -23,7 +23,6 @@ _These projects are currently being worked on for either initial launch or conti
      * Testing out A/B testing software
      * Testing out bibblio
 * CloudFormation to Terraform migration — _implementing_
-* [Forms online](Forms-Online) - _blocked_
 * Public Records Management and Tracking RFP - _implementing_
 * UX RFP - _blocked_
 * Windows 10 Working Group - _implementing_
@@ -35,6 +34,7 @@ _These projects are being driven and developed by other departments with guidanc
 * [Alexa Skill Development](https://github.com/codeforboston/voiceapp311)
 * General Assembly environment project
 * General Assembly returning citizens project
+* [Forms online](Forms-Online) - _blocked_
 * [Email newsletters-subscription center](https://github.com/CityOfBoston/upaknee/projects)
 * Managed services team (cloud planning)
 
