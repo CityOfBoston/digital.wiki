@@ -17,8 +17,6 @@ _These projects are currently being worked on for either initial launch or conti
 
 * [311 web portal](311-web-portal) — _blocked_
 * [Drupal 7 to Drupal 8 migration](https://github.com/CityOfBoston/boston.gov-d8) — _implementing_
-* [Access Boston](Access-Boston) — _shipped_
-* Budget FY20 — _shipped_
 * [Birth Certificates](Birth-Certificates) — _shipped_
 * Documentation migration - _implementing_
 * Site optimization planning - _observing_
@@ -57,6 +55,8 @@ _Projects that will be worked on next. The two focus areas are to reimplement [c
 ### Maintenance Mode
 _Projects that are currently live in production and owned by the Digital team but are not seeing active feature development._
 
+* [Access Boston](Access-Boston) 
+* [Budget FY20](boston.gov/budget)
 * [Freedom Trail Signage/Wayfinding Design](https://github.com/CityOfBoston/design-team-workflow/issues/675)
 * [CityScore update](CityScore)
 * [Boards and Commissions](https://github.com/CityOfBoston/digital/wiki/Boards-and-Commissions) (cityofboston.gov)
