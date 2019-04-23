@@ -36,8 +36,6 @@ _These projects are being driven and developed by other departments with guidanc
 * General Assembly returning citizens project
 * COBUCS RFP - _implementing_
 * [Forms online](Forms-Online) - _blocked_
-* [Email newsletters-subscription center](https://github.com/CityOfBoston/upaknee/projects)
-* Managed services team (cloud planning)
 
 ### Prioritized Backlog
 _Projects that will be worked on next. The two focus areas are to reimplement [cityofboston.gov](cityofboston.gov)’s legacy apps and to consolidate Heroku apps on AWS._
@@ -92,3 +90,4 @@ _Projects that the Digital Team has had some involvement with in the past but ar
 * [Notice Signage](https://github.com/CityOfBoston/notice-signage) ([Heroku](Heroku))
 * Fleet Accessibility Updates - _implementing/inventory_
 * [Debt Bash Week - March 4-8, 2019](https://github.com/orgs/CityOfBoston/projects/15)
+* [Email newsletters-subscription center](https://github.com/CityOfBoston/upaknee/projects)
