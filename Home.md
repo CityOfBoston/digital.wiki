@@ -23,6 +23,7 @@ _These projects are currently being worked on for either initial launch or conti
 * Site optimization planning - _observing_
      * Testing out A/B testing software
      * Testing out bibblio
+* Marriage Certificates / * [Marriage Intention](https://applications.cityhall.boston.cob:3443/Start/)
 * CloudFormation to Terraform migration — _implementing_
 * Public Records Management and Tracking RFP - _implementing_
 * UX RFP - _blocked_
@@ -40,14 +41,12 @@ _These projects are being driven and developed by other departments with guidanc
 ### Prioritized Backlog
 _Projects that will be worked on next. The two focus areas are to reimplement [cityofboston.gov](cityofboston.gov)’s legacy apps and to consolidate Heroku apps on AWS._
 
-* Marriage Certificates
 * [Assessing Online](Assessing-Online) (cityofboston.gov)
 * External sharing of performance management
 * [Permit Finder](Permit-Finder)
 * Rentsmart
 * [Fleet iterations](Fleet)
 * [No-Tow](No-Tow) / Street Occupancy
-* [Marriage Intention](https://applications.cityhall.boston.cob:3443/Start/)
 * Boston ID
 * Digital video / asset management
 
