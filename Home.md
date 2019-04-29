@@ -10,12 +10,11 @@ These pages document product and engineering information for projects the Digita
 
 Note that while this site’s pages are publicly available on the web, not all documentation links are visible outside of the boston.gov organization.
 
-**Priorities current as of 4/22/19.**
+**Priorities current as of 4/29/19.**
 
 ### Active Projects
 _These projects are currently being worked on for either initial launch or continuous feature development._
 
-* [311 web portal](311-web-portal) — _blocked_
 * [Drupal 7 to Drupal 8 migration](https://github.com/CityOfBoston/boston.gov-d8) — _implementing_
 * [Birth Certificates](Birth-Certificates) — _shipped_
 * [My Neighborhood look-up](https://github.com/CityOfBoston/digital/wiki/My-Neighborhood-look-up) — _implementing_
