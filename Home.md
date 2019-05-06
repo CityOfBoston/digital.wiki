@@ -10,7 +10,7 @@ These pages document product and engineering information for projects the Digita
 
 Note that while this site’s pages are publicly available on the web, not all documentation links are visible outside of the boston.gov organization.
 
-**Priorities current as of 4/29/19.**
+**Priorities current as of 5/6/19.**
 
 ### Active Projects
 _These projects are currently being worked on for either initial launch or continuous feature development._
@@ -18,11 +18,11 @@ _These projects are currently being worked on for either initial launch or conti
 * [Drupal 7 to Drupal 8 migration](https://github.com/CityOfBoston/boston.gov-d8) — _implementing_
 * [My Neighborhood look-up](https://github.com/CityOfBoston/digital/wiki/My-Neighborhood-look-up) — _implementing_
 * Documentation migration - _implementing_
+* Drupal 7 small items
 * Site optimization planning - _observing_
      * Testing out A/B testing software
      * Testing out bibblio
 * Marriage Certificates / [Marriage Intention](https://applications.cityhall.boston.cob:3443/Start/) - _planning_
-* CloudFormation to Terraform migration — _implementing_
 * Public Records Management and Tracking RFP - _implementing_
 * UX RFP - _blocked_
 * Windows 10 Working Group - _implementing_
@@ -31,8 +31,6 @@ _These projects are currently being worked on for either initial launch or conti
 _These projects are being driven and developed by other departments with guidance and productionization support from the Digital team._
 
 * [Alexa Skill Development](https://github.com/codeforboston/voiceapp311)
-* General Assembly environment project
-* General Assembly returning citizens project
 * COBUCS RFP - _implementing_
 * [Forms online](Forms-Online) - _blocked_
 
