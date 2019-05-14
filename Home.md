@@ -10,7 +10,7 @@ These pages document product and engineering information for projects the Digita
 
 Note that while this site’s pages are publicly available on the web, not all documentation links are visible outside of the boston.gov organization.
 
-**Priorities current as of 5/6/19.**
+**Priorities current as of 5/14/19.**
 
 ### Active Projects
 _These projects are currently being worked on for either initial launch or continuous feature development._
@@ -24,6 +24,7 @@ _These projects are currently being worked on for either initial launch or conti
      * Testing out bibblio
 * Marriage Certificates / [Marriage Intention](https://applications.cityhall.boston.cob:3443/Start/) - _planning_
 * Public Records Management and Tracking RFP - _implementing_
+* COBUCS - _planning_
 * UX RFP - _blocked_
 * Windows 10 Working Group - _implementing_
 
@@ -31,12 +32,12 @@ _These projects are currently being worked on for either initial launch or conti
 _These projects are being driven and developed by other departments with guidance and productionization support from the Digital team._
 
 * [Alexa Skill Development](https://github.com/codeforboston/voiceapp311)
-* COBUCS RFP - _implementing_
-* [Forms online](Forms-Online) - _blocked_
+* [Forms online](Forms-Online) - _Training_
 
 ### Prioritized Backlog
 _Projects that will be worked on next. The two focus areas are to reimplement [cityofboston.gov](cityofboston.gov)’s legacy apps and to consolidate Heroku apps on AWS._
 
+* Dog Licenses
 * [Assessing Online](Assessing-Online) (cityofboston.gov)
 * External sharing of performance management
 * [Permit Finder](Permit-Finder)
