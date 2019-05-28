@@ -21,9 +21,6 @@ _These projects are currently being worked on for either initial launch or conti
      * Related Content
      * Metrolist
      * Procurement Ads
-* Site optimization planning - _observing_
-     * Testing out A/B testing software
-     * Testing out bibblio
 * Marriage Certificates / [Marriage Intention](https://applications.cityhall.boston.cob:3443/Start/) - _planning_
 * Public Records Management and Tracking RFP - _implementing_
 * COBUCS - _planning_
@@ -39,6 +36,9 @@ _These projects are being driven and developed by other departments with guidanc
 ### Prioritized Backlog
 _Projects that will be worked on next. The two focus areas are to reimplement [cityofboston.gov](cityofboston.gov)’s legacy apps and to consolidate Heroku apps on AWS._
 
+* Site optimization planning - _observing_
+     * Testing out A/B testing software
+     * Testing out bibblio
 * Dog Licenses
 * [Assessing Online](Assessing-Online) (cityofboston.gov)
 * External sharing of performance management
