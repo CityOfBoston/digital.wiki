@@ -18,6 +18,9 @@ _These projects are currently being worked on for either initial launch or conti
 * [Drupal 7 to Drupal 8 migration](https://github.com/CityOfBoston/boston.gov-d8) — _implementing_
 * [My Neighborhood look-up](https://github.com/CityOfBoston/digital/wiki/My-Neighborhood-look-up) — _implementing_
 * Drupal 7 small items
+     * Related Content
+     * Metrolist
+     * Procurement Ads
 * Site optimization planning - _observing_
      * Testing out A/B testing software
      * Testing out bibblio
