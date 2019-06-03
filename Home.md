@@ -19,8 +19,8 @@ _These projects are currently being worked on for either initial launch or conti
      * Metrolist
      * Procurement Ads
 * [Drupal 7 to Drupal 8 migration](https://github.com/CityOfBoston/boston.gov-d8) — _implementing_
-* [My Neighborhood look-up](https://github.com/CityOfBoston/digital/wiki/My-Neighborhood-look-up) — _implementing_
 * Marriage Certificates - _implementing_
+* [My Neighborhood look-up](https://github.com/CityOfBoston/digital/wiki/My-Neighborhood-look-up) — _implementing_
 * Public Records Management and Tracking RFP - _implementing_
 * COBUCS - _planning_
 * UX RFP - _blocked_
