@@ -26,8 +26,8 @@ _These projects are currently being worked on for either initial launch or conti
 ### Supporting Development
 _These projects are being driven and developed by other departments with guidance and productionization support from the Digital team._
 
-* [Alexa Skill Development](https://github.com/codeforboston/voiceapp311)
-* [Forms online](Forms-Online) - _Training_
+* [Alexa Skill Development](https://github.com/codeforboston/voiceapp311) - _review_
+* [Forms online](Forms-Online) - _on hold_
 
 ### Prioritized Backlog
 _Projects that will be worked on next. The two focus areas are to reimplement [cityofboston.gov](cityofboston.gov)’s legacy apps and to consolidate Heroku apps on AWS._
