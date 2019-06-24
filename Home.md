@@ -19,7 +19,7 @@ _These projects are currently being worked on for either initial launch or conti
 * [My Neighborhood look-up](https://github.com/CityOfBoston/digital/wiki/My-Neighborhood-look-up) — _implementing_
 * Public Records Management and Tracking RFP - _implementing_
 * COBUCS - _on hold_
-* UX RFP - _planning_
+* UX RFP - _implementing_
 * Windows 10 Working Group - _implementing_
 * Trash and recycling resources - _planning_
 * Boston.gov metadata review/analysis - _planning_
