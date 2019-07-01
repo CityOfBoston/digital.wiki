@@ -19,10 +19,11 @@ _These projects are currently being worked on for either initial launch or conti
 * [My Neighborhood look-up](https://github.com/CityOfBoston/digital/wiki/My-Neighborhood-look-up) — _implementing_
 * Public Records Management and Tracking RFP - _implementing_
 * COBUCS - _on hold_
-* UX RFP - _implementing_
+* [UX RFP](https://www.boston.gov/news/city-boston-launches-search-ux-partner) - _implementing_
 * Windows 10 Working Group - _implementing_
 * Trash and recycling resources - _planning_
 * Boston.gov metadata review/analysis - _planning_
+* Tables on boston.gov (General Assembly group)
 
 ### Supporting Development
 _These projects are being driven and developed by other departments with guidance and productionization support from the Digital team._
