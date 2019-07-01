@@ -32,18 +32,15 @@ _These projects are being driven and developed by other departments with guidanc
 
 ### Prioritized Backlog
 _Projects that will be worked on next. The two focus areas are to reimplement [cityofboston.gov](cityofboston.gov)’s legacy apps and to consolidate Heroku apps on AWS._
-* [Marriage Intention](https://applications.cityhall.boston.cob:3443/Start/) - _planning_
+* [Permit Finder](Permit-Finder)
 * Site optimization planning - _observing_
      * Testing out A/B testing software
      * Testing out bibblio
-* Dog Licenses
-* [Assessing Online](Assessing-Online) (cityofboston.gov)
-* External sharing of performance management
-* [Permit Finder](Permit-Finder)
-* Rentsmart
 * [Fleet iterations](Fleet)
+* [Assessing Online](Assessing-Online) (cityofboston.gov)
+* Dog Licenses
+* Rentsmart
 * [No-Tow](No-Tow) / Street Occupancy
-* Boston ID
 * Digital video / asset management
 
 ### Maintenance Mode
