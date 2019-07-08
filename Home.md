@@ -22,7 +22,7 @@ _These projects are currently being worked on for either initial launch or conti
 * [UX RFP](https://www.boston.gov/news/city-boston-launches-search-ux-partner) - _implementing_
 * Windows 10 Working Group - _implementing_
 * Trash and recycling resources - _planning_
-* Boston.gov metadata review/analysis - _planning_
+* Boston.gov metadata review/analysis - _implementing_
 * Tables on boston.gov (General Assembly group)
 
 ### Supporting Development
