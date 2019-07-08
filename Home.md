@@ -24,7 +24,7 @@ _These projects are currently being worked on for either initial launch or conti
 * Trash and recycling resources - _planning_
 * Boston.gov metadata review/analysis - _implementing_
 * Tables on boston.gov (General Assembly group) _implementing_
-* Access Boston prioritization - planning
+* Access Boston prioritization - _planning_
 
 ### Supporting Development
 _These projects are being driven and developed by other departments with guidance and productionization support from the Digital team._
