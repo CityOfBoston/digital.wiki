@@ -10,7 +10,7 @@ These pages document product and engineering information for projects the Digita
 
 Note that while this site’s pages are publicly available on the web, not all documentation links are visible outside of the boston.gov organization.
 
-**Priorities current as of 6/24/19.**
+**Priorities current as of 7/8/19.**
 
 ### Active Projects
 _These projects are currently being worked on for either initial launch or continuous feature development._
