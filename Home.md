@@ -18,7 +18,7 @@ _These projects are currently being worked on for either initial launch or conti
 * Marriage Certificates - _implementing_
 * [My Neighborhood look-up](https://github.com/CityOfBoston/digital/wiki/My-Neighborhood-look-up) — _implementing_
 * Public Records Management and Tracking RFP - _implementing_
-* COBUCS - _on hold_
+* COBUCS - _planning_
 * [UX RFP](https://www.boston.gov/news/city-boston-launches-search-ux-partner) - _implementing_
 * Windows 10 Working Group - _implementing_
 * Trash and recycling resources - _planning_
