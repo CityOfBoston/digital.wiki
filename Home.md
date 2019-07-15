@@ -21,9 +21,9 @@ _These projects are currently being worked on for either initial launch or conti
 * COBUCS (City Of Boston Utility Coordination Software) - _planning_
 * [UX RFP](https://www.boston.gov/news/city-boston-launches-search-ux-partner) - _implementing_
 * Windows 10 Working Group - _implementing_
-* Trash and recycling resources - _planning_
+* Trash and recycling resources - _implementing_
 * Boston.gov metadata review/analysis - _implementing_
-* Tables on boston.gov (General Assembly group) _implementing_
+* Tables on boston.gov (General Assembly group) - _implementing_
 * Access Boston prioritization - _planning_
 
 ### Supporting Development
