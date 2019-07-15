@@ -10,14 +10,14 @@ These pages document product and engineering information for projects the Digita
 
 Note that while this site’s pages are publicly available on the web, not all documentation links are visible outside of the boston.gov organization.
 
-**Priorities current as of 7/8/19.**
+**Priorities current as of 7/15/19.**
 
 ### Active Projects
 _These projects are currently being worked on for either initial launch or continuous feature development._
 * [Drupal 7 to Drupal 8 migration](https://github.com/CityOfBoston/boston.gov-d8) — _implementing_
 * Marriage Certificates - _implementing_
 * [My Neighborhood look-up](https://github.com/CityOfBoston/digital/wiki/My-Neighborhood-look-up) — _implementing_
-* Public Records Management and Tracking RFP - _implementing_
+* Public Records Management and Tracking Contracting - _implementing_
 * COBUCS - _planning_
 * [UX RFP](https://www.boston.gov/news/city-boston-launches-search-ux-partner) - _implementing_
 * Windows 10 Working Group - _implementing_
