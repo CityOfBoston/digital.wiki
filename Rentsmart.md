@@ -22,7 +22,7 @@ could use ckan API
 
 #### Some known data sources:
 * ISD
-* Lagan/311 (uses Lagan field for 311, will break once 311 goes live)
+* Lagan/311
 * Assessing
 * Open question: Are there more?
 
