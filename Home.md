@@ -16,6 +16,7 @@ Note that while this site’s pages are publicly available on the web, not all d
 _These projects are currently being worked on for either initial launch or continuous feature development._
 * [Drupal 7 to Drupal 8 migration](https://github.com/CityOfBoston/boston.gov-d8) — _implementing_
 * Marriage Certificates - _implementing_
+* Iterators testing - _implementing_
 * Public Records Management and Tracking Contracting - _implementing_
 * COBUCS (City Of Boston Utility Coordination Software) Linear Referencing System - _planning_
 * [User Experience Request for Proposals](https://www.boston.gov/news/city-boston-launches-search-ux-partner) - _implementing_
