@@ -23,7 +23,7 @@ _These projects are currently being worked on for either initial launch or conti
 * Windows 10 Working Group - _implementing_
 * Trash and recycling resources - _implementing_
 * Boston.gov metadata review/analysis - _implementing_
-* Access Boston prioritization - _planning_
+* Access Boston Group Management and Log In/Log Out Pages - _planning/implementation_
 
 ### Supporting Development
 _These projects are being driven and developed by other departments with guidance and productionization support from the Digital team._
