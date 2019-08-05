@@ -32,10 +32,10 @@ _These projects are being driven and developed by other departments with guidanc
 
 * [Alexa Skill Development](https://github.com/codeforboston/voiceapp311) - _review_
 * [Forms online](Forms-Online) - _planning_
+* [Permit Finder](Permit-Finder)
 
 ### Prioritized Backlog
 _Projects that will be worked on next. The two focus areas are to reimplement [cityofboston.gov](cityofboston.gov)’s legacy apps and to consolidate Heroku apps on AWS._
-* [Permit Finder](Permit-Finder)
 * Site optimization planning - _observing_
      * Testing out A/B testing software
      * Testing out bibblio
