@@ -22,7 +22,7 @@ _These projects are currently being worked on for either initial launch or conti
 * [User Experience Request for Proposals](https://www.boston.gov/news/city-boston-launches-search-ux-partner) - _implementing_
 * Seamlessdocs Migration - _planning_
 * Windows 10 Working Group - _implementing_
-* Trash and recycling resources - _implementing_
+* ReCollect Trash Day App - _implementing_
 * Boston.gov metadata review/analysis - _implementing_
 * [My Neighborhood look-up](https://github.com/CityOfBoston/digital/wiki/My-Neighborhood-look-up) — _implementing_
 * Access Boston Group Management and Log In/Log Out Pages - _planning/implementation_
