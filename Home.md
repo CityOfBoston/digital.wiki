@@ -10,12 +10,12 @@ These pages document product and engineering information for projects the Digita
 
 Note that while this site’s pages are publicly available on the web, not all documentation links are visible outside of the boston.gov organization.
 
-**Priorities current as of 7/29/19.**
+**Priorities current as of 8/5/19.**
 
 ### Active Projects
 _These projects are currently being worked on for either initial launch or continuous feature development._
 * [Drupal 7 to Drupal 8 migration](https://github.com/CityOfBoston/boston.gov-d8) — _implementing_
-* Marriage Certificates - _implementing_
+* [Marriage Certificates](https://registry-certs.digital-staging.boston.gov/marriage) - _implementing_
 * Iterators testing - _implementing_
 * Public Records Management and Tracking Contracting - _implementing_
 * COBUCS (City Of Boston Utility Coordination Software) Linear Referencing System - _planning_
