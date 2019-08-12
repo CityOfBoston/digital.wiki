@@ -10,7 +10,7 @@ These pages document product and engineering information for projects the Digita
 
 Note that while this site’s pages are publicly available on the web, not all documentation links are visible outside of the boston.gov organization.
 
-**Priorities current as of 8/5/19.**
+**Priorities current as of 8/12/19.**
 
 ### Active Projects
 _These projects are currently being worked on for either initial launch or continuous feature development._
@@ -18,24 +18,21 @@ _These projects are currently being worked on for either initial launch or conti
 * [Marriage Certificates](https://registry-certs.digital-staging.boston.gov/marriage) - _implementing_
 * Iterators testing - _implementing_
 * Public Records Management and Tracking Contracting - _implementing_
-* COBUCS (City Of Boston Utility Coordination Software) Linear Referencing System - _planning_
+* COBUCS (City Of Boston Utility Coordination Software) Linear Referencing System Data Work - _implementing_
 * [User Experience Request for Proposals](https://www.boston.gov/news/city-boston-launches-search-ux-partner) - _implementing_
 * Seamlessdocs Migration - _planning_
-* Windows 10 Working Group - _implementing_
-* ReCollect Trash Day App - _implementing_
-* Boston.gov metadata review/analysis - _implementing_
 * [My Neighborhood look-up](https://github.com/CityOfBoston/digital/wiki/My-Neighborhood-look-up) — _implementing_
 * Access Boston Group Management and Log In/Log Out Pages - _planning/implementation_
 
 ### Supporting Development
 _These projects are being driven and developed by other departments with guidance and productionization support from the Digital team._
-
 * [Alexa Skill Development](https://github.com/codeforboston/voiceapp311) - _review_
 * [Forms online](Forms-Online) - _planning_
-* [Permit Finder](Permit-Finder)
 
 ### Prioritized Backlog
 _Projects that will be worked on next. The two focus areas are to reimplement [cityofboston.gov](cityofboston.gov)’s legacy apps and to consolidate Heroku apps on AWS._
+* [Permit Finder](Permit-Finder)
+* ReCollect Trash Day App - _implementing_
 * Site optimization planning - _observing_
      * Testing out A/B testing software
      * Testing out bibblio
