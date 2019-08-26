@@ -15,6 +15,7 @@ Note that while this site’s pages are publicly available on the web, not all d
 ### Active Projects
 _These projects are currently being worked on for either initial launch or continuous feature development._
 * [Drupal 7 to Drupal 8 migration](https://github.com/CityOfBoston/boston.gov-d8) — _implementing_
+* Access Boston Group Management - _planning/implementation_
 * [Marriage Certificates](https://registry-certs.digital-staging.boston.gov/marriage) - _implementing_
 * Iterators testing - _implementing_
 * Public Records Management and Tracking Contracting - _implementing_
@@ -22,7 +23,7 @@ _These projects are currently being worked on for either initial launch or conti
 * [User Experience Request for Proposals](https://www.boston.gov/news/city-boston-launches-search-ux-partner) - _implementing_
 * Seamlessdocs Migration - _planning_
 * [My Neighborhood look-up](https://github.com/CityOfBoston/digital/wiki/My-Neighborhood-look-up) — _implementing_
-* Access Boston Group Management - _planning/implementation_
+
 
 ### Supporting Development
 _These projects are being driven and developed by other departments with guidance and productionization support from the Digital team._
