@@ -10,7 +10,7 @@ These pages document product and engineering information for projects the Digita
 
 Note that while this site’s pages are publicly available on the web, not all documentation links are visible outside of the boston.gov organization.
 
-**Priorities current as of 8/19/19.**
+**Priorities current as of 9/3/19.**
 
 ### Active Projects
 _These projects are currently being worked on for either initial launch or continuous feature development._
@@ -26,7 +26,7 @@ _These projects are currently being worked on for either initial launch or conti
 
 ### Supporting Development
 _These projects are being driven and developed by other departments with guidance and productionization support from the Digital team._
-* [Alexa Skill Development](https://github.com/codeforboston/voiceapp311) - _review_
+* [Alexa Skill Development](https://github.com/codeforboston/voiceapp311) - _blocked_
 * [Forms online](Forms-Online) - _planning_
 
 ### Prioritized Backlog
@@ -37,6 +37,7 @@ _Projects that will be worked on next. The two focus areas are to reimplement [c
      * Testing out A/B testing software
      * Testing out bibblio
 * [Fleet iterations](Fleet)
+* Notifications / Lyris Decommission
 * [Assessing Online](Assessing-Online) (cityofboston.gov)
 * Dog Licenses
 * Rentsmart
