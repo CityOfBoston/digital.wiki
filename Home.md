@@ -10,12 +10,11 @@ These pages document product and engineering information for projects the Digita
 
 Note that while this site’s pages are publicly available on the web, not all documentation links are visible outside of the boston.gov organization.
 
-**Priorities current as of 9/6/19.**
+**Priorities current as of 9/9/19.**
 
 ### Active Projects
 _These projects are currently being worked on for either initial launch or continuous feature development._
 * [Drupal 7 to Drupal 8 migration](https://github.com/CityOfBoston/boston.gov-d8) — _testing_
-* Public Records Management and Tracking Contracting - _implementing_
 * Access Boston Group Management - _planning/implementation_
 * [Marriage Certificates](https://registry-certs.digital-staging.boston.gov/marriage) - _implementing_
 * Seamlessdocs Migration - _planning_
@@ -26,6 +25,7 @@ _These projects are currently being worked on for either initial launch or conti
 
 ### Supporting Development
 _These projects are being driven and developed by other departments with guidance and productionization support from the Digital team._
+* Public Records Management and Tracking Contracting - _implementing_
 * [Alexa Skill Development](https://github.com/codeforboston/voiceapp311) - _blocked_
 * [Forms online](Forms-Online) - _planning_
 
