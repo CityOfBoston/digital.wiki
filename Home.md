@@ -17,7 +17,7 @@ _These projects are currently being worked on for either initial launch or conti
 * [Drupal 7 to Drupal 8 migration](https://github.com/CityOfBoston/boston.gov-d8) — _testing_
 * Access Boston Group Management - _planning/implementation_
 * [Marriage Certificates](https://registry-certs.digital-staging.boston.gov/marriage) - _implementing_
-* Seamlessdocs Migration - _planning_
+* Seamlessdocs Migration - _implementing_
 * COBUCS (City of Boston Utility Coordination Software) Linear Referencing System Data Work - _implementing_
 * [User Experience Request for Proposals](https://www.boston.gov/news/city-boston-launches-search-ux-partner) - _implementing_
 * [My Neighborhood look-up](https://github.com/CityOfBoston/digital/wiki/My-Neighborhood-look-up) — _implementing_
