@@ -10,6 +10,8 @@ These pages document product and engineering information for projects the Digita
 
 Note that while this site’s pages are publicly available on the web, not all documentation links are visible outside of the boston.gov organization.
 
+*Active projects paused for the work so our team can focus on [bash week](https://github.com/orgs/CityOfBoston/projects/20).
+
 **Priorities current as of 9/9/19.**
 
 ### Active Projects
