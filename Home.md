@@ -10,45 +10,45 @@ These pages document product and engineering information for projects the Digita
 
 Note that while this site’s pages are publicly available on the web, not all documentation links are visible outside of the boston.gov organization.
 
-*Active projects paused for the work so our team can focus on [bash week](https://github.com/orgs/CityOfBoston/projects/20).
-
-**Priorities current as of 9/9/19.**
+**Priorities current as of 9/30/19.**
 
 ### Active Projects
 _These projects are currently being worked on for either initial launch or continuous feature development._
-* [Drupal 7 to Drupal 8 migration](https://github.com/CityOfBoston/boston.gov-d8) — _testing_
 * Seamlessdocs Migration - _implementing_
-* Access Boston Group Management - _planning/implementation_
-* [Marriage Certificates](https://registry-certs.digital-staging.boston.gov/marriage) - _implementing_
+* [Drupal 7 to Drupal 8 migration](https://github.com/CityOfBoston/boston.gov-d8) — _testing_
+* Access Boston Group Management - _implementating_
 * COBUCS (City of Boston Utility Coordination Software) Linear Referencing System Data Work - _implementing_
-* [User Experience Request for Proposals](https://www.boston.gov/news/city-boston-launches-search-ux-partner) - _implementing_
+* [User Experience Request for Proposals](https://www.boston.gov/news/city-boston-launches-search-ux-partner) - _reviewing_
 * [My Neighborhood look-up](https://github.com/CityOfBoston/digital/wiki/My-Neighborhood-look-up) — _implementing_
-* Online Payments RFP Review - _implementing_
+* Online Payments RFP Review - _reviewing_
 
 ### Supporting Development
 _These projects are being driven and developed by other departments with guidance and productionization support from the Digital team._
-* Public Records Management and Tracking Contracting - _implementing_
+* [Permit Finder](Permit-Finder)
+* Public Records Management and Tracking Contracting 
 * [Alexa Skill Development](https://github.com/codeforboston/voiceapp311) - _blocked_
-* [Forms online](Forms-Online) - _planning_
+* [Forms online](Forms-Online)
 
 ### Prioritized Backlog
 _Projects that will be worked on next. The two focus areas are to reimplement [cityofboston.gov](cityofboston.gov)’s legacy apps and to consolidate Heroku apps on AWS._
-* [Permit Finder](Permit-Finder)
-* ReCollect Trash Day App - _implementing_
+* User interface updates to Drupal
+* Translation enhancements
+* Notifications / Lyris Decommission
+* [Fleet iterations](Fleet)
+* [Assessing Online](Assessing-Online) (cityofboston.gov)
 * Site optimization planning - _observing_
      * Testing out A/B testing software
      * Testing out bibblio
-* [Fleet iterations](Fleet)
-* Notifications / Lyris Decommission
-* [Assessing Online](Assessing-Online) (cityofboston.gov)
-* Dog Licenses
-* Rentsmart
 * [No-Tow](No-Tow) / Street Occupancy
+* Rentsmart
 * Digital video / asset management
 
 ### Maintenance Mode
 _Projects that are currently live in production and owned by the Digital team but are not seeing active feature development._
 
+* ReCollect Trash Day App 
+* Dog Licenses
+* [Marriage Certificates](https://registry-certs.digital-staging.boston.gov/marriage)
 * [Birth Certificates](Birth-Certificates)
 * [Access Boston](Access-Boston) 
 * [Budget FY20](boston.gov/budget)
@@ -76,6 +76,7 @@ _Projects that are currently live in production and owned by the Digital team bu
 ### Historical 
 _Projects that the Digital Team has had some involvement with in the past but are maintained by other teams or departments._
 
+* [Bash Week - September 2019](https://github.com/orgs/CityOfBoston/projects/20).
 * [Code enforcement](Code-enforcement)
 * [Snowstats](Snowstats) 
 * [Debt Bash - June 4-8, 2018](https://github.com/orgs/CityOfBoston/projects/4)
