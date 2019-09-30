@@ -17,8 +17,8 @@ _These projects are currently being worked on for either initial launch or conti
 * Seamlessdocs Migration - _implementing_
 * [Drupal 7 to Drupal 8 migration](https://github.com/CityOfBoston/boston.gov-d8) — _testing_
 * Access Boston 
- ** Group Management - _implementing_
- ** New icon for 10/7 
+ - Group Management - _implementing_
+ - New icon for 10/7 
 * COBUCS (City of Boston Utility Coordination Software) Linear Referencing System Data Work - _implementing_
 * [User Experience Request for Proposals](https://www.boston.gov/news/city-boston-launches-search-ux-partner) - _reviewing_
 * [My Neighborhood look-up](https://github.com/CityOfBoston/digital/wiki/My-Neighborhood-look-up) — _implementing_
