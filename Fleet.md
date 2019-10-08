@@ -16,3 +16,5 @@ Named to honor Bostonian Peter Fleet, an engraver who was enslaved by noted prin
 
 ### Help Links to Use for Improvements
 * [List of Government Design Systems](https://github.com/platformland/government-design-systems/blob/gh-pages/data/design-systems.csv)
+* [U.S. Web Design System](https://designsystem.digital.gov/)
+* [Designs Principles FTW Website](https://www.designprinciplesftw.com)
