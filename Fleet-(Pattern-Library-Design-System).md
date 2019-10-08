@@ -10,7 +10,7 @@ Named to honor Bostonian Peter Fleet, an engraver who was enslaved by noted prin
 ### Contact: [Digital Team](mailto:digital@boston.gov)
 
 ### Documentation
-* [Why a pattern library? It's all about making life easier](https://www.boston.gov/news/why-pattern-library-its-all-about-making-life-easier) (Launch press release)
+* [Why a pattern library? It's all about making life easier](https://www.boston.gov/news/why-pattern-library-its-all-about-making-life-easier) (Launch blog post)
 * [The Will of Peter Fleet](http://boston1775.blogspot.com/2014/04/the-will-of-peter-fleet.html)
 * [The Art of Peter Fleet](http://boston1775.blogspot.com/2014/04/the-art-of-peter-fleet.html)
 
