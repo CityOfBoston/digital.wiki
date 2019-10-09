@@ -10,13 +10,13 @@ These pages document product and engineering information for projects the Digita
 
 Note that while this site’s pages are publicly available on the web, not all documentation links are visible outside of the boston.gov organization.
 
-**Priorities current as of 9/30/19.**
+**Priorities current as of 10/9/19.**
 
 ### Active Projects
 _These projects are currently being worked on for either initial launch or continuous feature development._
 * Seamlessdocs Migration - _implementing_
 * [Drupal 7 to Drupal 8 migration](https://github.com/CityOfBoston/boston.gov-d8) — _testing_
-* Access Boston 
+* [Access Boston](Access-Boston) 
  - [Group Management](Group-Management) - _implementing_
  - New icon for 10/9 
 * COBUCS (City of Boston Utility Coordination Software) Linear Referencing System Data Work - _implementing_
