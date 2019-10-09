@@ -13,8 +13,8 @@ Portal for SSO apps and registration / password workflows for new IAM system.
  * [First time signup](https://drive.google.com/file/d/1N20A0oNhy00lmHIRuTuwA2wcQxA3oJJ9/view)
 
 ## To Test
-Access Boston Dev: https://access-boston-dev.digital-staging.boston.gov/
-Access Boston Test: https://access-boston-test.digital-staging.boston.gov/
+* Access Boston Dev: https://access-boston-dev.digital-staging.boston.gov/
+* Access Boston Test: https://access-boston-test.digital-staging.boston.gov/
 
 ### Browser Support
 
