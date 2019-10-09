@@ -1,9 +1,5 @@
 Portal for SSO apps and registration / password workflows for new IAM system.
 
-## Contacts
-* **Product:** Rachel Braun
-* **Engineering:** Fin Hopkins
-
 ## Documentation
 
  * [Access Boston GitHub project](https://github.com/orgs/CityOfBoston/projects/11)
@@ -16,7 +12,9 @@ Portal for SSO apps and registration / password workflows for new IAM system.
  * [Change password](https://drive.google.com/file/d/1tMCBDuloMNJ_ItJ7UbuieJwR6B0q1Bdk/view)
  * [First time signup](https://drive.google.com/file/d/1N20A0oNhy00lmHIRuTuwA2wcQxA3oJJ9/view)
 
-## Other Notes
+## To Test
+Access Boston Dev: https://access-boston-dev.digital-staging.boston.gov/
+Access Boston Test: https://access-boston-test.digital-staging.boston.gov/
 
 ### Browser Support
 
