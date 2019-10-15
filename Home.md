@@ -18,14 +18,13 @@ _These projects are currently being worked on for either initial launch or conti
 * [Drupal 7 to Drupal 8 migration](https://github.com/CityOfBoston/boston.gov-d8) — _testing_
 * [Access Boston](Access-Boston) 
  - Group Management - _implementing_
- - New icon for 10/9 
 * COBUCS (City of Boston Utility Coordination Software) Linear Referencing System Data Work - _implementing_
-* [User Experience Request for Proposals](https://www.boston.gov/news/city-boston-launches-search-ux-partner) - _reviewing_
+* [User Experience Request for Proposals](https://www.boston.gov/news/city-boston-launches-search-ux-partner) - _contracting_
 * [My Neighborhood look-up](https://github.com/CityOfBoston/digital/wiki/My-Neighborhood-look-up) — _implementing_
 * Online Payments RFP Review - _reviewing_
 
 ### Supporting Development
-_These projects are being driven and developed by other departments with guidance and productionization support from the Digital team._
+_These projects are being driven and developed by other departments with guidance and production support from the Digital team._
 * [Permit Finder](Permit-Finder)
 * Public Records Management and Tracking Contracting 
 * [Alexa Skill Development](https://github.com/codeforboston/voiceapp311) - _blocked_
