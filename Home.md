@@ -31,12 +31,12 @@ _These projects are being driven and developed by other departments with guidanc
 
 ### Prioritized Backlog
 _Projects that will be worked on next. The two focus areas are to reimplement [cityofboston.gov](cityofboston.gov)’s legacy apps and to consolidate Heroku apps on AWS._
+* [Fleet iterations](Fleet)
 * [Permit Finder](Permit-Finder)
-* Move Dev and Staging of Pattern Library: Heroku > AWS
+* Rentsmart: Heroku > AWS
 * User interface updates to Drupal
 * Translation enhancements
 * Notifications / Lyris Decommission
-* [Fleet iterations](Fleet)
 * [Assessing Online](Assessing-Online) (cityofboston.gov)
 * Site optimization planning - _observing_
      * Testing out A/B testing software
