@@ -20,11 +20,11 @@ _These projects are currently being worked on for either initial launch or conti
 * [User Experience Request for Proposals](https://www.boston.gov/news/city-boston-launches-search-ux-partner) - _contracting_
 * [My Neighborhood look-up](https://github.com/CityOfBoston/digital/wiki/My-Neighborhood-look-up) — _implementing, D8 dependent_
 * Online Payments RFP Review - _reviewing_
-* Employee Contribution RFP
 
 ### Supporting Development
 _These projects are being driven and developed by other departments with guidance and production support from the Digital team._
 * Seamlessdocs Migration - _waiting on SeamlessDocs_
+* Employee Contribution RFP
 * Public Records Management and Tracking Contracting 
 * [Alexa Skill Development](https://github.com/codeforboston/voiceapp311) - _blocked_
 * [Forms online](Forms-Online)
