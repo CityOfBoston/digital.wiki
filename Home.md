@@ -14,7 +14,6 @@ Note that while this site’s pages are publicly available on the web, not all d
 
 ### Active Projects
 _These projects are currently being worked on for either initial launch or continuous feature development._
-* Seamlessdocs Migration - _implementing_
 * [Drupal 7 to Drupal 8 migration](https://github.com/CityOfBoston/boston.gov-d8) — _testing_
 * [Access Boston](Access-Boston) - Group Management - _implementing_
 * COBUCS (City of Boston Utility Coordination Software) Linear Referencing System Data Work - _implementing_
@@ -25,6 +24,7 @@ _These projects are currently being worked on for either initial launch or conti
 
 ### Supporting Development
 _These projects are being driven and developed by other departments with guidance and production support from the Digital team._
+* Seamlessdocs Migration - _waiting on SeamlessDocs_
 * Public Records Management and Tracking Contracting 
 * [Alexa Skill Development](https://github.com/codeforboston/voiceapp311) - _blocked_
 * [Forms online](Forms-Online)
