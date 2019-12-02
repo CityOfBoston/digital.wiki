@@ -24,7 +24,6 @@ _These projects are currently being worked on for either initial launch or conti
 ### Supporting Development
 _These projects are being driven and developed by other departments with guidance and production support from the Digital team._
 * Seamlessdocs Migration - _waiting on SeamlessDocs_
-* Employee Contribution RFP
 * [Alexa Skill Development](https://github.com/codeforboston/voiceapp311) - _blocked_
 * [Forms online](Forms-Online)
 
