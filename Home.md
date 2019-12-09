@@ -16,7 +16,7 @@ _These projects are currently being worked on for either initial launch or conti
 * [Access Boston](Access-Boston) - Group Management - _launched/fixing_
 * COBUCS (City of Boston Utility Coordination Software) Linear Referencing System Data Work - _implementing_
 * [My Neighborhood look-up](https://github.com/CityOfBoston/digital/wiki/My-Neighborhood-look-up) — _implementing, D8 dependent_
-* Temporary Hub - Google Sites - _in review/refractoring_
+* Temporary Hub - Google Sites - _in review/refactoring_
 * Online Payments RFP Review - _reviewing_
 * [User Experience Request for Proposals](https://www.boston.gov/news/city-boston-launches-search-ux-partner) - _contracting_
 
