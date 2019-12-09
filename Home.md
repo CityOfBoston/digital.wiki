@@ -8,16 +8,17 @@ These pages document product and engineering information for projects the Digita
 
 Note that while this site’s pages are publicly available on the web, not all documentation links are visible outside of the boston.gov organization.
 
-**Priorities current as of 11/25/19.**
+**Priorities current as of 12/9/19.**
 
 ### Active Projects
 _These projects are currently being worked on for either initial launch or continuous feature development._
 * [Drupal 7 to Drupal 8 migration](https://github.com/CityOfBoston/boston.gov-d8) — _launched/fixing_
 * [Access Boston](Access-Boston) - Group Management - _launched/fixing_
 * COBUCS (City of Boston Utility Coordination Software) Linear Referencing System Data Work - _implementing_
-* [User Experience Request for Proposals](https://www.boston.gov/news/city-boston-launches-search-ux-partner) - _contracting_
 * [My Neighborhood look-up](https://github.com/CityOfBoston/digital/wiki/My-Neighborhood-look-up) — _implementing, D8 dependent_
+* Temporary Hub - Google Sites - _in review/refractoring_
 * Online Payments RFP Review - _reviewing_
+* [User Experience Request for Proposals](https://www.boston.gov/news/city-boston-launches-search-ux-partner) - _contracting_
 
 ### Supporting Development
 _These projects are being driven and developed by other departments with guidance and production support from the Digital team._
