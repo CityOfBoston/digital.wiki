@@ -73,12 +73,6 @@ _Projects that the Digital Team has had some involvement with in the past but ar
 * [Bash Week - September 2019](https://github.com/orgs/CityOfBoston/projects/20).
 * [Code enforcement](Code-enforcement)
 * [Snowstats](Snowstats) 
-* [Debt Bash - June 4-8, 2018](https://github.com/orgs/CityOfBoston/projects/4)
-* [Debt Bash - August 6-10, 2018](https://github.com/orgs/CityOfBoston/projects/12)
-* [Debt Bash - November 29-December 2, 2018](https://github.com/orgs/CityOfBoston/projects/13)
-* [Dash Bash - January 7-11, 2019](https://github.com/orgs/CityOfBoston/projects/14)
-* [Drupal RFP review](https://www.boston.gov/news/bostongov-staying-date-drupal-8)
 * [Notice Signage](https://github.com/CityOfBoston/notice-signage) ([Heroku](Heroku))
 * Fleet Accessibility Updates - _implementing/inventory_
-* [Debt Bash Week - March 4-8, 2019](https://github.com/orgs/CityOfBoston/projects/15)
 * [Email newsletters-subscription center](https://github.com/CityOfBoston/upaknee/projects)
