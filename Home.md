@@ -13,7 +13,6 @@ Note that while this site’s pages are publicly available on the web, not all d
 ### Active Projects
 _These projects are currently being worked on for either initial launch or continuous feature development._
 * [Drupal 7 to Drupal 8 migration](https://github.com/CityOfBoston/boston.gov-d8) — _launched/fixing_
-* [Access Boston](Access-Boston) - Group Management - _launched/fixing_
 * COBUCS (City of Boston Utility Coordination Software) Linear Referencing System Data Work - _implementing_
 * [My Neighborhood look-up](https://github.com/CityOfBoston/digital/wiki/My-Neighborhood-look-up) — _implementing, D8 dependent_
 * Temporary Hub - Google Sites - _in review/refactoring_
