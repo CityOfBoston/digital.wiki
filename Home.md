@@ -15,9 +15,6 @@ _These projects are currently being worked on for either initial launch or conti
 * [Drupal 7 to Drupal 8 migration](https://github.com/CityOfBoston/boston.gov-d8) — _launched/fixing_
 * COBUCS (City of Boston Utility Coordination Software) Linear Referencing System Data Work - _implementing_
 * [My Neighborhood look-up](https://github.com/CityOfBoston/digital/wiki/My-Neighborhood-look-up) — _implementing, D8 dependent_
-* Temporary Hub - Google Sites - _in review/refactoring_
-* Online Payments RFP Review - _reviewing_
-* [User Experience Request for Proposals](https://www.boston.gov/news/city-boston-launches-search-ux-partner) - _contracting_
 
 ### Supporting Development
 _These projects are being driven and developed by other departments with guidance and production support from the Digital team._
