@@ -35,17 +35,12 @@ _Projects that will be worked on next. The two focus areas are to reimplement [c
 ### Maintenance Mode
 _Projects that are currently live in production and owned by the Digital team but are not seeing active feature development._
 
-* ReCollect Trash Day App 
-* Dog Licenses
-* [Marriage Certificates](https://registry-certs.digital-staging.boston.gov/marriage)
 * [Birth Certificates](Birth-Certificates)
 * [Access Boston](Access-Boston) 
 * [Budget FY20](boston.gov/budget)
 * [Freedom Trail Signage/Wayfinding Design](https://github.com/CityOfBoston/design-team-workflow/issues/675)
 * [CityScore update](CityScore)
 * [Boards and Commissions](https://github.com/CityOfBoston/digital/wiki/Boards-and-Commissions) (cityofboston.gov)
-* Maps on Boston.gov
-* Vision Zero
 * [Boston.gov / The Hub](Boston.gov) (new features to this are tracked as their own projects)
 * [Fleet pattern library](Fleet)
 * [Death certificates](Death-certificates)
@@ -64,7 +59,6 @@ _Projects that are currently live in production and owned by the Digital team bu
 ### Historical 
 _Projects that the Digital Team has had some involvement with in the past but are maintained by other teams or departments._
 
-* [Bash Week - September 2019](https://github.com/orgs/CityOfBoston/projects/20).
 * [Code enforcement](Code-enforcement)
 * [Snowstats](Snowstats) 
 * [Notice Signage](https://github.com/CityOfBoston/notice-signage) ([Heroku](Heroku))
