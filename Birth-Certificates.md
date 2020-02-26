@@ -1,14 +1,3 @@
-The City of Boston's Registry Department manages birth, marriage, and death records for Boston with records dating as far back as 1630. They complete more than 100,000 transactions a year. Their pages are some of the most trafficked parts of [Boston.gov](https://www.boston.gov/) and provide vital services to constituents.
-
-The Department of Innovation and Technology’s (DoIT) Digital Team is bringing these records online. The majority of certificates can currently only be purchased by mail, fax, or in-person. A [web application](https://registry.boston.gov/death) to order death certificates launched in March 2018 and DoIT is currently building out similar capabilities for birth/marriage certificates.
-
-#### Contacts
-- Product Management: Rachel Braun
-- Engineering: Fin Hopkins, Jessica Marcus
-- Design: Caroline Stjarnborg
-- Database/Fulfillment: Rich Oliver, Scott Blackwell
-- Subject Matter Expert: Patty McMahon (City Registrar)
-
 ### Links
 
 - [Design mockups](https://xd.adobe.com/view/54f75b0a-cc9f-4ff1-5b6c-5247020b7514-22c6/)
