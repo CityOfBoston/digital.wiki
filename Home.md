@@ -21,31 +21,19 @@ _Projects that will be worked on next. The two focus areas are to reimplement [c
 * [Fleet iterations](Fleet)
 * [Permit Finder](Permit-Finder)
 * Rentsmart: Heroku > AWS
-* User interface updates to Drupal
-* Translation enhancements
-* Notifications / Lyris Decommission
-* [Assessing Online](Assessing-Online) (cityofboston.gov)
-* Site optimization planning - _observing_
-     * Testing out A/B testing software
-     * Testing out bibblio
-* [No-Tow](No-Tow) / Street Occupancy
-* Rentsmart
-* Digital video / asset management
+* [Assessing Online](Assessing-Online)
+* [No-Tow](No-Tow)
 
 ### Maintenance Mode
 _Projects that are currently live in production and owned by the Digital team but are not seeing active feature development._
 
 * [Birth Certificates](Birth-Certificates)
 * [Access Boston](Access-Boston) 
-* [Budget FY20](boston.gov/budget)
-* [Freedom Trail Signage/Wayfinding Design](https://github.com/CityOfBoston/design-team-workflow/issues/675)
 * [CityScore update](CityScore)
-* [Boards and Commissions](https://github.com/CityOfBoston/digital/wiki/Boards-and-Commissions) (cityofboston.gov)
-* [Boston.gov / The Hub](Boston.gov) (new features to this are tracked as their own projects)
+* [Boards and Commissions](https://github.com/CityOfBoston/digital/wiki/Boards-and-Commissions) 
 * [Fleet pattern library](Fleet)
 * [Death certificates](Death-certificates)
 * [Contact form](Contact-form)
-* [Amazon.boston.gov](https://Amazon.boston.gov)
 * [Climate Change Data](https://github.com/CityOfBoston/climatechangeisreal)
 * [CityScore API](CityScore-API)
 * [CodeRED (emergency alerts / Alert Boston)](Emergency-Alerts-Sign-Up) API connection
@@ -62,5 +50,4 @@ _Projects that the Digital Team has had some involvement with in the past but ar
 * [Code enforcement](Code-enforcement)
 * [Snowstats](Snowstats) 
 * [Notice Signage](https://github.com/CityOfBoston/notice-signage) ([Heroku](Heroku))
-* Fleet Accessibility Updates - _implementing/inventory_
 * [Email newsletters-subscription center](https://github.com/CityOfBoston/upaknee/projects)
