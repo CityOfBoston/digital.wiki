@@ -6,16 +6,8 @@ We build digital experiences designed around the needs of our constituents. We w
 
 ## Product Development
 
-These pages document product and engineering information for projects the Digital team is developing or supporting. Each page captures relevant URLs, contacts, and links to those Google docs that always tend to get lost.
-
-Note that while this site’s pages are publicly available on the web, not all documentation links are visible outside of the boston.gov organization.
-
-**Priorities current as of 12/9/19.**
-
 ### Active Projects
 _These projects are currently being worked on for either initial launch or continuous feature development._
-* [Drupal 7 to Drupal 8 migration](https://github.com/CityOfBoston/boston.gov-d8) — _launched/fixing_
-* COBUCS (City of Boston Utility Coordination Software) Linear Referencing System Data Work - _implementing_
 * [My Neighborhood look-up](https://github.com/CityOfBoston/digital/wiki/My-Neighborhood-look-up) — _implementing, D8 dependent_
 
 ### Supporting Development
