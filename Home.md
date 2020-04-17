@@ -8,7 +8,7 @@ We build digital experiences designed around the needs of our constituents. We w
 
 ### Active Projects
 _These projects are currently being worked on for either initial launch or continuous feature development._
-* [My Neighborhood look-up](https://github.com/CityOfBoston/digital/wiki/My-Neighborhood-look-up) — _implementing, D8 dependent_
+* [My Neighborhood look-up](https://github.com/CityOfBoston/digital/wiki/My-Neighborhood-look-up)
 
 ### Supporting Development
 _These projects are being driven and developed by other departments with guidance and production support from the Digital team._
@@ -18,7 +18,6 @@ _These projects are being driven and developed by other departments with guidanc
 _Projects that will be worked on next. The two focus areas are to reimplement [cityofboston.gov](cityofboston.gov)’s legacy apps and to consolidate Heroku apps on AWS._
 * [Fleet iterations](Fleet)
 * [Permit Finder](Permit-Finder)
-* Rentsmart: Heroku > AWS
 * [Assessing Online](Assessing-Online)
 * [No-Tow](No-Tow)
 
