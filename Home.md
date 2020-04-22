@@ -33,7 +33,6 @@ _Projects that are currently live in production and owned by the Digital team bu
 * [Contact form](Contact-form)
 * [Climate Change Data](https://github.com/CityOfBoston/climatechangeisreal)
 * [CityScore API](CityScore-API)
-* [CodeRED (emergency alerts / Alert Boston)](Emergency-Alerts-Sign-Up) API connection
 * [Election results](Election-results)
 * Wicked Free Wi-Fi landing pages
 * [Dog licenses](dog-licenses)
