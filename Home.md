@@ -25,7 +25,6 @@ _Projects that will be worked on next. The two focus areas are to reimplement [c
 _Projects that are currently live in production and owned by the Digital team but are not seeing active feature development._
 
 * [Birth Certificates](Birth-Certificates)
-* [Access Boston](Access-Boston) 
 * [CityScore update](CityScore)
 * [Boards and Commissions](https://github.com/CityOfBoston/digital/wiki/Boards-and-Commissions) 
 * [Fleet pattern library](Fleet)
