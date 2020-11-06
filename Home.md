@@ -4,10 +4,6 @@ _This page is archived. We are slowly moving this information into gitbooks._
 
 We build digital experiences designed around the needs of our constituents. We work to make these tools beautiful, welcoming, and highly useful.
 
-### Prioritized Backlog
-_Projects that will be worked on next. The two focus areas are to reimplement [cityofboston.gov](cityofboston.gov)’s legacy apps and to consolidate Heroku apps on AWS._
-* [No-Tow](No-Tow)
-
 ### Maintenance Mode
 _Projects that are currently live in production and owned by the Digital team but are not seeing active feature development._
 
