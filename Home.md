@@ -7,7 +7,6 @@ We build digital experiences designed around the needs of our constituents. We w
 ### Maintenance Mode
 _Projects that are currently live in production and owned by the Digital team but are not seeing active feature development._
 
-* [Workers' Comp](Workers'-Comp)
 * [311 crowdsourcing](https://github.com/CityOfBoston/311-description-crowdsource)
 
 ### Historical 
