@@ -23,7 +23,6 @@ _Projects that are currently live in production and owned by the Digital team bu
 * [Climate Change Data](https://github.com/CityOfBoston/climatechangeisreal)
 * [CityScore API](CityScore-API)
 * [Election results](Election-results)
-* [Dog licenses](dog-licenses)
 * [Workers' Comp](Workers'-Comp)
 * [311 crowdsourcing](https://github.com/CityOfBoston/311-description-crowdsource)
 
