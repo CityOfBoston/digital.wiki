@@ -6,7 +6,6 @@ We build digital experiences designed around the needs of our constituents. We w
 
 ### Prioritized Backlog
 _Projects that will be worked on next. The two focus areas are to reimplement [cityofboston.gov](cityofboston.gov)’s legacy apps and to consolidate Heroku apps on AWS._
-* [Assessing Online](Assessing-Online)
 * [No-Tow](No-Tow)
 
 ### Maintenance Mode
