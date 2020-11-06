@@ -9,7 +9,6 @@ _Projects that are currently live in production and owned by the Digital team bu
 
 * [CityScore update](CityScore)
 * [Boards and Commissions](https://github.com/CityOfBoston/digital/wiki/Boards-and-Commissions) 
-* [Death certificates](Death-certificates)
 * [Climate Change Data](https://github.com/CityOfBoston/climatechangeisreal)
 * [CityScore API](CityScore-API)
 * [Election results](Election-results)
