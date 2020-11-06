@@ -6,10 +6,6 @@ We build digital experiences designed around the needs of our constituents. We w
 
 ## Product Development
 
-### Active Projects
-_These projects are currently being worked on for either initial launch or continuous feature development._
-* [My Neighborhood look-up](https://github.com/CityOfBoston/digital/wiki/My-Neighborhood-look-up)
-
 ### Supporting Development
 _These projects are being driven and developed by other departments with guidance and production support from the Digital team._
 * [Forms online](Forms-Online)
