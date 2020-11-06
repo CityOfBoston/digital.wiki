@@ -10,7 +10,6 @@ _Projects that are currently live in production and owned by the Digital team bu
 * [CityScore update](CityScore)
 * [Boards and Commissions](https://github.com/CityOfBoston/digital/wiki/Boards-and-Commissions) 
 * [Climate Change Data](https://github.com/CityOfBoston/climatechangeisreal)
-* [CityScore API](CityScore-API)
 * [Election results](Election-results)
 * [Workers' Comp](Workers'-Comp)
 * [311 crowdsourcing](https://github.com/CityOfBoston/311-description-crowdsource)
