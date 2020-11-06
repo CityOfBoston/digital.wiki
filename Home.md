@@ -16,7 +16,6 @@ _Projects that are currently live in production and owned by the Digital team bu
 * [Birth Certificates](Birth-Certificates)
 * [CityScore update](CityScore)
 * [Boards and Commissions](https://github.com/CityOfBoston/digital/wiki/Boards-and-Commissions) 
-* [Fleet pattern library](Fleet)
 * [Death certificates](Death-certificates)
 * [Contact form](Contact-form)
 * [Climate Change Data](https://github.com/CityOfBoston/climatechangeisreal)
