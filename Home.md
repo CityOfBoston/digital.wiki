@@ -4,11 +4,6 @@ _This page is archived. We are slowly moving this information into gitbooks._
 
 We build digital experiences designed around the needs of our constituents. We work to make these tools beautiful, welcoming, and highly useful.
 
-### Maintenance Mode
-_Projects that are currently live in production and owned by the Digital team but are not seeing active feature development._
-
-* [311 crowdsourcing](https://github.com/CityOfBoston/311-description-crowdsource)
-
 ### Historical 
 _Projects that the Digital Team has had some involvement with in the past but are maintained by other teams or departments._
 
