@@ -27,5 +27,4 @@ _Projects that the Digital Team has had some involvement with in the past but ar
 
 * [Code enforcement](Code-enforcement)
 * [Snowstats](Snowstats) 
-* [Notice Signage](https://github.com/CityOfBoston/notice-signage) ([Heroku](Heroku))
 * [Email newsletters-subscription center](https://github.com/CityOfBoston/upaknee/projects)
