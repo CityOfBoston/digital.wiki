@@ -3,10 +3,3 @@ _This page is archived. We are slowly moving this information into gitbooks._
 # Digital Team
 
 We build digital experiences designed around the needs of our constituents. We work to make these tools beautiful, welcoming, and highly useful.
-
-### Historical 
-_Projects that the Digital Team has had some involvement with in the past but are maintained by other teams or departments._
-
-* [Code enforcement](Code-enforcement)
-* [Snowstats](Snowstats) 
-* [Email newsletters-subscription center](https://github.com/CityOfBoston/upaknee/projects)
