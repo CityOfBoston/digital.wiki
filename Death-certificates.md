@@ -1,11 +1,3 @@
-Online shopping cart for death certificates from the Registry department.
-
-### Links
-* **Live:** https://registry.boston.gov/death
-* **Staging:** https://registry-certs.digital-staging.boston.gov/
-* **GitHub:**
-  * **App:** [CityOfBoston/registry-certs](https://github.com/CityOfBoston/registry-certs)
-  * **Payments webhook server:** [CityOfBoston/payment-webhooks-server](https://github.com/CityOfBoston/payment-webhooks-server)
 
 ### Documents
 * [Release plan](https://docs.google.com/document/d/186UXOGV3vtFtlm7jeAfu2_h8H3dCy45DynzbU1IIxZM/edit?usp=sharing)
