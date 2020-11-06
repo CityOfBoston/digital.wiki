@@ -4,12 +4,6 @@ _This page is archived. We are slowly moving this information into gitbooks._
 
 We build digital experiences designed around the needs of our constituents. We work to make these tools beautiful, welcoming, and highly useful.
 
-## Product Development
-
-### Supporting Development
-_These projects are being driven and developed by other departments with guidance and production support from the Digital team._
-* [Forms online](Forms-Online)
-
 ### Prioritized Backlog
 _Projects that will be worked on next. The two focus areas are to reimplement [cityofboston.gov](cityofboston.gov)’s legacy apps and to consolidate Heroku apps on AWS._
 * [Fleet iterations](Fleet)
@@ -29,7 +23,6 @@ _Projects that are currently live in production and owned by the Digital team bu
 * [Climate Change Data](https://github.com/CityOfBoston/climatechangeisreal)
 * [CityScore API](CityScore-API)
 * [Election results](Election-results)
-* Wicked Free Wi-Fi landing pages
 * [Dog licenses](dog-licenses)
 * [Workers' Comp](Workers'-Comp)
 * [311 crowdsourcing](https://github.com/CityOfBoston/311-description-crowdsource)
